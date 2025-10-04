@@ -1,0 +1,273 @@
+package sibpardazan.gharb.leitner;
+
+import android.content.Context;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.AdapterView;
+import android.widget.ArrayAdapter;
+import android.widget.AutoCompleteTextView;
+import android.widget.Button;
+import android.widget.CheckBox;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.google.android.material.card.MaterialCardView;
+import com.google.android.material.textfield.TextInputLayout;
+
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import sibpardazan.gharb.leitner.database.DatabaseHelper;
+import sibpardazan.gharb.leitner.models.Card;
+
+public class WordLibraryActivity extends AppCompatActivity {
+
+    private TextInputLayout tilLanguage;
+    private AutoCompleteTextView etLanguage;
+    private RecyclerView recyclerViewWords;
+    private TextView tvWordCount;
+    private Button btnAddSelected;
+
+    private DatabaseHelper dbHelper;
+    private WordLibraryAdapter adapter;
+    private List<LibraryWord> libraryWords;
+    private List<LibraryWord> selectedWords;
+
+    private static final String[] LANGUAGES = {"English", "German", "Spanish", "French", "Turkish"};
+    private static final String[] LANGUAGE_FILES = {"english_words.json", "german_words.json", "spanish_words.json", "french_words.json", "turkish_words.json"};
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_word_library);
+
+        dbHelper = new DatabaseHelper(this);
+        initViews();
+        setupToolbar();
+        setupLanguageDropdown();
+        setupRecyclerView();
+        setupClickListeners();
+    }
+
+    private void initViews() {
+        tilLanguage = findViewById(R.id.til_language);
+        etLanguage = findViewById(R.id.et_language);
+        recyclerViewWords = findViewById(R.id.recycler_view_words);
+        tvWordCount = findViewById(R.id.tv_word_count);
+        btnAddSelected = findViewById(R.id.btn_add_selected);
+
+        libraryWords = new ArrayList<>();
+        selectedWords = new ArrayList<>();
+    }
+
+    private void setupToolbar() {
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+            getSupportActionBar().setDisplayShowHomeEnabled(true);
+        }
+    }
+
+    private void setupLanguageDropdown() {
+        ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_dropdown_item_1line, LANGUAGES);
+        etLanguage.setAdapter(adapter);
+        etLanguage.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+            @Override
+            public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
+                loadWordsForLanguage(position);
+            }
+        });
+    }
+
+    private void setupRecyclerView() {
+        adapter = new WordLibraryAdapter();
+        recyclerViewWords.setLayoutManager(new LinearLayoutManager(this));
+        recyclerViewWords.setAdapter(adapter);
+    }
+
+    private void setupClickListeners() {
+        btnAddSelected.setOnClickListener(v -> addSelectedWords());
+    }
+
+    private void loadWordsForLanguage(int languageIndex) {
+        String fileName = LANGUAGE_FILES[languageIndex];
+        libraryWords.clear();
+        selectedWords.clear();
+
+        try {
+            InputStream inputStream = getAssets().open(fileName);
+            BufferedReader reader = new BufferedReader(new InputStreamReader(inputStream));
+            StringBuilder stringBuilder = new StringBuilder();
+            String line;
+
+            while ((line = reader.readLine()) != null) {
+                stringBuilder.append(line);
+            }
+
+            reader.close();
+            inputStream.close();
+
+            JSONArray jsonArray = new JSONArray(stringBuilder.toString());
+
+            for (int i = 0; i < jsonArray.length(); i++) {
+                JSONObject jsonObject = jsonArray.getJSONObject(i);
+                LibraryWord word = new LibraryWord();
+                word.setWord(jsonObject.getString("word"));
+                word.setTranslation(jsonObject.getString("translation"));
+                word.setExample(jsonObject.getString("example"));
+                word.setType(jsonObject.getString("type"));
+                word.setLanguage(getLanguageCode(languageIndex));
+                libraryWords.add(word);
+            }
+
+        } catch (IOException | JSONException e) {
+            e.printStackTrace();
+            Toast.makeText(this, "Error loading words", Toast.LENGTH_SHORT).show();
+        }
+
+        updateUI();
+    }
+
+    private String getLanguageCode(int languageIndex) {
+        switch (languageIndex) {
+            case 0: return "english";
+            case 1: return "german";
+            case 2: return "spanish";
+            case 3: return "french";
+            case 4: return "turkish";
+            default: return "english";
+        }
+    }
+
+    private void updateUI() {
+        tvWordCount.setText(libraryWords.size() + " words available");
+        btnAddSelected.setText("Add Selected Words (" + selectedWords.size() + ")");
+        btnAddSelected.setEnabled(selectedWords.size() > 0);
+        adapter.notifyDataSetChanged();
+    }
+
+    private void addSelectedWords() {
+        int addedCount = 0;
+        for (LibraryWord libraryWord : selectedWords) {
+            Card word = new Card(
+                    libraryWord.getWord(),
+                    libraryWord.getTranslation(),
+                    libraryWord.getExample(),
+                    libraryWord.getLanguage()
+            );
+
+            long id = dbHelper.insertWord(word);
+            if (id != -1) {
+                addedCount++;
+            }
+        }
+
+        Toast.makeText(this, addedCount + " words added successfully!", Toast.LENGTH_SHORT).show();
+
+        // Clear selection
+        selectedWords.clear();
+        updateUI();
+    }
+
+    private class WordLibraryAdapter extends RecyclerView.Adapter<WordLibraryAdapter.WordViewHolder> {
+
+        @Override
+        public WordViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+            View view = LayoutInflater.from(parent.getContext())
+                    .inflate(R.layout.item_word_library, parent, false);
+            return new WordViewHolder(view);
+        }
+
+        @Override
+        public void onBindViewHolder(WordViewHolder holder, int position) {
+            LibraryWord word = libraryWords.get(position);
+            holder.bind(word);
+        }
+
+        @Override
+        public int getItemCount() {
+            return libraryWords.size();
+        }
+
+        class WordViewHolder extends RecyclerView.ViewHolder {
+            private MaterialCardView cardView;
+            private CheckBox checkboxSelect;
+            private TextView tvWord;
+            private TextView tvTranslation;
+            private TextView tvExample;
+            private TextView tvType;
+
+            WordViewHolder(View itemView) {
+                super(itemView);
+                cardView = itemView.findViewById(R.id.cardView);
+                checkboxSelect = itemView.findViewById(R.id.checkbox_select);
+                tvWord = itemView.findViewById(R.id.tv_word);
+                tvTranslation = itemView.findViewById(R.id.tv_translation);
+                tvExample = itemView.findViewById(R.id.tv_example);
+                tvType = itemView.findViewById(R.id.tv_type);
+            }
+
+            void bind(LibraryWord word) {
+                tvWord.setText(word.getWord());
+                tvTranslation.setText(word.getTranslation());
+                tvExample.setText(word.getExample());
+                tvType.setText(word.getType());
+
+                checkboxSelect.setChecked(selectedWords.contains(word));
+                checkboxSelect.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                    if (isChecked) {
+                        selectedWords.add(word);
+                    } else {
+                        selectedWords.remove(word);
+                    }
+                    updateUI();
+                });
+
+                cardView.setOnClickListener(v -> {
+                    checkboxSelect.setChecked(!checkboxSelect.isChecked());
+                });
+            }
+        }
+    }
+
+    private static class LibraryWord {
+        private String word;
+        private String translation;
+        private String example;
+        private String type;
+        private String language;
+
+        // Getters and setters
+        public String getWord() { return word; }
+        public void setWord(String word) { this.word = word; }
+        public String getTranslation() { return translation; }
+        public void setTranslation(String translation) { this.translation = translation; }
+        public String getExample() { return example; }
+        public void setExample(String example) { this.example = example; }
+        public String getType() { return type; }
+        public void setType(String type) { this.type = type; }
+        public String getLanguage() { return language; }
+        public void setLanguage(String language) { this.language = language; }
+    }
+
+    @Override
+    public boolean onSupportNavigateUp() {
+        onBackPressed();
+        return true;
+    }
+}

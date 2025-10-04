@@ -1,0 +1,122 @@
+[
+  {
+    "word": "abandon",
+    "translation": "ترک کردن، رها کردن",
+    "example": "They had to abandon their car in the flood.",
+    "type": "verb"
+  },
+  {
+    "word": "ability",
+    "translation": "توانایی، استعداد",
+    "example": "She has the ability to speak five languages.",
+    "type": "noun"
+  },
+  {
+    "word": "absent",
+    "translation": "غایب، نبودن",
+    "example": "He was absent from school yesterday.",
+    "type": "adjective"
+  },
+  {
+    "word": "absolute",
+    "translation": "مطلق، کامل",
+    "example": "I have absolute confidence in you.",
+    "type": "adjective"
+  },
+  {
+    "word": "accept",
+    "translation": "پذیرفتن",
+    "example": "I accept your apology.",
+    "type": "verb"
+  },
+  {
+    "word": "access",
+    "translation": "دسترسی",
+    "example": "Students have access to the library.",
+    "type": "noun"
+  },
+  {
+    "word": "accident",
+    "translation": "تصادف، حادثه",
+    "example": "There was a car accident on the highway.",
+    "type": "noun"
+  },
+  {
+    "word": "achieve",
+    "translation": "به دست آوردن، موفق شدن",
+    "example": "She worked hard to achieve her goals.",
+    "type": "verb"
+  },
+  {
+    "word": "across",
+    "translation": "از این طرف به آن طرف",
+    "example": "He walked across the street.",
+    "type": "preposition"
+  },
+  {
+    "word": "active",
+    "translation": "فعال",
+    "example": "She leads an active lifestyle.",
+    "type": "adjective"
+  },
+  {
+    "word": "actual",
+    "translation": "واقعی، حقیقی",
+    "example": "The actual cost was higher than expected.",
+    "type": "adjective"
+  },
+  {
+    "word": "address",
+    "translation": "آدرس",
+    "example": "What's your email address?",
+    "type": "noun"
+  },
+  {
+    "word": "advantage",
+    "translation": "مزیت، برتری",
+    "example": "Her height gives her an advantage in basketball.",
+    "type": "noun"
+  },
+  {
+    "word": "advice",
+    "translation": "نصیحت، مشورت",
+    "example": "Can you give me some advice?",
+    "type": "noun"
+  },
+  {
+    "word": "affect",
+    "translation": "تأثیر گذاشتن",
+    "example": "The weather affected our plans.",
+    "type": "verb"
+  },
+  {
+    "word": "afraid",
+    "translation": "ترسیده",
+    "example": "Don't be afraid of the dark.",
+    "type": "adjective"
+  },
+  {
+    "word": "agent",
+    "translation": "نماینده، مأمور",
+    "example": "The real estate agent showed us the house.",
+    "type": "noun"
+  },
+  {
+    "word": "agree",
+    "translation": "موافقت کردن",
+    "example": "I agree with your opinion.",
+    "type": "verb"
+  },
+  {
+    "word": "agriculture",
+    "translation": "کشاورزی",
+    "example": "Agriculture is important for the economy.",
+    "type": "noun"
+  },
+  {
+    "word": "ahead",
+    "translation": "جلوتر، پیشتر",
+    "example": "He finished the race ahead of everyone else.",
+    "type": "adverb"
+  }
+]

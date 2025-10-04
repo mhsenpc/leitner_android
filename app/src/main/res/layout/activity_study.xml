@@ -91,15 +91,34 @@
                     android:textColor="#666666"
                     android:layout_marginBottom="16dp" />
 
-                <TextView
-                    android:id="@+id/tv_card_content"
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Card content will appear here"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
+                    android:orientation="horizontal"
                     android:gravity="center"
-                    android:layout_marginBottom="16dp" />
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:id="@+id/tv_card_content"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Card content will appear here"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:gravity="center" />
+
+                    <ImageButton
+                        android:id="@+id/btn_pronounce"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="8dp"
+                        android:src="@android:drawable/ic_lock_silent_mode_off"
+                        android:background="?android:attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Pronounce word"
+                        android:visibility="gone" />
+
+                </LinearLayout>
 
                 <TextView
                     android:id="@+id/tv_tap_to_flip"

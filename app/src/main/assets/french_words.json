@@ -1,0 +1,122 @@
+[
+  {
+    "word": "maison",
+    "translation": "خانه",
+    "example": "J'habite dans une grande maison.",
+    "type": "noun"
+  },
+  {
+    "word": "aller",
+    "translation": "رفتن",
+    "example": "Je vais au marché aujourd'hui.",
+    "type": "verb"
+  },
+  {
+    "word": "bon",
+    "translation": "خوب",
+    "example": "C'est une bonne journée.",
+    "type": "adjective"
+  },
+  {
+    "word": "ami",
+    "translation": "دوست",
+    "example": "Il est mon meilleur ami.",
+    "type": "noun"
+  },
+  {
+    "word": "apprendre",
+    "translation": "یاد گرفتن",
+    "example": "Je veux apprendre le français.",
+    "type": "verb"
+  },
+  {
+    "word": "voiture",
+    "translation": "ماشین",
+    "example": "Ma voiture est rouge.",
+    "type": "noun"
+  },
+  {
+    "word": "manger",
+    "translation": "خوردن",
+    "example": "Nous mangeons à la maison.",
+    "type": "verb"
+  },
+  {
+    "word": "école",
+    "translation": "مدرسه",
+    "example": "Les enfants vont à l'école.",
+    "type": "noun"
+  },
+  {
+    "word": "travailler",
+    "translation": "کار کردن",
+    "example": "Je travaille dans un bureau.",
+    "type": "verb"
+  },
+  {
+    "word": "beau",
+    "translation": "زیبا",
+    "example": "C'est une belle journée.",
+    "type": "adjective"
+  },
+  {
+    "word": "parler",
+    "translation": "صحبت کردن",
+    "example": "Je parle français et anglais.",
+    "type": "verb"
+  },
+  {
+    "word": "temps",
+    "translation": "زمان",
+    "example": "Quelle heure est-il? Le temps passe vite.",
+    "type": "noun"
+  },
+  {
+    "word": "venir",
+    "translation": "آمدن",
+    "example": "Mes amis viennent aujourd'hui.",
+    "type": "verb"
+  },
+  {
+    "word": "grand",
+    "translation": "بزرگ",
+    "example": "Paris est une grande ville.",
+    "type": "adjective"
+  },
+  {
+    "word": "livre",
+    "translation": "کتاب",
+    "example": "Je lis un livre intéressant.",
+    "type": "noun"
+  },
+  {
+    "word": "boire",
+    "translation": "نوشیدن",
+    "example": "J'aime boire du café.",
+    "type": "verb"
+  },
+  {
+    "word": "table",
+    "translation": "میز",
+    "example": "Le repas est sur la table.",
+    "type": "noun"
+  },
+  {
+    "word": "nouveau",
+    "translation": "جدید",
+    "example": "J'ai acheté une nouvelle voiture.",
+    "type": "adjective"
+  },
+  {
+    "word": "voir",
+    "translation": "دیدن",
+    "example": "Je peux voir les montagnes.",
+    "type": "verb"
+  },
+  {
+    "word": "famille",
+    "translation": "خانواده",
+    "example": "J'ai une grande famille.",
+    "type": "noun"
+  }
+]

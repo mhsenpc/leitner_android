@@ -2,6 +2,7 @@ package sibpardazan.gharb.leitner;
 
 import android.os.Bundle;
 import android.view.View;
+import android.widget.ImageButton;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -13,6 +14,7 @@ import java.util.List;
 
 import sibpardazan.gharb.leitner.database.DatabaseHelper;
 import sibpardazan.gharb.leitner.models.Card;
+import sibpardazan.gharb.leitner.utils.TextToSpeechHelper;
 
 public class StudyActivity extends AppCompatActivity {
 
@@ -25,12 +27,14 @@ public class StudyActivity extends AppCompatActivity {
     private TextView tvTapToFlip;
     private View layoutAnswerButtons;
     private TextView tvEmptyMessage;
+    private ImageButton btnPronounce;
 
     private DatabaseHelper dbHelper;
     private List<Card> cardsToStudy;
     private int currentCardIndex = 0;
     private boolean isShowingFront = true;
     private int studyBoxNumber;
+    private TextToSpeechHelper ttsHelper;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -39,6 +43,7 @@ public class StudyActivity extends AppCompatActivity {
 
         dbHelper = new DatabaseHelper(this);
         studyBoxNumber = getIntent().getIntExtra("BOX_NUMBER", 1);
+        ttsHelper = new TextToSpeechHelper(this);
 
         initViews();
         setupToolbar();
@@ -72,6 +77,7 @@ public class StudyActivity extends AppCompatActivity {
         cardFlashcard.setOnClickListener(v -> flipCard());
         findViewById(R.id.btn_correct).setOnClickListener(v -> markCardCorrect());
         findViewById(R.id.btn_incorrect).setOnClickListener(v -> markCardIncorrect());
+        btnPronounce.setOnClickListener(v -> pronounceCurrentCard());
     }
 
     private String getBoxName(int boxNumber) {
@@ -86,9 +92,8 @@ public class StudyActivity extends AppCompatActivity {
     }
 
     private void loadCards() {
-        // For simplicity, we'll get cards that are due for review from any box
-        // In a real app, you might want to filter by specific box
-        cardsToStudy = dbHelper.getDueCards(1); // Using default deck ID
+        // Get all due words for review
+        cardsToStudy = dbHelper.getDueWords();
 
         if (cardsToStudy.isEmpty()) {
             showEmptyState();
@@ -120,13 +125,17 @@ public class StudyActivity extends AppCompatActivity {
         progressBar.setProgress(currentCardIndex + 1);
 
         // Update box label
-        tvBoxLabel.setText(getBoxName(currentCard.getCurrentBox()));
+        tvBoxLabel.setText(getBoxName(currentCard.getLevel()));
 
         // Show front of card
         isShowingFront = true;
         tvCardSideLabel.setText("Front");
-        tvCardContent.setText(currentCard.getFront());
+        tvCardContent.setText(currentCard.getWord());
         tvTapToFlip.setText("Tap to flip");
+
+        // Show pronunciation button for front side
+        boolean pronunciationEnabled = Boolean.parseBoolean(dbHelper.getSetting("pronunciation"));
+        btnPronounce.setVisibility(pronunciationEnabled && ttsHelper.isInitialized() ? View.VISIBLE : View.GONE);
 
         // Hide answer buttons
         layoutAnswerButtons.setVisibility(View.GONE);
@@ -147,15 +156,20 @@ public class StudyActivity extends AppCompatActivity {
         if (isShowingFront) {
             // Show back
             tvCardSideLabel.setText("Back");
-            tvCardContent.setText(currentCard.getBack());
+            tvCardContent.setText(currentCard.getTranslation() + "\n\n" + currentCard.getExample());
             tvTapToFlip.setText("Tap to see front");
             layoutAnswerButtons.setVisibility(View.VISIBLE);
+            btnPronounce.setVisibility(View.GONE); // Hide pronunciation on back
         } else {
             // Show front
             tvCardSideLabel.setText("Front");
-            tvCardContent.setText(currentCard.getFront());
+            tvCardContent.setText(currentCard.getWord());
             tvTapToFlip.setText("Tap to flip");
             layoutAnswerButtons.setVisibility(View.GONE);
+
+            // Show pronunciation button for front side
+            boolean pronunciationEnabled = Boolean.parseBoolean(dbHelper.getSetting("pronunciation"));
+            btnPronounce.setVisibility(pronunciationEnabled && ttsHelper.isInitialized() ? View.VISIBLE : View.GONE);
         }
 
         isShowingFront = !isShowingFront;
@@ -166,10 +180,7 @@ public class StudyActivity extends AppCompatActivity {
 
         Card currentCard = cardsToStudy.get(currentCardIndex);
         currentCard.promoteCard();
-        dbHelper.updateCard(currentCard);
-
-        // Update deck statistics
-        dbHelper.updateDeckStats(1); // Using default deck ID
+        dbHelper.updateWord(currentCard);
 
         moveToNextCard();
     }
@@ -179,10 +190,7 @@ public class StudyActivity extends AppCompatActivity {
 
         Card currentCard = cardsToStudy.get(currentCardIndex);
         currentCard.demoteCard();
-        dbHelper.updateCard(currentCard);
-
-        // Update deck statistics
-        dbHelper.updateDeckStats(1); // Using default deck ID
+        dbHelper.updateWord(currentCard);
 
         moveToNextCard();
     }
@@ -209,9 +217,26 @@ public class StudyActivity extends AppCompatActivity {
         Toast.makeText(this, "Study session completed!", Toast.LENGTH_LONG).show();
     }
 
+    private void pronounceCurrentCard() {
+        if (currentCardIndex >= cardsToStudy.size() || ttsHelper == null) return;
+
+        Card currentCard = cardsToStudy.get(currentCardIndex);
+        if (isShowingFront) {
+            ttsHelper.speak(currentCard.getWord(), currentCard.getLanguage());
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        if (ttsHelper != null) {
+            ttsHelper.shutdown();
+        }
+    }
+
     @Override
     public boolean onSupportNavigateUp() {
-        onBackPressed();
+        getOnBackPressedDispatcher().onBackPressed();
         return true;
     }
 }

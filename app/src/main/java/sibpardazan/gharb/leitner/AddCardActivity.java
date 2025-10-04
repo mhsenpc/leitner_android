@@ -2,6 +2,10 @@ package sibpardazan.gharb.leitner;
 
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.view.View;
+import android.widget.AdapterView;
+import android.widget.ArrayAdapter;
+import android.widget.AutoCompleteTextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -13,10 +17,13 @@ import sibpardazan.gharb.leitner.models.Card;
 
 public class AddCardActivity extends AppCompatActivity {
 
-    private TextInputEditText etFront;
-    private TextInputEditText etBack;
+    private TextInputEditText etWord;
+    private TextInputEditText etTranslation;
+    private TextInputEditText etExample;
+    private AutoCompleteTextView etLanguage;
     private DatabaseHelper dbHelper;
-    private boolean addAnother = false;
+
+    private static final String[] LANGUAGES = {"English", "German", "Spanish", "French", "Turkish"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -27,12 +34,15 @@ public class AddCardActivity extends AppCompatActivity {
 
         initViews();
         setupToolbar();
+        setupLanguageDropdown();
         setupClickListeners();
     }
 
     private void initViews() {
-        etFront = findViewById(R.id.et_front);
-        etBack = findViewById(R.id.et_back);
+        etWord = findViewById(R.id.et_word);
+        etTranslation = findViewById(R.id.et_translation);
+        etExample = findViewById(R.id.et_example);
+        etLanguage = findViewById(R.id.et_language);
     }
 
     private void setupToolbar() {
@@ -42,46 +52,63 @@ public class AddCardActivity extends AppCompatActivity {
         }
     }
 
-    private void setupClickListeners() {
-        findViewById(R.id.btn_save_card).setOnClickListener(v -> saveCard(false));
-        findViewById(R.id.btn_add_another).setOnClickListener(v -> saveCard(true));
+    private void setupLanguageDropdown() {
+        ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_dropdown_item_1line, LANGUAGES);
+        etLanguage.setAdapter(adapter);
+        etLanguage.setText("English", false); // Default to English
     }
 
-    private void saveCard(boolean shouldAddAnother) {
-        String front = etFront.getText().toString().trim();
-        String back = etBack.getText().toString().trim();
+    private void setupClickListeners() {
+        findViewById(R.id.btn_save_word).setOnClickListener(v -> saveWord(false));
+        findViewById(R.id.btn_add_another).setOnClickListener(v -> saveWord(true));
+    }
 
-        if (TextUtils.isEmpty(front)) {
-            etFront.setError("Please enter the front of the card");
-            etFront.requestFocus();
+    private void saveWord(boolean shouldAddAnother) {
+        String word = etWord.getText().toString().trim();
+        String translation = etTranslation.getText().toString().trim();
+        String example = etExample.getText().toString().trim();
+        String language = etLanguage.getText().toString().trim();
+
+        if (TextUtils.isEmpty(word)) {
+            etWord.setError("Please enter a word");
+            etWord.requestFocus();
             return;
         }
 
-        if (TextUtils.isEmpty(back)) {
-            etBack.setError("Please enter the back of the card");
-            etBack.requestFocus();
+        if (TextUtils.isEmpty(translation)) {
+            etTranslation.setError("Please enter a translation");
+            etTranslation.requestFocus();
             return;
         }
 
-        Card card = new Card(front, back);
+        if (TextUtils.isEmpty(language)) {
+            Toast.makeText(this, "Please select a language", Toast.LENGTH_SHORT).show();
+            return;
+        }
 
-        // Insert card into database (using default deck with ID 1)
-        long cardId = dbHelper.insertCard(card, 1);
+        // Convert language name to lowercase for storage
+        String languageCode = language.toLowerCase();
 
-        if (cardId != -1) {
-            Toast.makeText(this, "Card added successfully!", Toast.LENGTH_SHORT).show();
+        Card card = new Card(word, translation, example, languageCode);
+
+        // Insert word into database
+        long wordId = dbHelper.insertWord(card);
+
+        if (wordId != -1) {
+            Toast.makeText(this, "Word added successfully!", Toast.LENGTH_SHORT).show();
 
             if (shouldAddAnother) {
-                // Clear the input fields for another card
-                etFront.setText("");
-                etBack.setText("");
-                etFront.requestFocus();
+                // Clear the input fields for another word
+                etWord.setText("");
+                etTranslation.setText("");
+                etExample.setText("");
+                etWord.requestFocus();
             } else {
                 // Close the activity
                 finish();
             }
         } else {
-            Toast.makeText(this, "Error adding card", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Error adding word", Toast.LENGTH_SHORT).show();
         }
     }
 

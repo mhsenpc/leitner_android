@@ -2,26 +2,27 @@ package sibpardazan.gharb.leitner.models;
 
 public class Card {
     private long id;
-    private String front;
-    private String back;
-    private int currentBox;
-    private long lastReviewDate;
+    private String word;
+    private String translation;
+    private String example;
+    private int level;
     private long nextReviewDate;
-    private int correctStreak;
-    private boolean isLearned;
+    private long addedDate;
+    private String language;
 
     public Card() {
-        this.currentBox = 1;
-        this.lastReviewDate = 0;
-        this.nextReviewDate = System.currentTimeMillis();
-        this.correctStreak = 0;
-        this.isLearned = false;
+        this.level = 1;
+        this.addedDate = System.currentTimeMillis();
+        this.nextReviewDate = System.currentTimeMillis() + (1 * 24 * 60 * 60 * 1000L); // Tomorrow
+        this.language = "english";
     }
 
-    public Card(String front, String back) {
+    public Card(String word, String translation, String example, String language) {
         this();
-        this.front = front;
-        this.back = back;
+        this.word = word;
+        this.translation = translation;
+        this.example = example;
+        this.language = language;
     }
 
     public long getId() {
@@ -32,36 +33,36 @@ public class Card {
         this.id = id;
     }
 
-    public String getFront() {
-        return front;
+    public String getWord() {
+        return word;
     }
 
-    public void setFront(String front) {
-        this.front = front;
+    public void setWord(String word) {
+        this.word = word;
     }
 
-    public String getBack() {
-        return back;
+    public String getTranslation() {
+        return translation;
     }
 
-    public void setBack(String back) {
-        this.back = back;
+    public void setTranslation(String translation) {
+        this.translation = translation;
     }
 
-    public int getCurrentBox() {
-        return currentBox;
+    public String getExample() {
+        return example;
     }
 
-    public void setCurrentBox(int currentBox) {
-        this.currentBox = Math.max(1, Math.min(5, currentBox));
+    public void setExample(String example) {
+        this.example = example;
     }
 
-    public long getLastReviewDate() {
-        return lastReviewDate;
+    public int getLevel() {
+        return level;
     }
 
-    public void setLastReviewDate(long lastReviewDate) {
-        this.lastReviewDate = lastReviewDate;
+    public void setLevel(int level) {
+        this.level = Math.max(1, Math.min(6, level));
     }
 
     public long getNextReviewDate() {
@@ -72,40 +73,43 @@ public class Card {
         this.nextReviewDate = nextReviewDate;
     }
 
-    public int getCorrectStreak() {
-        return correctStreak;
+    public long getAddedDate() {
+        return addedDate;
     }
 
-    public void setCorrectStreak(int correctStreak) {
-        this.correctStreak = correctStreak;
+    public void setAddedDate(long addedDate) {
+        this.addedDate = addedDate;
     }
 
-    public boolean isLearned() {
-        return isLearned;
+    public String getLanguage() {
+        return language;
     }
 
-    public void setLearned(boolean learned) {
-        isLearned = learned;
+    public void setLanguage(String language) {
+        this.language = language;
+    }
+
+    public boolean isMastered() {
+        return level >= 6;
+    }
+
+    public boolean isDueForReview() {
+        return System.currentTimeMillis() >= nextReviewDate && !isMastered();
     }
 
     public void promoteCard() {
-        if (currentBox < 5) {
-            currentBox++;
-            correctStreak++;
+        if (level < 6) {
+            level++;
             updateNextReviewDate();
-
-            if (currentBox == 5 && correctStreak >= 3) {
-                isLearned = true;
-            }
         }
     }
 
     public void demoteCard() {
-        if (currentBox > 1) {
-            currentBox--;
-        }
-        correctStreak = 0;
-        isLearned = false;
+        level = 1;
+        updateNextReviewDate();
+    }
+
+    public void keepAtCurrentLevel() {
         updateNextReviewDate();
     }
 
@@ -113,21 +117,25 @@ public class Card {
         long currentTime = System.currentTimeMillis();
         long reviewInterval;
 
-        switch (currentBox) {
+        switch (level) {
             case 1:
                 reviewInterval = 1 * 24 * 60 * 60 * 1000L; // 1 day
                 break;
             case 2:
-                reviewInterval = 3 * 24 * 60 * 60 * 1000L; // 3 days
+                reviewInterval = 2 * 24 * 60 * 60 * 1000L; // 2 days
                 break;
             case 3:
-                reviewInterval = 7 * 24 * 60 * 60 * 1000L; // 1 week
+                reviewInterval = 4 * 24 * 60 * 60 * 1000L; // 4 days
                 break;
             case 4:
-                reviewInterval = 14 * 24 * 60 * 60 * 1000L; // 2 weeks
+                reviewInterval = 8 * 24 * 60 * 60 * 1000L; // 8 days
                 break;
             case 5:
-                reviewInterval = 30 * 24 * 60 * 60 * 1000L; // 1 month
+                reviewInterval = 16 * 24 * 60 * 60 * 1000L; // 16 days
+                break;
+            case 6:
+                // Mastered words don't need review
+                reviewInterval = Long.MAX_VALUE;
                 break;
             default:
                 reviewInterval = 1 * 24 * 60 * 60 * 1000L;
@@ -137,7 +145,15 @@ public class Card {
         this.nextReviewDate = currentTime + reviewInterval;
     }
 
-    public boolean isDueForReview() {
-        return System.currentTimeMillis() >= nextReviewDate && !isLearned;
+    public String getReviewIntervalDescription() {
+        switch (level) {
+            case 1: return "Review after 1 day";
+            case 2: return "Review after 2 days";
+            case 3: return "Review after 4 days";
+            case 4: return "Review after 8 days";
+            case 5: return "Review after 16 days";
+            case 6: return "Mastered";
+            default: return "Review after 1 day";
+        }
     }
 }

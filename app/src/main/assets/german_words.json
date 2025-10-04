@@ -1,0 +1,122 @@
+[
+  {
+    "word": "das Haus",
+    "translation": "خانه",
+    "example": "Ich wohne in einem großen Haus.",
+    "type": "noun"
+  },
+  {
+    "word": "gehen",
+    "translation": "رفتن",
+    "example": "Wir gehen heute ins Kino.",
+    "type": "verb"
+  },
+  {
+    "word": "gut",
+    "translation": "خوب",
+    "example": "Das Wetter ist heute gut.",
+    "type": "adjective"
+  },
+  {
+    "word": "der Freund",
+    "translation": "دوست",
+    "example": "Er ist mein bester Freund.",
+    "type": "noun"
+  },
+  {
+    "word": "lernen",
+    "translation": "یاد گرفتن",
+    "example": "Ich möchte Deutsch lernen.",
+    "type": "verb"
+  },
+  {
+    "word": "das Auto",
+    "translation": "ماشین",
+    "example": "Sie fährt ein rotes Auto.",
+    "type": "noun"
+  },
+  {
+    "word": "essen",
+    "translation": "خوردن",
+    "example": "Wir essen zu Hause.",
+    "type": "verb"
+  },
+  {
+    "word": "die Schule",
+    "translation": "مدرسه",
+    "example": "Die Kinder gehen zur Schule.",
+    "type": "noun"
+  },
+  {
+    "word": "arbeiten",
+    "translation": "کار کردن",
+    "example": "Ich arbeite in einem Büro.",
+    "type": "verb"
+  },
+  {
+    "word": "schön",
+    "translation": "زیبا",
+    "example": "Das ist ein schöner Tag.",
+    "type": "adjective"
+  },
+  {
+    "word": "sprechen",
+    "translation": "صحبت کردن",
+    "example": "Ich spreche Deutsch und Englisch.",
+    "type": "verb"
+  },
+  {
+    "word": "die Zeit",
+    "translation": "زمان",
+    "example": "Wie viel Uhr ist es? Die Zeit vergeht schnell.",
+    "type": "noun"
+  },
+  {
+    "word": "kommen",
+    "translation": "آمدن",
+    "example": "Meine Freunde kommen heute.",
+    "type": "verb"
+  },
+  {
+    "word": "groß",
+    "translation": "بزرگ",
+    "example": "Berlin ist eine große Stadt.",
+    "type": "adjective"
+  },
+  {
+    "word": "das Buch",
+    "translation": "کتاب",
+    "example": "Ich lese ein interessantes Buch.",
+    "type": "noun"
+  },
+  {
+    "word": "trinken",
+    "translation": "نوشیدن",
+    "example": "Ich trinke gerne Kaffee.",
+    "type": "verb"
+  },
+  {
+    "word": "der Tisch",
+    "translation": "میز",
+    "example": "Das Essen steht auf dem Tisch.",
+    "type": "noun"
+  },
+  {
+    "word": "neu",
+    "translation": "جدید",
+    "example": "Ich habe ein neues Auto gekauft.",
+    "type": "adjective"
+  },
+  {
+    "word": "sehen",
+    "translation": "دیدن",
+    "example": "Ich kann die Berge sehen.",
+    "type": "verb"
+  },
+  {
+    "word": "die Familie",
+    "translation": "خانواده",
+    "example": "Ich habe eine große Familie.",
+    "type": "noun"
+  }
+]

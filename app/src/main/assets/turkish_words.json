@@ -1,0 +1,122 @@
+[
+  {
+    "word": "ev",
+    "translation": "خانه",
+    "example": "Büyük bir evde yaşıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "gitmek",
+    "translation": "رفتن",
+    "example": "Bugün pazara gidiyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "iyi",
+    "translation": "خوب",
+    "example": "Bugün güzel bir gün.",
+    "type": "adjective"
+  },
+  {
+    "word": "arkadaş",
+    "translation": "دوست",
+    "example": "O en iyi arkadaşım.",
+    "type": "noun"
+  },
+  {
+    "word": "öğrenmek",
+    "translation": "یاد گرفتن",
+    "example": "Türkçe öğrenmek istiyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "araba",
+    "translation": "ماشین",
+    "example": "Arabam kırmızı.",
+    "type": "noun"
+  },
+  {
+    "word": "yemek",
+    "translation": "خوردن، غذا",
+    "example": "Evde yemek yeriz.",
+    "type": "verb"
+  },
+  {
+    "word": "okul",
+    "translation": "مدرسه",
+    "example": "Çocuklar okula gider.",
+    "type": "noun"
+  },
+  {
+    "word": "çalışmak",
+    "translation": "کار کردن",
+    "example": "Bir ofiste çalışıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "güzel",
+    "translation": "زیبا",
+    "example": "Bu güzel bir gün.",
+    "type": "adjective"
+  },
+  {
+    "word": "konuşmak",
+    "translation": "صحبت کردن",
+    "example": "Türkçe ve İngilizce konuşuyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "zaman",
+    "translation": "زمان",
+    "example": "Saat kaç? Zaman hızlı geçiyor.",
+    "type": "noun"
+  },
+  {
+    "word": "gelmek",
+    "translation": "آمدن",
+    "example": "Arkadaşlarım bugün geliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "büyük",
+    "translation": "بزرگ",
+    "example": "İstanbul büyük bir şehir.",
+    "type": "adjective"
+  },
+  {
+    "word": "kitap",
+    "translation": "کتاب",
+    "example": "İlginç bir kitap okuyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "içmek",
+    "translation": "نوشیدن",
+    "example": "Kahve içmeyi severim.",
+    "type": "verb"
+  },
+  {
+    "word": "masa",
+    "translation": "میز",
+    "example": "Yemek masada.",
+    "type": "noun"
+  },
+  {
+    "word": "yeni",
+    "translation": "جدید",
+    "example": "Yeni bir araba satın aldım.",
+    "type": "adjective"
+  },
+  {
+    "word": "görmek",
+    "translation": "دیدن",
+    "example": "Dağları görebilirim.",
+    "type": "verb"
+  },
+  {
+    "word": "aile",
+    "translation": "خانواده",
+    "example": "Büyük bir ailem var.",
+    "type": "noun"
+  }
+]

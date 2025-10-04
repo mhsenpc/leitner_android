@@ -1,0 +1,122 @@
+[
+  {
+    "word": "casa",
+    "translation": "خانه",
+    "example": "Vivo en una casa grande.",
+    "type": "noun"
+  },
+  {
+    "word": "ir",
+    "translation": "رفتن",
+    "example": "Voy al mercado hoy.",
+    "type": "verb"
+  },
+  {
+    "word": "bueno",
+    "translation": "خوب",
+    "example": "Hoy es un buen día.",
+    "type": "adjective"
+  },
+  {
+    "word": "amigo",
+    "translation": "دوست",
+    "example": "Él es mi mejor amigo.",
+    "type": "noun"
+  },
+  {
+    "word": "aprender",
+    "translation": "یاد گرفتن",
+    "example": "Quiero aprender español.",
+    "type": "verb"
+  },
+  {
+    "word": "coche",
+    "translation": "ماشین",
+    "example": "Mi coche es rojo.",
+    "type": "noun"
+  },
+  {
+    "word": "comer",
+    "translation": "خوردن",
+    "example": "Nosotros comemos en casa.",
+    "type": "verb"
+  },
+  {
+    "word": "escuela",
+    "translation": "مدرسه",
+    "example": "Los niños van a la escuela.",
+    "type": "noun"
+  },
+  {
+    "word": "trabajar",
+    "translation": "کار کردن",
+    "example": "Trabajo en una oficina.",
+    "type": "verb"
+  },
+  {
+    "word": "hermoso",
+    "translation": "زیبا",
+    "example": "Es un día hermoso.",
+    "type": "adjective"
+  },
+  {
+    "word": "hablar",
+    "translation": "صحبت کردن",
+    "example": "Hablo español e inglés.",
+    "type": "verb"
+  },
+  {
+    "word": "tiempo",
+    "translation": "زمان",
+    "example": "¿Qué hora es? El tiempo vuela.",
+    "type": "noun"
+  },
+  {
+    "word": "venir",
+    "translation": "آمدن",
+    "example": "Mis amigos vienen hoy.",
+    "type": "verb"
+  },
+  {
+    "word": "grande",
+    "translation": "بزرگ",
+    "example": "Madrid es una ciudad grande.",
+    "type": "adjective"
+  },
+  {
+    "word": "libro",
+    "translation": "کتاب",
+    "example": "Leo un libro interesante.",
+    "type": "noun"
+  },
+  {
+    "word": "beber",
+    "translation": "نوشیدن",
+    "example": "Me gusta beber café.",
+    "type": "verb"
+  },
+  {
+    "word": "mesa",
+    "translation": "میز",
+    "example": "La comida está en la mesa.",
+    "type": "noun"
+  },
+  {
+    "word": "nuevo",
+    "translation": "جدید",
+    "example": "Compré un coche nuevo.",
+    "type": "adjective"
+  },
+  {
+    "word": "ver",
+    "translation": "دیدن",
+    "example": "Puedo ver las montañas.",
+    "type": "verb"
+  },
+  {
+    "word": "familia",
+    "translation": "خانواده",
+    "example": "Tengo una familia grande.",
+    "type": "noun"
+  }
+]
