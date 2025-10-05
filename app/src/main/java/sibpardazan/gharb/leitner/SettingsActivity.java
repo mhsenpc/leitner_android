@@ -15,7 +15,7 @@ import com.google.android.material.textfield.TextInputLayout;
 
 import sibpardazan.gharb.leitner.database.DatabaseHelper;
 
-public class SettingsActivity extends AppCompatActivity {
+public class SettingsActivity extends BaseActivity {
 
     private TextInputLayout tilUiLanguage;
     private AutoCompleteTextView etUiLanguage;
@@ -27,6 +27,7 @@ public class SettingsActivity extends AppCompatActivity {
     private DatabaseHelper dbHelper;
 
     private static final String[] UI_LANGUAGES = {"English", "Persian", "German", "Spanish", "French", "Turkish"};
+    private static final String[] LANGUAGE_CODES = {"en", "fa", "de", "es", "fr", "tr"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -68,14 +69,14 @@ public class SettingsActivity extends AppCompatActivity {
         // Load UI language
         String uiLanguage = dbHelper.getSetting("ui_language");
         if (uiLanguage != null) {
-            for (int i = 0; i < UI_LANGUAGES.length; i++) {
-                if (UI_LANGUAGES[i].equalsIgnoreCase(uiLanguage)) {
+            for (int i = 0; i < LANGUAGE_CODES.length; i++) {
+                if (LANGUAGE_CODES[i].equals(uiLanguage)) {
                     etUiLanguage.setText(UI_LANGUAGES[i], false);
                     break;
                 }
             }
         } else {
-            etUiLanguage.setText("Persian", false); // Default
+            etUiLanguage.setText("Persian", false); // Default to Persian
         }
 
         // Load daily limit
@@ -97,9 +98,12 @@ public class SettingsActivity extends AppCompatActivity {
     private void setupClickListeners() {
         // Save settings when they change
         etUiLanguage.setOnItemClickListener((parent, view, position, id) -> {
-            String selectedLanguage = UI_LANGUAGES[position];
-            dbHelper.setSetting("ui_language", selectedLanguage.toLowerCase());
-            Toast.makeText(this, "UI language updated", Toast.LENGTH_SHORT).show();
+            String selectedLanguageCode = LANGUAGE_CODES[position];
+            dbHelper.setSetting("ui_language", selectedLanguageCode);
+
+            // Apply language change immediately
+            LeitnerApplication.updateLanguage(this, selectedLanguageCode);
+            Toast.makeText(this, R.string.settings_saved, Toast.LENGTH_SHORT).show();
         });
 
         etDailyLimit.setOnFocusChangeListener((v, hasFocus) -> {

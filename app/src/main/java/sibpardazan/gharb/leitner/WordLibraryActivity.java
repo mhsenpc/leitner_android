@@ -34,7 +34,7 @@ import java.util.Map;
 import sibpardazan.gharb.leitner.database.DatabaseHelper;
 import sibpardazan.gharb.leitner.models.Card;
 
-public class WordLibraryActivity extends AppCompatActivity {
+public class WordLibraryActivity extends BaseActivity {
 
     private RecyclerView recyclerViewWords;
     private TextView tvWordCount;

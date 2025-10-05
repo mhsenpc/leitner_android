@@ -9,7 +9,7 @@ import androidx.appcompat.widget.Toolbar;
 
 import sibpardazan.gharb.leitner.database.DatabaseHelper;
 
-public class StatisticsActivity extends AppCompatActivity {
+public class StatisticsActivity extends BaseActivity {
 
     private TextView tvTotalWords;
     private TextView tvMasteredWords;

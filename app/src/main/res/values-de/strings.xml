@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leitner</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Leitner Karteikarten</string>
+    <string name="box1">Box 1 (Täglich)</string>
+    <string name="box2">Box 2 (Alle 2 Tage)</string>
+    <string name="box3">Box 3 (Alle 4 Tage)</string>
+    <string name="box4">Box 4 (Alle 8 Tage)</string>
+    <string name="box5">Box 5 (Alle 16 Tage)</string>
+    <string name="box6">Beherrscht</string>
+    <string name="review_due_cards">Fällige Karten Wiederholen</string>
+    <string name="word_library">Wortbibliothek</string>
+    <string name="add_new_word">Neues Wort Hinzufügen</string>
+    <string name="view_statistics">Statistiken</string>
+    <string name="settings">Einstellungen</string>
+    <string name="words_count">%d Wörter</string>
+    <string name="due_today">%d heute fällig</string>
+
+    <!-- Add Card Activity -->
+    <string name="add_new_card">Neue Karte Hinzufügen</string>
+    <string name="word">Wort</string>
+    <string name="translation">Übersetzung</string>
+    <string name="example_optional">Beispiel (optional)</string>
+    <string name="word_starts_level1">Wort beginnt bei Stufe 1 (Tägliche Wiederholung)</string>
+    <string name="save_word">Wort Speichern</string>
+    <string name="save_and_add_another">Speichern und Weiteres Hinzufügen</string>
+    <string name="please_enter_word">Bitte ein Wort eingeben</string>
+    <string name="please_enter_translation">Bitte eine Übersetzung eingeben</string>
+    <string name="word_added_successfully">Wort erfolgreich hinzugefügt!</string>
+    <string name="error_adding_word">Fehler beim Hinzufügen des Wortes</string>
+
+    <!-- Study Activity -->
+    <string name="study_cards">Karten Lernen</string>
+    <string name="study_box">%s Lernen</string>
+    <string name="tap_to_flip">Karte zum Umdrehen berühren</string>
+    <string name="correct">Richtig</string>
+    <string name="incorrect">Falsch</string>
+    <string name="skip">Überspringen</string>
+    <string name="no_words_to_review">Keine Wörter zur Wiederholung in dieser Box</string>
+    <string name="congratulations_mastered">Herzlichen Glückwunsch! Alle Wörter in dieser Box sind beherrscht.</string>
+    <string name="study_session_complete">Lerneinheit abgeschlossen!</string>
+    <string name="cards_reviewed">%d Karten wiederholt</string>
+    <string name="no_due_words">Keine Wörter zur Wiederholung fällig. Kommen Sie morgen wieder!</string>
+
+    <!-- Word Library Activity -->
+    <string name="word_library_title">Wortbibliothek</string>
+    <string name="select_language">Sprache Auswählen</string>
+    <string name="available_words">Verfügbare Wörter</string>
+    <string name="words_available">%d Wörter verfügbar</string>
+    <string name="add_selected_words">Ausgewählte Wörter Hinzufügen (%d)</string>
+    <string name="error_loading_words">Fehler beim Laden der Wörter</string>
+
+    <!-- Statistics Activity -->
+    <string name="statistics_title">Statistiken</string>
+    <string name="overall_statistics">Gesamtstatistiken</string>
+    <string name="total_words">Gesamte Wörter</string>
+    <string name="mastered_words">Beherrschte Wörter</string>
+    <string name="learning_progress">Lernfortschritt</string>
+    <string name="current_streak">Aktuelle Serie</string>
+    <string name="days_streak">%d Tage</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="ui_language">Benutzeroberflächensprache</string>
+    <string name="choose_language">Eine Sprache auswählen</string>
+    <string name="daily_limit">Tageslimit</string>
+    <string name="sound_effects">Soundeffekte</string>
+    <string name="pronunciation">Text-to-Speech Aussprache</string>
+    <string name="save_settings">Einstellungen Speichern</string>
+    <string name="settings_saved">Einstellungen erfolgreich gespeichert!</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nein</string>
+    <string name="close">Schließen</string>
+
+</resources>

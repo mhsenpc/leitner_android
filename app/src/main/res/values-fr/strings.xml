@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leitner</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Cartes Leitner</string>
+    <string name="box1">Boîte 1 (Quotidien)</string>
+    <string name="box2">Boîte 2 (Tous les 2 jours)</string>
+    <string name="box3">Boîte 3 (Tous les 4 jours)</string>
+    <string name="box4">Boîte 4 (Tous les 8 jours)</string>
+    <string name="box5">Boîte 5 (Tous les 16 jours)</string>
+    <string name="box6">Maîtrisé</string>
+    <string name="review_due_cards">Réviser les Cartes en Retard</string>
+    <string name="word_library">Bibliothèque de Mots</string>
+    <string name="add_new_word">Ajouter un Nouveau Mot</string>
+    <string name="view_statistics">Statistiques</string>
+    <string name="settings">Paramètres</string>
+    <string name="words_count">%d mots</string>
+    <string name="due_today">%d à faire aujourd\'hui</string>
+
+    <!-- Add Card Activity -->
+    <string name="add_new_card">Ajouter une Nouvelle Carte</string>
+    <string name="word">Mot</string>
+    <string name="translation">Traduction</string>
+    <string name="example_optional">Exemple (facultatif)</string>
+    <string name="word_starts_level1">Le mot commence au niveau 1 (Révision quotidienne)</string>
+    <string name="save_word">Enregistrer le Mot</string>
+    <string name="save_and_add_another">Enregistrer et Ajouter un Autre</string>
+    <string name="please_enter_word">Veuillez entrer un mot</string>
+    <string name="please_enter_translation">Veuillez entrer une traduction</string>
+    <string name="word_added_successfully">Mot ajouté avec succès!</string>
+    <string name="error_adding_word">Erreur lors de l\'ajout du mot</string>
+
+    <!-- Study Activity -->
+    <string name="study_cards">Étudier les Cartes</string>
+    <string name="study_box">Étudier %s</string>
+    <string name="tap_to_flip">Touchez la carte pour retourner</string>
+    <string name="correct">Correct</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="skip">Passer</string>
+    <string name="no_words_to_review">Aucun mot à réviser dans cette boîte</string>
+    <string name="congratulations_mastered">Félicitations! Tous les mots de cette boîte sont maîtrisés.</string>
+    <string name="study_session_complete">Session d\'étude terminée!</string>
+    <string name="cards_reviewed">%d cartes révisées</string>
+    <string name="no_due_words">Aucun mot n\'est à réviser aujourd\'hui. Revenez demain!</string>
+
+    <!-- Word Library Activity -->
+    <string name="word_library_title">Bibliothèque de Mots</string>
+    <string name="select_language">Sélectionner la Langue</string>
+    <string name="available_words">Mots Disponibles</string>
+    <string name="words_available">%d mots disponibles</string>
+    <string name="add_selected_words">Ajouter les Mots Sélectionnés (%d)</string>
+    <string name="error_loading_words">Erreur lors du chargement des mots</string>
+
+    <!-- Statistics Activity -->
+    <string name="statistics_title">Statistiques</string>
+    <string name="overall_statistics">Statistiques Générales</string>
+    <string name="total_words">Total des Mots</string>
+    <string name="mastered_words">Mots Maîtrisés</string>
+    <string name="learning_progress">Progrès d\'Apprentissage</string>
+    <string name="current_streak">Série Actuelle</string>
+    <string name="days_streak">%d jours</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Paramètres</string>
+    <string name="ui_language">Langue de l\'Interface</string>
+    <string name="choose_language">Choisir une langue</string>
+    <string name="daily_limit">Limite Quotidienne</string>
+    <string name="sound_effects">Effets Sonores</string>
+    <string name="pronunciation">Prononciation Text-to-Speech</string>
+    <string name="save_settings">Enregistrer les Paramètres</string>
+    <string name="settings_saved">Paramètres enregistrés avec succès!</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="close">Fermer</string>
+
+</resources>

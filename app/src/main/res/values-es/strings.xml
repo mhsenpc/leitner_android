@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leitner</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Tarjetas Leitner</string>
+    <string name="box1">Caja 1 (Diario)</string>
+    <string name="box2">Caja 2 (Cada 2 días)</string>
+    <string name="box3">Caja 3 (Cada 4 días)</string>
+    <string name="box4">Caja 4 (Cada 8 días)</string>
+    <string name="box5">Caja 5 (Cada 16 días)</string>
+    <string name="box6">Dominado</string>
+    <string name="review_due_cards">Revisar Tarjetas Vencidas</string>
+    <string name="word_library">Biblioteca de Palabras</string>
+    <string name="add_new_word">Agregar Nueva Palabra</string>
+    <string name="view_statistics">Estadísticas</string>
+    <string name="settings">Configuración</string>
+    <string name="words_count">%d palabras</string>
+    <string name="due_today">%d vencidas hoy</string>
+
+    <!-- Add Card Activity -->
+    <string name="add_new_card">Agregar Nueva Tarjeta</string>
+    <string name="word">Palabra</string>
+    <string name="translation">Traducción</string>
+    <string name="example_optional">Ejemplo (opcional)</string>
+    <string name="word_starts_level1">La palabra comienza en el nivel 1 (Revisión diaria)</string>
+    <string name="save_word">Guardar Palabra</string>
+    <string name="save_and_add_another">Guardar y Agregar Otra</string>
+    <string name="please_enter_word">Por favor ingrese una palabra</string>
+    <string name="please_enter_translation">Por favor ingrese una traducción</string>
+    <string name="word_added_successfully">¡Palabra agregada exitosamente!</string>
+    <string name="error_adding_word">Error al agregar palabra</string>
+
+    <!-- Study Activity -->
+    <string name="study_cards">Estudiar Tarjetas</string>
+    <string name="study_box">Estudiar %s</string>
+    <string name="tap_to_flip">Toque la tarjeta para voltear</string>
+    <string name="correct">Correcto</string>
+    <string name="incorrect">Incorrecto</string>
+    <string name="skip">Omitir</string>
+    <string name="no_words_to_review">No hay palabras para revisar en esta caja</string>
+    <string name="congratulations_mastered">¡Felicidades! Todas las palabras en esta caja están dominadas.</string>
+    <string name="study_session_complete">¡Sesión de estudio completa!</string>
+    <string name="cards_reviewed">%d tarjetas revisadas</string>
+    <string name="no_due_words">No hay palabras para revisar hoy. ¡Vuelva mañana!</string>
+
+    <!-- Word Library Activity -->
+    <string name="word_library_title">Biblioteca de Palabras</string>
+    <string name="select_language">Seleccionar Idioma</string>
+    <string name="available_words">Palabras Disponibles</string>
+    <string name="words_available">%d palabras disponibles</string>
+    <string name="add_selected_words">Agregar Palabras Seleccionadas (%d)</string>
+    <string name="error_loading_words">Error al cargar palabras</string>
+
+    <!-- Statistics Activity -->
+    <string name="statistics_title">Estadísticas</string>
+    <string name="overall_statistics">Estadísticas Generales</string>
+    <string name="total_words">Total de Palabras</string>
+    <string name="mastered_words">Palabras Dominadas</string>
+    <string name="learning_progress">Progreso de Aprendizaje</string>
+    <string name="current_streak">Racha Actual</string>
+    <string name="days_streak">%d días</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Configuración</string>
+    <string name="ui_language">Idioma de la Interfaz</string>
+    <string name="choose_language">Elija un idioma</string>
+    <string name="daily_limit">Límite Diario</string>
+    <string name="sound_effects">Efectos de Sonido</string>
+    <string name="pronunciation">Pronunciación Texto a Voz</string>
+    <string name="save_settings">Guardar Configuración</string>
+    <string name="settings_saved">¡Configuración guardada exitosamente!</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="close">Cerrar</string>
+
+</resources>

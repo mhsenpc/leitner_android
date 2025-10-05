@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RTL configuration for Persian -->
+    <string name="app_name">لایتنر</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">کارت‌های لایتنر</string>
+    <string name="box1">جعبه ۱ (روزانه)</string>
+    <string name="box2">جعبه ۲ (هر ۲ روز)</string>
+    <string name="box3">جعبه ۳ (هر ۴ روز)</string>
+    <string name="box4">جعبه ۴ (هر ۸ روز)</string>
+    <string name="box5">جعبه ۵ (هر ۱۶ روز)</string>
+    <string name="box6">مسلط شده</string>
+    <string name="review_due_cards">مرور کارت‌های موعد</string>
+    <string name="word_library">کتابخانه واژگان</string>
+    <string name="add_new_word">افزودن واژه جدید</string>
+    <string name="view_statistics">آمار و اطلاعات</string>
+    <string name="settings">تنظیمات</string>
+    <string name="words_count">%d واژه</string>
+    <string name="due_today">%d واژه برای امروز</string>
+
+    <!-- Add Card Activity -->
+    <string name="add_new_card">افزودن کارت جدید</string>
+    <string name="word">واژه</string>
+    <string name="translation">ترجمه</string>
+    <string name="example_optional">مثال (اختیاری)</string>
+    <string name="word_starts_level1">واژه در سطح ۱ شروع می‌شود (مرور روزانه)</string>
+    <string name="save_word">ذخیره واژه</string>
+    <string name="save_and_add_another">ذخیره و افزودن واژه دیگر</string>
+    <string name="please_enter_word">لطفاً واژه را وارد کنید</string>
+    <string name="please_enter_translation">لطفاً ترجمه را وارد کنید</string>
+    <string name="word_added_successfully">واژه با موفقیت اضافه شد!</string>
+    <string name="error_adding_word">خطا در افزودن واژه</string>
+
+    <!-- Study Activity -->
+    <string name="study_cards">مرور کارت‌ها</string>
+    <string name="study_box">مرور %s</string>
+    <string name="tap_to_flip">برای برگردن روی کارت ضربه بزنید</string>
+    <string name="correct">صحیح</string>
+    <string name="incorrect">نادرست</string>
+    <string name="skip">رد شدن</string>
+    <string name="no_words_to_review">واژه‌ای برای مرور در این جعبه وجود ندارد</string>
+    <string name="congratulations_mastered">تبریک می‌گوییم! تمام واژه‌های این جعبه مسلط شده‌اند.</string>
+    <string name="study_session_complete">جلسه مرور به پایان رسید!</string>
+    <string name="cards_reviewed">%d کارت مرور شد</string>
+    <string name="no_due_words">واژه‌ای برای مرور امروز وجود ندارد. فردا بازگردید!</string>
+
+    <!-- Word Library Activity -->
+    <string name="word_library_title">کتابخانه واژگان</string>
+    <string name="select_language">انتخاب زبان</string>
+    <string name="available_words">واژه‌های موجود</string>
+    <string name="words_available">%d واژه موجود</string>
+    <string name="add_selected_words">افزودن واژه‌های انتخاب شده (%d)</string>
+    <string name="error_loading_words">خطا در بارگذاری واژه‌ها</string>
+
+    <!-- Statistics Activity -->
+    <string name="statistics_title">آمار و اطلاعات</string>
+    <string name="overall_statistics">آمار کلی</string>
+    <string name="total_words">کل واژه‌ها</string>
+    <string name="mastered_words">واژه‌های مسلط</string>
+    <string name="learning_progress">پیشرفت یادگیری</string>
+    <string name="current_streak">رکورد فعلی</string>
+    <string name="days_streak">%d روز</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="ui_language">زبان رابط کاربری</string>
+    <string name="choose_language">یک زبان انتخاب کنید</string>
+    <string name="daily_limit">محدودیت روزانه</string>
+    <string name="sound_effects">جلوه‌های صوتی</string>
+    <string name="pronunciation">تلفظ تبدیل متن به گفتار</string>
+    <string name="save_settings">ذخیره تنظیمات</string>
+    <string name="settings_saved">تنظیمات با موفقیت ذخیره شد!</string>
+
+    <!-- Common -->
+    <string name="ok">تأیید</string>
+    <string name="cancel">لغو</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="close">بستن</string>
+
+    <!-- Template strings (required by Android templates) -->
+    <string name="first_fragment_label">اولین قطعه</string>
+    <string name="second_fragment_label">دومین قطعه</string>
+    <string name="next">بعدی</string>
+    <string name="previous">قبلی</string>
+    <string name="lorem_ipsum">لورم ایپسوم متن ساختگی برای تولید چاپ است.</string>
+
+</resources>

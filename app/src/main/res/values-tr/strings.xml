@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Leitner</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Leitner Flashcards</string>
+    <string name="box1">Kutu 1 (Günlük)</string>
+    <string name="box2">Kutu 2 (Her 2 gün)</string>
+    <string name="box3">Kutu 3 (Her 4 gün)</string>
+    <string name="box4">Kutu 4 (Her 8 gün)</string>
+    <string name="box5">Kutu 5 (Her 16 gün)</string>
+    <string name="box6">Öğrenildi</string>
+    <string name="review_due_cards">Günümüş Kartları Gözden Geçir</string>
+    <string name="word_library">Kelime Kütüphanesi</string>
+    <string name="add_new_word">Yeni Kelime Ekle</string>
+    <string name="view_statistics">İstatistikler</string>
+    <string name="settings">Ayarlar</string>
+    <string name="words_count">%d kelime</string>
+    <string name="due_today">Bugün %d tane</string>
+
+    <!-- Add Card Activity -->
+    <string name="add_new_card">Yeni Kart Ekle</string>
+    <string name="word">Kelime</string>
+    <string name="translation">Çeviri</string>
+    <string name="example_optional">Örnek (isteğe bağlı)</string>
+    <string name="word_starts_level1">Kelime Seviye 1den başlar (Günlük gözden geçirme)</string>
+    <string name="save_word">Kelimeyi Kaydet</string>
+    <string name="save_and_add_another">Kaydet ve Başka Ekle</string>
+    <string name="please_enter_word">Lütfen bir kelime girin</string>
+    <string name="please_enter_translation">Lütfen bir çeviri girin</string>
+    <string name="word_added_successfully">Kelime başarıyla eklendi!</string>
+    <string name="error_adding_word">Kelime eklenirken hata</string>
+
+    <!-- Study Activity -->
+    <string name="study_cards">Kartları Çalış</string>
+    <string name="study_box">%s Çalış</string>
+    <string name="tap_to_flip">Kartı çevirmek için dokun</string>
+    <string name="correct">Doğru</string>
+    <string name="incorrect">Yanlış</string>
+    <string name="skip">Atla</string>
+    <string name="no_words_to_review">Bu kutuda gözden geçirilecek kelime yok</string>
+    <string name="congratulations_mastered">Tebrikler! Bu kutudaki tüm kelimeler öğrenildi.</string>
+    <string name="study_session_complete">Çalışma oturumu tamamlandı!</string>
+    <string name="cards_reviewed">%d kart gözden geçirildi</string>
+    <string name="no_due_words">Bugün gözden geçirilecek kelime yok. Yarın geri gelin!</string>
+
+    <!-- Word Library Activity -->
+    <string name="word_library_title">Kelime Kütüphanesi</string>
+    <string name="select_language">Dil Seç</string>
+    <string name="available_words">Mevcut Kelimeler</string>
+    <string name="words_available">%d kelime mevcut</string>
+    <string name="add_selected_words">Seçili Kelimeleri Ekle (%d)</string>
+    <string name="error_loading_words">Kelimeler yüklenirken hata</string>
+
+    <!-- Statistics Activity -->
+    <string name="statistics_title">İstatistikler</string>
+    <string name="overall_statistics">Genel İstatistikler</string>
+    <string name="total_words">Toplam Kelimeler</string>
+    <string name="mastered_words">Öğrenilen Kelimeler</string>
+    <string name="learning_progress">Öğrenme İlerlemesi</string>
+    <string name="current_streak">Mevcut Seri</string>
+    <string name="days_streak">%d gün</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="ui_language">Arayüz Dili</string>
+    <string name="choose_language">Bir dil seçin</string>
+    <string name="daily_limit">Günlük Limit</string>
+    <string name="sound_effects">Ses Efektleri</string>
+    <string name="pronunciation">Metin Okuma Telaffuzu</string>
+    <string name="save_settings">Ayarları Kaydet</string>
+    <string name="settings_saved">Ayarlar başarıyla kaydedildi!</string>
+
+    <!-- Common -->
+    <string name="ok">TAMAM</string>
+    <string name="cancel">İptal</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="close">Kapat</string>
+
+</resources>

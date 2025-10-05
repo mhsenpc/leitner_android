@@ -17,7 +17,7 @@ import sibpardazan.gharb.leitner.database.DatabaseHelper;
 import sibpardazan.gharb.leitner.databinding.ActivityMainBinding;
 import sibpardazan.gharb.leitner.models.Card;
 
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends BaseActivity {
 
     private ActivityMainBinding binding;
     private DatabaseHelper dbHelper;

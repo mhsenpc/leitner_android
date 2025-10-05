@@ -17,7 +17,7 @@ import sibpardazan.gharb.leitner.database.DatabaseHelper;
 import sibpardazan.gharb.leitner.models.Card;
 import sibpardazan.gharb.leitner.utils.TextToSpeechHelper;
 
-public class StudyActivity extends AppCompatActivity {
+public class StudyActivity extends BaseActivity {
 
     private TextView tvProgress;
     private ProgressBar progressBar;

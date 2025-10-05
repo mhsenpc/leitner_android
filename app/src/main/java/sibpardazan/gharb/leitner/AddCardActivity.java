@@ -13,7 +13,7 @@ import com.google.android.material.textfield.TextInputEditText;
 import sibpardazan.gharb.leitner.database.DatabaseHelper;
 import sibpardazan.gharb.leitner.models.Card;
 
-public class AddCardActivity extends AppCompatActivity {
+public class AddCardActivity extends BaseActivity {
 
     private TextInputEditText etWord;
     private TextInputEditText etTranslation;
