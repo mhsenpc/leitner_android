@@ -118,5 +118,3257 @@
     "translation": "جلوتر، پیشتر",
     "example": "He finished the race ahead of everyone else.",
     "type": "adverb"
+  },
+  {
+    "word": "allow",
+    "translation": "اجازه دادن، permits دادن",
+    "example": "Parents allow their children to play outside.",
+    "type": "verb"
+  },
+  {
+    "word": "almost",
+    "translation": "تقریباً، نزدیک به",
+    "example": "I almost missed the bus this morning.",
+    "type": "adverb"
+  },
+  {
+    "word": "alone",
+    "translation": "تنها، به تنهایی",
+    "example": "She prefers to work alone in the library.",
+    "type": "adjective"
+  },
+  {
+    "word": "along",
+    "translation": "به沿着، همراه با",
+    "example": "We walked along the beach at sunset.",
+    "type": "preposition"
+  },
+  {
+    "word": "already",
+    "translation": "قبلاً، از قبل",
+    "example": "I have already finished my homework.",
+    "type": "adverb"
+  },
+  {
+    "word": "also",
+    "translation": "نیز، همچنین",
+    "example": "She speaks French and also knows Spanish.",
+    "type": "adverb"
+  },
+  {
+    "word": "although",
+    "translation": "اگرچه، با اینکه",
+    "example": "Although it was raining, they went for a walk.",
+    "type": "conjunction"
+  },
+  {
+    "word": "always",
+    "translation": "همیشه، همیشگی",
+    "example": "He always arrives on time for meetings.",
+    "type": "adverb"
+  },
+  {
+    "word": "American",
+    "translation": "آمریکایی",
+    "example": "The American tourists visited the museum.",
+    "type": "adjective"
+  },
+  {
+    "word": "among",
+    "translation": "بین، در میان",
+    "example": "She was the most talented among all the dancers.",
+    "type": "preposition"
+  },
+  {
+    "word": "ancient",
+    "translation": "باستانی، قدیمی",
+    "example": "The ancient ruins attract many visitors each year.",
+    "type": "adjective"
+  },
+  {
+    "word": "angry",
+    "translation": "عصبانی، خشمگین",
+    "example": "The customer was angry about the poor service.",
+    "type": "adjective"
+  },
+  {
+    "word": "animal",
+    "translation": "حیوان",
+    "example": "The zoo has many different species of animals.",
+    "type": "noun"
+  },
+  {
+    "word": "another",
+    "translation": "دیگر، یکی دیگر",
+    "example": "Can I have another piece of cake?",
+    "type": "determiner"
+  },
+  {
+    "word": "answer",
+    "translation": "پاسخ، جواب",
+    "example": "I need to answer this email before noon.",
+    "type": "verb"
+  },
+  {
+    "word": "anxious",
+    "translation": "اضطراب، نگران",
+    "example": "She felt anxious before the job interview.",
+    "type": "adjective"
+  },
+  {
+    "word": "anybody",
+    "translation": "هر کس، هر کسی",
+    "example": "Is anybody home? I need to ask a question.",
+    "type": "pronoun"
+  },
+  {
+    "word": "anymore",
+    "translation": "دیگر، دیگر نه",
+    "example": "I don't eat fast food anymore.",
+    "type": "adverb"
+  },
+  {
+    "word": "anyone",
+    "translation": "هر کس، هر فردی",
+    "example": "Anyone can learn to play the guitar with practice.",
+    "type": "pronoun"
+  },
+  {
+    "word": "anything",
+    "translation": "هر چیزی، هر چه",
+    "example": "I would do anything to help my friend.",
+    "type": "pronoun"
+  },
+  {
+    "word": "anywhere",
+    "translation": "هر کجا، هر جایی",
+    "example": "You can find good coffee anywhere in this city.",
+    "type": "adverb"
+  },
+  {
+    "word": "appear",
+    "translation": "ظاهر شدن، نمایان شدن",
+    "example": "The sun will appear from behind the clouds soon.",
+    "type": "verb"
+  },
+  {
+    "word": "approach",
+    "translation": "نزدیک شدن، رویکرد",
+    "example": "We need to approach this problem systematically.",
+    "type": "verb"
+  },
+  {
+    "word": "appropriate",
+    "translation": "مناسب، مناسب",
+    "example": "Please wear appropriate clothing for the ceremony.",
+    "type": "adjective"
+  },
+  {
+    "word": "area",
+    "translation": "منطقه، ناحیه",
+    "example": "This area of the city is very quiet and safe.",
+    "type": "noun"
+  },
+  {
+    "word": "argue",
+    "translation": "بحث کردن، جدال کردن",
+    "example": "It's not productive to argue about small details.",
+    "type": "verb"
+  },
+  {
+    "word": "army",
+    "translation": "ارتش",
+    "example": "The army protects the country from threats.",
+    "type": "noun"
+  },
+  {
+    "word": "arrange",
+    "translation": "ترتیب دادن، سازماندهی کردن",
+    "example": "Can you arrange a meeting for next week?",
+    "type": "verb"
+  },
+  {
+    "word": "arrive",
+    "translation": "رسیدن، ورود کردن",
+    "example": "The train will arrive at platform 3 in ten minutes.",
+    "type": "verb"
+  },
+  {
+    "word": "artist",
+    "translation": "هنرمند",
+    "example": "The artist painted a beautiful landscape.",
+    "type": "noun"
+  },
+  {
+    "word": "asleep",
+    "translation": "خواب",
+    "example": "The baby fell asleep during the car ride.",
+    "type": "adjective"
+  },
+  {
+    "word": "aspect",
+    "translation": "جنبه، بعد",
+    "example": "We need to consider every aspect of this decision.",
+    "type": "noun"
+  },
+  {
+    "word": "assist",
+    "translation": "کمک کردن، یاری کردن",
+    "example": "The teacher will assist students with their projects.",
+    "type": "verb"
+  },
+  {
+    "word": "associate",
+    "translation": "مرتبط کردن، همراه کردن",
+    "example": "People associate this brand with quality products.",
+    "type": "verb"
+  },
+  {
+    "word": "assume",
+    "translation": "فرض کردن، تصور کردن",
+    "example": "Don't assume everyone agrees with your opinion.",
+    "type": "verb"
+  },
+  {
+    "word": "attempt",
+    "translation": "تلاش کردن، کوشش کردن",
+    "example": "She will attempt to break the world record.",
+    "type": "verb"
+  },
+  {
+    "word": "attend",
+    "translation": "شرکت کردن، حضور داشتن",
+    "example": "I will attend the conference next month.",
+    "type": "verb"
+  },
+  {
+    "word": "attention",
+    "translation": "توجه",
+    "example": "Please pay attention to the safety instructions.",
+    "type": "noun"
+  },
+  {
+    "word": "audience",
+    "translation": "مخاطبان، تماشاگران",
+    "example": "The speaker addressed the large audience.",
+    "type": "noun"
+  },
+  {
+    "word": "average",
+    "translation": "متوسط",
+    "example": "The average temperature in summer is 25°C.",
+    "type": "adjective"
+  },
+  {
+    "word": "avoid",
+    "translation": "اجتناب کردن، دور نگه داشتن",
+    "example": "Try to avoid eating junk food for better health.",
+    "type": "verb"
+  },
+  {
+    "word": "awake",
+    "translation": "بیدار",
+    "example": "I was awake all night studying for the exam.",
+    "type": "adjective"
+  },
+  {
+    "word": "award",
+    "translation": "جایزه، اهدای جایزه",
+    "example": "She won an award for her scientific research.",
+    "type": "noun"
+  },
+  {
+    "word": "aware",
+    "translation": "آگاه، مطلع",
+    "example": "Are you aware of the new company policy?",
+    "type": "adjective"
+  },
+  {
+    "word": "background",
+    "translation": "پیشینه، پس‌زمینه",
+    "example": "The artist uses a dark background for contrast.",
+    "type": "noun"
+  },
+  {
+    "word": "badly",
+    "translation": "بد، به طور بد",
+    "example": "The team played badly in the first half.",
+    "type": "adverb"
+  },
+  {
+    "word": "balance",
+    "translation": "تعادل، توازن",
+    "example": "You need to maintain work-life balance.",
+    "type": "noun"
+  },
+  {
+    "word": "ball",
+    "translation": "توپ",
+    "example": "The children played with a colorful ball in the park.",
+    "type": "noun"
+  },
+  {
+    "word": "band",
+    "translation": "گروه موسیقی، بانداژ",
+    "example": "The band performed at the concert last night.",
+    "type": "noun"
+  },
+  {
+    "word": "bank",
+    "translation": "بانک",
+    "example": "I need to go to the bank to deposit this check.",
+    "type": "noun"
+  },
+  {
+    "word": "barely",
+    "translation": "به سختی، تقریباً نه",
+    "example": "We barely made it to the airport on time.",
+    "type": "adverb"
+  },
+  {
+    "word": "base",
+    "translation": "پایه، اساس",
+    "example": "The company has its base in New York.",
+    "type": "noun"
+  },
+  {
+    "word": "basic",
+    "translation": "بسیاری، بنیادی",
+    "example": "Everyone should learn basic computer skills.",
+    "type": "adjective"
+  },
+  {
+    "word": "battle",
+    "translation": "نبرد، جنگ",
+    "example": "The soldiers fought bravely in the battle.",
+    "type": "noun"
+  },
+  {
+    "word": "beautiful",
+    "translation": "زیبا، زیبایی",
+    "example": "The garden looks beautiful in spring.",
+    "type": "adjective"
+  },
+  {
+    "word": "because",
+    "translation": "چرا، زیرا",
+    "example": "I stayed home because I was feeling sick.",
+    "type": "conjunction"
+  },
+  {
+    "word": "become",
+    "translation": "شدن، تبدیل شدن",
+    "example": "She wants to become a doctor when she grows up.",
+    "type": "verb"
+  },
+  {
+    "word": "before",
+    "translation": "قبل از، پیش از",
+    "example": "Please finish your homework before dinner.",
+    "type": "preposition"
+  },
+  {
+    "word": "begin",
+    "translation": "شروع کردن، آغاز کردن",
+    "example": "The movie will begin at 8 PM sharp.",
+    "type": "verb"
+  },
+  {
+    "word": "behavior",
+    "translation": "رفتار",
+    "example": "His behavior in class has improved recently.",
+    "type": "noun"
+  },
+  {
+    "word": "believe",
+    "translation": "باور کردن، اعتقاد داشتن",
+    "example": "I believe that honesty is the best policy.",
+    "type": "verb"
+  },
+  {
+    "word": "belong",
+    "translation": "تعلق داشتن",
+    "example": "This book belongs to the library.",
+    "type": "verb"
+  },
+  {
+    "word": "benefit",
+    "translation": "مزیت، سود",
+    "example": "Exercise has many health benefits.",
+    "type": "noun"
+  },
+  {
+    "word": "besides",
+    "translation": "علاوه بر این، به علاوه",
+    "example": "I don't want to go out. Besides, it's raining.",
+    "type": "conjunction"
+  },
+  {
+    "word": "billion",
+    "translation": "میلیارد",
+    "example": "The company is worth billions of dollars.",
+    "type": "noun"
+  },
+  {
+    "word": "biology",
+    "translation": "زیست‌شناسی",
+    "example": "She is studying biology at university.",
+    "type": "noun"
+  },
+  {
+    "word": "blanket",
+    "translation": "پتو",
+    "example": "The baby was wrapped in a warm blanket.",
+    "type": "noun"
+  },
+  {
+    "word": "block",
+    "translation": "بلوک، مانع شدن",
+    "example": "The fallen tree blocked the road.",
+    "type": "verb"
+  },
+  {
+    "word": "blood",
+    "translation": "خون",
+    "example": "The doctor needs to test your blood pressure.",
+    "type": "noun"
+  },
+  {
+    "word": "blow",
+    "translation": "وزیدن، دمیدن",
+    "example": "The wind started to blow strongly.",
+    "type": "verb"
+  },
+  {
+    "word": "board",
+    "translation": "تخته، هیئت مدیره",
+    "example": "The teacher wrote on the white board.",
+    "type": "noun"
+  },
+  {
+    "word": "boat",
+    "translation": "قایق",
+    "example": "We went fishing in a small boat.",
+    "type": "noun"
+  },
+  {
+    "word": "body",
+    "translation": "بدن",
+    "example": "Regular exercise keeps your body healthy.",
+    "type": "noun"
+  },
+  {
+    "word": "bone",
+    "translation": "استخوان",
+    "example": "The doctor set the broken bone carefully.",
+    "type": "noun"
+  },
+  {
+    "word": "border",
+    "translation": "مرز",
+    "example": "We crossed the border into Canada.",
+    "type": "noun"
+  },
+  {
+    "word": "borrow",
+    "translation": "قرض گرفتن، وام گرفتن",
+    "example": "Can I borrow your pen for a moment?",
+    "type": "verb"
+  },
+  {
+    "word": "both",
+    "translation": "هر دو، هر دو",
+    "example": "Both my brothers are doctors.",
+    "type": "determiner"
+  },
+  {
+    "word": "bother",
+    "translation": "زحمت دادن، اذیت کردن",
+    "example": "Don't bother me while I'm working.",
+    "type": "verb"
+  },
+  {
+    "word": "bottom",
+    "translation": "پایین، ته",
+    "example": "The key is at the bottom of the page.",
+    "type": "noun"
+  },
+  {
+    "word": "branch",
+    "translation": "شاخه، شعبه",
+    "example": "The bird built a nest on the tree branch.",
+    "type": "noun"
+  },
+  {
+    "word": "brave",
+    "translation": "شجاع، دلیر",
+    "example": "The firefighter showed brave behavior.",
+    "type": "adjective"
+  },
+  {
+    "word": "bread",
+    "translation": "نان",
+    "example": "We bake fresh bread every morning.",
+    "type": "noun"
+  },
+  {
+    "word": "break",
+    "translation": "شکستن، استراحت",
+    "example": "Be careful not to break the glass vase.",
+    "type": "verb"
+  },
+  {
+    "word": "breakfast",
+    "translation": "صبحانه",
+    "example": "I usually have toast for breakfast.",
+    "type": "noun"
+  },
+  {
+    "word": "breath",
+    "translation": "نفس، بازدم",
+    "example": "Take a deep breath and relax.",
+    "type": "noun"
+  },
+  {
+    "word": "breathe",
+    "translation": "نفس کشیدن",
+    "example": "It's important to breathe fresh air.",
+    "type": "verb"
+  },
+  {
+    "word": "brick",
+    "translation": "آجر",
+    "example": "The house was built with red bricks.",
+    "type": "noun"
+  },
+  {
+    "word": "bridge",
+    "translation": "پل",
+    "example": "The bridge connects the two islands.",
+    "type": "noun"
+  },
+  {
+    "word": "brief",
+    "translation": "کوتاه، مختصر",
+    "example": "The manager gave a brief summary of the project.",
+    "type": "adjective"
+  },
+  {
+    "word": "bright",
+    "translation": "روشن، باهوش",
+    "example": "The sun is very bright today.",
+    "type": "adjective"
+  },
+  {
+    "word": "bring",
+    "translation": "آوردن",
+    "example": "Please bring me a glass of water.",
+    "type": "verb"
+  },
+  {
+    "word": "broad",
+    "translation": "گسترده، پهن",
+    "example": "The river is quite broad at this point.",
+    "type": "adjective"
+  },
+  {
+    "word": "broadcast",
+    "translation": "پخش کردن",
+    "example": "The news will be broadcast live tonight.",
+    "type": "verb"
+  },
+  {
+    "word": "broke",
+    "translation": "ورشکست، شکست",
+    "example": "He went broke after the business failed.",
+    "type": "adjective"
+  },
+  {
+    "word": "brother",
+    "translation": "برادر",
+    "example": "My older brother lives in another city.",
+    "type": "noun"
+  },
+  {
+    "word": "brought",
+    "translation": "آورده",
+    "example": "She brought flowers to the hospital.",
+    "type": "verb"
+  },
+  {
+    "word": "brown",
+    "translation": "قهوه‌ای",
+    "example": "I like the color brown for autumn clothes.",
+    "type": "adjective"
+  },
+  {
+    "word": "build",
+    "translation": "ساختن، بنا کردن",
+    "example": "They will build a new school next year.",
+    "type": "verb"
+  },
+  {
+    "word": "building",
+    "translation": "ساختمان",
+    "example": "The tallest building in the city has 100 floors.",
+    "type": "noun"
+  },
+  {
+    "word": "burst",
+    "translation": "ترکیدن، منفجر شدن",
+    "example": "The balloon burst with a loud pop.",
+    "type": "verb"
+  },
+  {
+    "word": "buy",
+    "translation": "خریدن",
+    "example": "I need to buy groceries for dinner.",
+    "type": "verb"
+  },
+  {
+    "word": "cabinet",
+    "translation": "کابینت، کمد",
+    "example": "The kitchen cabinets need to be painted.",
+    "type": "noun"
+  },
+  {
+    "word": "call",
+    "translation": "صدا زدن، تماس گرفتن",
+    "example": "I will call you tomorrow morning.",
+    "type": "verb"
+  },
+  {
+    "word": "calm",
+    "translation": "آرام",
+    "example": "The ocean was calm and peaceful.",
+    "type": "adjective"
+  },
+  {
+    "word": "camera",
+    "translation": "دوربین",
+    "example": "She takes beautiful photos with her camera.",
+    "type": "noun"
+  },
+  {
+    "word": "campaign",
+    "translation": "کمپین، کمپین",
+    "example": "The charity launched a campaign to help the poor.",
+    "type": "noun"
+  },
+  {
+    "word": "can",
+    "translation": "می‌تواند، قوطی",
+    "example": "I can swim very well.",
+    "type": "verb"
+  },
+  {
+    "word": "candle",
+    "translation": "شمع",
+    "example": "The candles lit the dark room beautifully.",
+    "type": "noun"
+  },
+  {
+    "word": "candy",
+    "translation": "آب‌نبات، شیرینی",
+    "example": "Children love to eat candy on Halloween.",
+    "type": "noun"
+  },
+  {
+    "word": "capable",
+    "translation": "قادر، توانا",
+    "example": "She is capable of handling any challenge.",
+    "type": "adjective"
+  },
+  {
+    "word": "capital",
+    "translation": "پایتخت، سرمایه",
+    "example": "Paris is the capital of France.",
+    "type": "noun"
+  },
+  {
+    "word": "captain",
+    "translation": "کاپیتان، ناخدا",
+    "example": "The captain guided the ship safely to harbor.",
+    "type": "noun"
+  },
+  {
+    "word": "capture",
+    "translation": "گرفتن، اسیر کردن",
+    "example": "The photographer captured the perfect moment.",
+    "type": "verb"
+  },
+  {
+    "word": "carbon",
+    "translation": "کربن",
+    "example": "Carbon is essential for life on Earth.",
+    "type": "noun"
+  },
+  {
+    "word": "care",
+    "translation": "مراقبت، اهمیت دادن",
+    "example": "She takes good care of her elderly parents.",
+    "type": "noun"
+  },
+  {
+    "word": "careful",
+    "translation": "مراقب، محتاط",
+    "example": "Be careful when crossing the street.",
+    "type": "adjective"
+  },
+  {
+    "word": "carry",
+    "translation": "حمل کردن، بردن",
+    "example": "Can you help me carry these heavy bags?",
+    "type": "verb"
+  },
+  {
+    "word": "case",
+    "translation": "مورد، کیف، پرونده",
+    "example": "In case of emergency, call this number.",
+    "type": "noun"
+  },
+  {
+    "word": "castle",
+    "translation": "قلعه",
+    "example": "The ancient castle stands on the hill.",
+    "type": "noun"
+  },
+  {
+    "word": "catch",
+    "translation": "گرفتن، گرفتن",
+    "example": "The goalkeeper caught the ball easily.",
+    "type": "verb"
+  },
+  {
+    "word": "cause",
+    "translation": "علت، باعث شدن",
+    "example": "Smoking can cause serious health problems.",
+    "type": "verb"
+  },
+  {
+    "word": "ceiling",
+    "translation": "سقف",
+    "example": "The ceiling fan needs to be cleaned.",
+    "type": "noun"
+  },
+  {
+    "word": "cell",
+    "translation": "سلول، سلول",
+    "example": "The human body contains billions of cells.",
+    "type": "noun"
+  },
+  {
+    "word": "center",
+    "translation": "مرکز",
+    "example": "The shopping center is very busy on weekends.",
+    "type": "noun"
+  },
+  {
+    "word": "century",
+    "translation": "قرن",
+    "example": "The castle was built in the 15th century.",
+    "type": "noun"
+  },
+  {
+    "word": "certain",
+    "translation": "معین، مشخص",
+    "example": "I am certain that I locked the door.",
+    "type": "adjective"
+  },
+  {
+    "word": "chain",
+    "translation": "زنجیره",
+    "example": "The prisoner broke free from his chains.",
+    "type": "noun"
+  },
+  {
+    "word": "chair",
+    "translation": "صندلی",
+    "example": "Please have a seat in this comfortable chair.",
+    "type": "noun"
+  },
+  {
+    "word": "challenge",
+    "translation": "چالش",
+    "example": "Learning a new language is a fun challenge.",
+    "type": "noun"
+  },
+  {
+    "word": "chance",
+    "translation": "شانس، فرصت",
+    "example": "You should take every chance to learn something new.",
+    "type": "noun"
+  },
+  {
+    "word": "change",
+    "translation": "تغییر دادن، تغییر",
+    "example": "People change their minds frequently.",
+    "type": "verb"
+  },
+  {
+    "word": "chapter",
+    "translation": "فصل",
+    "example": "We need to read three chapters for tomorrow.",
+    "type": "noun"
+  },
+  {
+    "word": "character",
+    "translation": "شخصیت، کاراکتر",
+    "example": "She has a very kind and honest character.",
+    "type": "noun"
+  },
+  {
+    "word": "charge",
+    "translation": "شارژ، مسئولیت",
+    "example": "The restaurant charges $20 for this dish.",
+    "type": "verb"
+  },
+  {
+    "word": "chart",
+    "translation": "نمودار",
+    "example": "The chart shows the company's growth over time.",
+    "type": "noun"
+  },
+  {
+    "word": "check",
+    "translation": "بررسی کردن، چک",
+    "example": "Please check your email for the message.",
+    "type": "verb"
+  },
+  {
+    "word": "cheese",
+    "translation": "پنیر",
+    "example": "I love Italian pizza with extra cheese.",
+    "type": "noun"
+  },
+  {
+    "word": "chemical",
+    "translation": "شیمیایی",
+    "example": "The laboratory uses special chemicals for experiments.",
+    "type": "adjective"
+  },
+  {
+    "word": "chemistry",
+    "translation": "شیمی",
+    "example": "Chemistry is her favorite subject in school.",
+    "type": "noun"
+  },
+  {
+    "word": "chest",
+    "translation": "سینه، صندوقچه",
+    "example": "He has a broad chest from regular exercise.",
+    "type": "noun"
+  },
+  {
+    "word": "chicken",
+    "translation": "مرغ",
+    "example": "We're having chicken for dinner tonight.",
+    "type": "noun"
+  },
+  {
+    "word": "chief",
+    "translation": "رئیس، اصلی",
+    "example": "The chief editor reviews all articles.",
+    "type": "noun"
+  },
+  {
+    "word": "child",
+    "translation": "کودک",
+    "example": "Every child deserves love and education.",
+    "type": "noun"
+  },
+  {
+    "word": "choice",
+    "translation": "انتخاب، گزینه",
+    "example": "Making the right choice is important.",
+    "type": "noun"
+  },
+  {
+    "word": "choose",
+    "translation": "انتخاب کردن",
+    "example": "You can choose any color you like.",
+    "type": "verb"
+  },
+  {
+    "word": "church",
+    "translation": "کلیسا",
+    "example": "The church bells ring every Sunday morning.",
+    "type": "noun"
+  },
+  {
+    "word": "circle",
+    "translation": "دایره",
+    "example": "The children stood in a circle to play the game.",
+    "type": "noun"
+  },
+  {
+    "word": "citizen",
+    "translation": "شهروند",
+    "example": "Every citizen has the right to vote.",
+    "type": "noun"
+  },
+  {
+    "word": "city",
+    "translation": "شهر",
+    "example": "New York City is known for its skyscrapers.",
+    "type": "noun"
+  },
+  {
+    "word": "claim",
+    "translation": "ادعا کردن",
+    "example": "The company claims their product is the best.",
+    "type": "verb"
+  },
+  {
+    "word": "class",
+    "translation": "کلاس، رده",
+    "example": "My English class starts at 9 AM.",
+    "type": "noun"
+  },
+  {
+    "word": "classroom",
+    "translation": "کلاس درس",
+    "example": "The classroom was full of eager students.",
+    "type": "noun"
+  },
+  {
+    "word": "clean",
+    "translation": "تمیز کردن، تمیز",
+    "example": "Please clean your room before guests arrive.",
+    "type": "verb"
+  },
+  {
+    "word": "clear",
+    "translation": "واضح، پاک کردن",
+    "example": "The instructions were very clear and easy to follow.",
+    "type": "adjective"
+  },
+  {
+    "word": "climb",
+    "translation": "پیمودن، بالا رفتن",
+    "example": "The climbers will attempt to climb Mount Everest.",
+    "type": "verb"
+  },
+  {
+    "word": "clock",
+    "translation": "ساعت",
+    "example": "The clock on the wall shows 3 PM.",
+    "type": "noun"
+  },
+  {
+    "word": "close",
+    "translation": "بستن، نزدیک",
+    "example": "Please close the door when you leave.",
+    "type": "verb"
+  },
+  {
+    "word": "clothes",
+    "translation": "لباس",
+    "example": "She bought new clothes for the vacation.",
+    "type": "noun"
+  },
+  {
+    "word": "cloud",
+    "translation": "ابر",
+    "example": "Dark clouds gathered in the sky.",
+    "type": "noun"
+  },
+  {
+    "word": "coach",
+    "translation": "مربی، مربی",
+    "example": "The basketball coach trained the team hard.",
+    "type": "noun"
+  },
+  {
+    "word": "coast",
+    "translation": "ساحل",
+    "example": "We walked along the beautiful coast.",
+    "type": "noun"
+  },
+  {
+    "word": "coffee",
+    "translation": "قهوه",
+    "example": "I drink coffee every morning to wake up.",
+    "type": "noun"
+  },
+  {
+    "word": "cold",
+    "translation": "سرد، سرماخوردگی",
+    "example": "It's very cold outside today.",
+    "type": "adjective"
+  },
+  {
+    "word": "collect",
+    "translation": "جمع کردن",
+    "example": "Children collect stamps as a hobby.",
+    "type": "verb"
+  },
+  {
+    "word": "college",
+    "translation": "دانشکده، دانشگاه",
+    "example": "She is studying psychology at college.",
+    "type": "noun"
+  },
+  {
+    "word": "colony",
+    "translation": "مستعمره، کلونی",
+    "example": "Ants work together in their colony.",
+    "type": "noun"
+  },
+  {
+    "word": "color",
+    "translation": "رنگ",
+    "example": "Blue is my favorite color.",
+    "type": "noun"
+  },
+  {
+    "word": "column",
+    "translation": "ستون",
+    "example": "The ancient temple had tall marble columns.",
+    "type": "noun"
+  },
+  {
+    "word": "combination",
+    "translation": "ترکیب",
+    "example": "The right combination of ingredients makes perfect bread.",
+    "type": "noun"
+  },
+  {
+    "word": "combine",
+    "translation": "ترکیب کردن",
+    "example": "Combine the flour and sugar in a bowl.",
+    "type": "verb"
+  },
+  {
+    "word": "comfortable",
+    "translation": "راحت",
+    "example": "This chair is very comfortable for reading.",
+    "type": "adjective"
+  },
+  {
+    "word": "coming",
+    "translation": "در حال آمدن",
+    "example": "The bus is coming in five minutes.",
+    "type": "adjective"
+  },
+  {
+    "word": "command",
+    "translation": "فرمان، دستور",
+    "example": "The general gave a command to his soldiers.",
+    "type": "noun"
+  },
+  {
+    "word": "comment",
+    "translation": "نظر، توضیح",
+    "example": "Please leave a comment below the article.",
+    "type": "noun"
+  },
+  {
+    "word": "commercial",
+    "translation": "تجاری",
+    "example": "This area is mainly for commercial use.",
+    "type": "adjective"
+  },
+  {
+    "word": "committee",
+    "translation": "کمیته",
+    "example": "The committee will meet next week to discuss the proposal.",
+    "type": "noun"
+  },
+  {
+    "word": "common",
+    "translation": "مشترک، رایج",
+    "example": "It's common to feel nervous before a presentation.",
+    "type": "adjective"
+  },
+  {
+    "word": "community",
+    "translation": "جامعه، جامعه",
+    "example": "Our community organizes events every month.",
+    "type": "noun"
+  },
+  {
+    "word": "company",
+    "translation": "شرکت، همراهی",
+    "example": "She works for a technology company.",
+    "type": "noun"
+  },
+  {
+    "word": "compare",
+    "translation": "مقایسه کردن",
+    "example": "Let's compare the prices of these two products.",
+    "type": "verb"
+  },
+  {
+    "word": "compete",
+    "translation": "رقابت کردن",
+    "example": "Athletes from around the world compete in the Olympics.",
+    "type": "verb"
+  },
+  {
+    "word": "competition",
+    "translation": "رقابت",
+    "example": "The singing competition starts next Friday.",
+    "type": "noun"
+  },
+  {
+    "word": "complete",
+    "translation": "کامل کردن، کامل",
+    "example": "Please complete the form before submitting.",
+    "type": "verb"
+  },
+  {
+    "word": "complex",
+    "translation": "پیچیده",
+    "example": "The problem was too complex to solve quickly.",
+    "type": "adjective"
+  },
+  {
+    "word": "compose",
+    "translation": "سرودن، نوشتن",
+    "example": "The musician composed a beautiful melody.",
+    "type": "verb"
+  },
+  {
+    "word": "composition",
+    "translation": "ترکیب، مقاله",
+    "example": "The art teacher praised her composition.",
+    "type": "noun"
+  },
+  {
+    "word": "compound",
+    "translation": "ترکیب کردن، مجموعه",
+    "example": "Chemists create new compounds in the laboratory.",
+    "type": "noun"
+  },
+  {
+    "word": "concern",
+    "translation": "نگرانی، نگرانی",
+    "example": "There is growing concern about climate change.",
+    "type": "noun"
+  },
+  {
+    "word": "concert",
+    "translation": "کنسرت",
+    "example": "The rock concert was amazing last night.",
+    "type": "noun"
+  },
+  {
+    "word": "conclude",
+    "translation": "نتیجه گرفتن، تمام کردن",
+    "example": "The detective concluded that the suspect was innocent.",
+    "type": "verb"
+  },
+  {
+    "word": "condition",
+    "translation": "شرایط، وضعیت",
+    "example": "The doctor said the patient's condition is stable.",
+    "type": "noun"
+  },
+  {
+    "word": "conduct",
+    "translation": "انجام دادن، رفتار کردن",
+    "example": "Scientists conduct experiments to test hypotheses.",
+    "type": "verb"
+  },
+  {
+    "word": "conference",
+    "translation": "کنفرانس",
+    "example": "The business conference will be held in Tokyo.",
+    "type": "noun"
+  },
+  {
+    "word": "confidence",
+    "translation": "اعتماد به نفس",
+    "example": "Public speaking requires confidence and practice.",
+    "type": "noun"
+  },
+  {
+    "word": "confident",
+    "translation": "مطمئن، با اعتماد به نفس",
+    "example": "She feels confident about the upcoming exam.",
+    "type": "adjective"
+  },
+  {
+    "word": "confirm",
+    "translation": "تأیید کردن",
+    "example": "Please confirm your appointment by email.",
+    "type": "verb"
+  },
+  {
+    "word": "conflict",
+    "translation": "تعارض، درگیری",
+    "example": "The conflict between the two countries lasted for years.",
+    "type": "noun"
+  },
+  {
+    "word": "confuse",
+    "translation": "سردرگم کردن",
+    "example": "The complex instructions confused many people.",
+    "type": "verb"
+  },
+  {
+    "word": "congratulate",
+    "translation": "تبریک گفتن",
+    "example": "I want to congratulate you on your success.",
+    "type": "verb"
+  },
+  {
+    "word": "congress",
+    "translation": "کنگره",
+    "example": "The congress will vote on the new law tomorrow.",
+    "type": "noun"
+  },
+  {
+    "word": "connect",
+    "translation": "اتصال دادن",
+    "example": "The bridge connects the two parts of the city.",
+    "type": "verb"
+  },
+  {
+    "word": "connection",
+    "translation": "اتصال، ارتباط",
+    "example": "The internet connection is very slow today.",
+    "type": "noun"
+  },
+  {
+    "word": "consequence",
+    "translation": "نتیجه، پیامد",
+    "example": "Every action has its consequences.",
+    "type": "noun"
+  },
+  {
+    "word": "consider",
+    "translation": "در نظر گرفتن",
+    "example": "Please consider my proposal carefully.",
+    "type": "verb"
+  },
+  {
+    "word": "consist",
+    "translation": "تشکیل شدن از",
+    "example": "The team consists of ten players.",
+    "type": "verb"
+  },
+  {
+    "word": "consistent",
+    "translation": "منطقی، سازگار",
+    "example": "Her work is always consistent and high-quality.",
+    "type": "adjective"
+  },
+  {
+    "word": "constant",
+    "translation": "ثابت، مداوم",
+    "example": "The constant noise from the construction is annoying.",
+    "type": "adjective"
+  },
+  {
+    "word": "construct",
+    "translation": "ساختن، بنا کردن",
+    "example": "They will construct a new bridge over the river.",
+    "type": "verb"
+  },
+  {
+    "word": "construction",
+    "translation": "ساخت، سازندگی",
+    "example": "The construction of the new hospital will take two years.",
+    "type": "noun"
+  },
+  {
+    "word": "contain",
+    "translation": "شامل شدن",
+    "example": "The box contains old photographs and letters.",
+    "type": "verb"
+  },
+  {
+    "word": "content",
+    "translation": "محتوا، راضی",
+    "example": "The website has interesting content for learners.",
+    "type": "noun"
+  },
+  {
+    "word": "contest",
+    "translation": "مسابقه",
+    "example": "She won first prize in the art contest.",
+    "type": "noun"
+  },
+  {
+    "word": "context",
+    "translation": "بافتار، زمینه",
+    "example": "Understanding the context helps explain the situation.",
+    "type": "noun"
+  },
+  {
+    "word": "continue",
+    "translation": "ادامه دادن",
+    "example": "The story continues in the next chapter.",
+    "type": "verb"
+  },
+  {
+    "word": "contract",
+    "translation": "قرارداد، منقبض شدن",
+    "example": "Please read the contract carefully before signing.",
+    "type": "noun"
+  },
+  {
+    "word": "contrast",
+    "translation": "تضاد، مقابله کردن",
+    "example": "The contrast between light and dark creates drama.",
+    "type": "noun"
+  },
+  {
+    "word": "contribute",
+    "translation": "مشارکت کردن",
+    "example": "Everyone should contribute to keeping the environment clean.",
+    "type": "verb"
+  },
+  {
+    "word": "control",
+    "translation": "کنترل کردن",
+    "example": "The driver has full control of the vehicle.",
+    "type": "verb"
+  },
+  {
+    "word": "convenient",
+    "translation": "م方便",
+    "example": "Online shopping is very convenient for busy people.",
+    "type": "adjective"
+  },
+  {
+    "word": "conversation",
+    "translation": "گفتگو",
+    "example": "We had an interesting conversation about politics.",
+    "type": "noun"
+  },
+  {
+    "word": "convert",
+    "translation": "تبدیل کردن",
+    "example": "You can convert miles to kilometers using this formula.",
+    "type": "verb"
+  },
+  {
+    "word": "cook",
+    "translation": "پختن، آشپز",
+    "example": "My father cooks delicious meals on weekends.",
+    "type": "verb"
+  },
+  {
+    "word": "cool",
+    "translation": "خنک، خنک",
+    "example": "The evening air feels cool and refreshing.",
+    "type": "adjective"
+  },
+  {
+    "word": "cooperate",
+    "translation": "همکاری کردن",
+    "example": "The two companies decided to cooperate on the project.",
+    "type": "verb"
+  },
+  {
+    "word": "copy",
+    "translation": "کپی کردن، نسخه",
+    "example": "Please make a copy of these documents.",
+    "type": "verb"
+  },
+  {
+    "word": "corner",
+    "translation": "گوشه",
+    "example": "The bookstore is on the corner of Main Street.",
+    "type": "noun"
+  },
+  {
+    "word": "correct",
+    "translation": "صحیح، تصحیح کردن",
+    "example": "Please correct any mistakes in your essay.",
+    "type": "adjective"
+  },
+  {
+    "word": "cost",
+    "translation": "هزینه، هزینه کردن",
+    "example": "The cost of living has increased recently.",
+    "type": "noun"
+  },
+  {
+    "word": "cotton",
+    "translation": "پنبه",
+    "example": "This shirt is made of 100% cotton.",
+    "type": "noun"
+  },
+  {
+    "word": "could",
+    "translation": "می‌توانست",
+    "example": "I could play piano when I was younger.",
+    "type": "verb"
+  },
+  {
+    "word": "count",
+    "translation": "شمارش کردن",
+    "example": "Can you count to twenty in Spanish?",
+    "type": "verb"
+  },
+  {
+    "word": "counter",
+    "translation": "پیشخوان",
+    "example": "The coffee shop has a long counter.",
+    "type": "noun"
+  },
+  {
+    "word": "country",
+    "translation": "کشور",
+    "example": "Japan is an island country in East Asia.",
+    "type": "noun"
+  },
+  {
+    "word": "couple",
+    "translation": "زوج، زوج",
+    "example": "The couple celebrated their tenth anniversary.",
+    "type": "noun"
+  },
+  {
+    "word": "courage",
+    "translation": "شجاعت",
+    "example": "It takes courage to stand up for what you believe in.",
+    "type": "noun"
+  },
+  {
+    "word": "course",
+    "translation": "دوره، مسیر",
+    "example": "I'm taking an online course to learn programming.",
+    "type": "noun"
+  },
+  {
+    "word": "court",
+    "translation": "دادگاه، زمین بازی",
+    "example": "The tennis players entered the court for the match.",
+    "type": "noun"
+  },
+  {
+    "word": "cover",
+    "translation": "پوشاندن، جلد",
+    "example": "Snow covered the entire landscape.",
+    "type": "verb"
+  },
+  {
+    "word": "crack",
+    "translation": "شکاف، ترک خوردن",
+    "example": "There's a crack in the wall that needs repair.",
+    "type": "noun"
+  },
+  {
+    "word": "craft",
+    "translation": "صنعت، صنعت",
+    "example": "The artist makes beautiful crafts from wood.",
+    "type": "noun"
+  },
+  {
+    "word": "crash",
+    "translation": "سقوط کردن، تصادف",
+    "example": "The computer crashed and I lost my work.",
+    "type": "verb"
+  },
+  {
+    "word": "crazy",
+    "translation": "دیوانه، عجیب",
+    "example": "The loud music was driving me crazy.",
+    "type": "adjective"
+  },
+  {
+    "word": "cream",
+    "translation": "خامه",
+    "example": "Would you like some cream in your coffee?",
+    "type": "noun"
+  },
+  {
+    "word": "create",
+    "translation": "ایجاد کردن",
+    "example": "Artists create beautiful works of art.",
+    "type": "verb"
+  },
+  {
+    "word": "creature",
+    "translation": "موجود، مخلوق",
+    "example": "The forest is home to many wild creatures.",
+    "type": "noun"
+  },
+  {
+    "word": "crew",
+    "translation": "خدمه، گروه",
+    "example": "The ship's crew worked together during the storm.",
+    "type": "noun"
+  },
+  {
+    "word": "crime",
+    "translation": "جرم",
+    "example": "The police are investigating the crime.",
+    "type": "noun"
+  },
+  {
+    "word": "critical",
+    "translation": "بحرانی، انتقادی",
+    "example": "The patient is in critical condition.",
+    "type": "adjective"
+  },
+  {
+    "word": "crop",
+    "translation": "محصول زراعی",
+    "example": "Farmers harvest their crops in autumn.",
+    "type": "noun"
+  },
+  {
+    "word": "cross",
+    "translation": "عرضی کردن، صلیب",
+    "example": "Be careful when you cross the street.",
+    "type": "verb"
+  },
+  {
+    "word": "crowd",
+    "translation": "جمعیت",
+    "example": "The crowd cheered loudly for the winning team.",
+    "type": "noun"
+  },
+  {
+    "word": "crown",
+    "translation": "تاج",
+    "example": "The queen wore a beautiful golden crown.",
+    "type": "noun"
+  },
+  {
+    "word": "crude",
+    "translation": "خام، ابتدایی",
+    "example": "The country exports crude oil to many nations.",
+    "type": "adjective"
+  },
+  {
+    "word": "cruel",
+    "translation": "بی‌رحم",
+    "example": "It's cruel to harm helpless animals.",
+    "type": "adjective"
+  },
+  {
+    "word": "crush",
+    "translation": "خرد کردن",
+    "example": "The machine crushes plastic bottles for recycling.",
+    "type": "verb"
+  },
+  {
+    "word": "culture",
+    "translation": "فرهنگ",
+    "example": "Travel helps you understand different cultures.",
+    "type": "noun"
+  },
+  {
+    "word": "curious",
+    "translation": "کنجکاو",
+    "example": "Children are naturally curious about everything.",
+    "type": "adjective"
+  },
+  {
+    "word": "current",
+    "translation": "جاری، فعلی",
+    "example": "The current situation requires immediate attention.",
+    "type": "adjective"
+  },
+  {
+    "word": "curve",
+    "translation": "منحنی",
+    "example": "The road has many dangerous curves.",
+    "type": "noun"
+  },
+  {
+    "word": "custom",
+    "translation": "عادت، سفارشی",
+    "example": "It's a local custom to celebrate the spring festival.",
+    "type": "noun"
+  },
+  {
+    "word": "customer",
+    "translation": "مشتری",
+    "example": "The customer service representative was very helpful.",
+    "type": "noun"
+  },
+  {
+    "word": "cut",
+    "translation": "بریدن",
+    "example": "Please cut the cake into equal pieces.",
+    "type": "verb"
+  },
+  {
+    "word": "cycle",
+    "translation": "چرخه",
+    "example": "The water cycle is essential for life on Earth.",
+    "type": "noun"
+  },
+  {
+    "word": "damage",
+    "translation": "آسیب، آسیب زدن",
+    "example": "The storm caused serious damage to the houses.",
+    "type": "noun"
+  },
+  {
+    "word": "dance",
+    "translation": "رقصیدن",
+    "example": "They love to dance salsa on weekends.",
+    "type": "verb"
+  },
+  {
+    "word": "danger",
+    "translation": "خطر",
+    "example": "Swimming in this river can be dangerous.",
+    "type": "noun"
+  },
+  {
+    "word": "dangerous",
+    "translation": "خطرناک",
+    "example": "Driving too fast is dangerous.",
+    "type": "adjective"
+  },
+  {
+    "word": "dark",
+    "translation": "تاریک",
+    "example": "The room was dark and quiet.",
+    "type": "adjective"
+  },
+  {
+    "word": "data",
+    "translation": "داده‌ها",
+    "example": "The scientist analyzed the research data carefully.",
+    "type": "noun"
+  },
+  {
+    "word": "date",
+    "translation": "تاریخ، قرار",
+    "example": "What is the date today?",
+    "type": "noun"
+  },
+  {
+    "word": "daughter",
+    "translation": "دختر",
+    "example": "Their daughter is studying medicine at university.",
+    "type": "noun"
+  },
+  {
+    "word": "dawn",
+    "translation": "سحر، سپیده دم",
+    "example": "We woke up at dawn to watch the sunrise.",
+    "type": "noun"
+  },
+  {
+    "word": "day",
+    "translation": "روز",
+    "example": "I have a busy day ahead of me.",
+    "type": "noun"
+  },
+  {
+    "word": "dead",
+    "translation": "مرده",
+    "example": "The batteries in my phone are dead.",
+    "type": "adjective"
+  },
+  {
+    "word": "deal",
+    "translation": "معامله، مواجه شدن",
+    "example": "We need to deal with this problem immediately.",
+    "type": "verb"
+  },
+  {
+    "word": "dear",
+    "translation": "عزیز، گران",
+    "example": "My dear friend helped me through difficult times.",
+    "type": "adjective"
+  },
+  {
+    "word": "death",
+    "translation": "مرگ",
+    "example": "The death of a loved one is always difficult.",
+    "type": "noun"
+  },
+  {
+    "word": "decide",
+    "translation": "تصمیم گرفتن",
+    "example": "We need to decide where to go for vacation.",
+    "type": "verb"
+  },
+  {
+    "word": "decision",
+    "translation": "تصمیم",
+    "example": "Making the right decision can change your life.",
+    "type": "noun"
+  },
+  {
+    "word": "declare",
+    "translation": "اعلام کردن",
+    "example": "The government declared a state of emergency.",
+    "type": "verb"
+  },
+  {
+    "word": "decline",
+    "translation": "کاهش، کاهش یافتن",
+    "example": "The company's profits showed a decline last quarter.",
+    "type": "noun"
+  },
+  {
+    "word": "decorate",
+    "translation": "تزئین کردن",
+    "example": "We decorate the house for Christmas every year.",
+    "type": "verb"
+  },
+  {
+    "word": "decrease",
+    "translation": "کاهش دادن",
+    "example": "The population of the town has decreased.",
+    "type": "verb"
+  },
+  {
+    "word": "deep",
+    "translation": "عمیق",
+    "example": "The ocean is very deep in some areas.",
+    "type": "adjective"
+  },
+  {
+    "word": "defeat",
+    "translation": "شکست دادن",
+    "example": "The army defeated the enemy in the final battle.",
+    "type": "verb"
+  },
+  {
+    "word": "defend",
+    "translation": "دفاع کردن",
+    "example": "The lawyer will defend her client in court.",
+    "type": "verb"
+  },
+  {
+    "word": "defense",
+    "translation": "دفاع",
+    "example": "The country has a strong defense system.",
+    "type": "noun"
+  },
+  {
+    "word": "define",
+    "translation": "تعریف کردن",
+    "example": "Can you define this word for me?",
+    "type": "verb"
+  },
+  {
+    "word": "definitely",
+    "translation": "قطعاً",
+    "example": "I will definitely attend your wedding.",
+    "type": "adverb"
+  },
+  {
+    "word": "degree",
+    "translation": "درجه، مدرک",
+    "example": "Water boils at 100 degrees Celsius.",
+    "type": "noun"
+  },
+  {
+    "word": "delay",
+    "translation": "تأخیر، تأخیر کردن",
+    "example": "The flight was delayed due to bad weather.",
+    "type": "noun"
+  },
+  {
+    "word": "delicate",
+    "translation": "حساس، ظریف",
+    "example": "The delicate glass vase requires careful handling.",
+    "type": "adjective"
+  },
+  {
+    "word": "delicious",
+    "translation": "خوشمزه",
+    "example": "The cake tastes absolutely delicious.",
+    "type": "adjective"
+  },
+  {
+    "word": "delight",
+    "translation": "خوشحالی، خوشحال کردن",
+    "example": "The children watched the fireworks with delight.",
+    "type": "noun"
+  },
+  {
+    "word": "deliver",
+    "translation": "تحویل دادن",
+    "example": "The mail carrier delivers packages every morning.",
+    "type": "verb"
+  },
+  {
+    "word": "demand",
+    "translation": "تقاضا، تقاضا کردن",
+    "example": "There is high demand for skilled workers.",
+    "type": "noun"
+  },
+  {
+    "word": "demonstrate",
+    "translation": "نشان دادن، اثبات کردن",
+    "example": "The teacher demonstrated the experiment to the class.",
+    "type": "verb"
+  },
+  {
+    "word": "dense",
+    "translation": "تراکم، متراکم",
+    "example": "The forest is too dense to walk through easily.",
+    "type": "adjective"
+  },
+  {
+    "word": "department",
+    "translation": "بخش، دپارتمان",
+    "example": "She works in the marketing department.",
+    "type": "noun"
+  },
+  {
+    "word": "depend",
+    "translation": "وابسته بودن",
+    "example": "Children depend on their parents for care.",
+    "type": "verb"
+  },
+  {
+    "word": "depth",
+    "translation": "عمق",
+    "example": "The depth of the lake is unknown.",
+    "type": "noun"
+  },
+  {
+    "word": "derive",
+    "translation": "استخراج کردن",
+    "example": "We derive pleasure from helping others.",
+    "type": "verb"
+  },
+  {
+    "word": "descend",
+    "translation": "فرود آمدن",
+    "example": "The plane began to descend towards the airport.",
+    "type": "verb"
+  },
+  {
+    "word": "describe",
+    "translation": "توصیف کردن",
+    "example": "Can you describe what happened yesterday?",
+    "type": "verb"
+  },
+  {
+    "word": "desert",
+    "translation": "بیابان، ترک کردن",
+    "example": "Camels are well-adapted to life in the desert.",
+    "type": "noun"
+  },
+  {
+    "word": "deserve",
+    "translation": "استحقاق داشتن",
+    "example": "Hard-working students deserve good grades.",
+    "type": "verb"
+  },
+  {
+    "word": "design",
+    "translation": "طراحی کردن، طرح",
+    "example": "The architect designed a beautiful building.",
+    "type": "verb"
+  },
+  {
+    "word": "desire",
+    "translation": "میل، آرزو",
+    "example": "She has a strong desire to travel the world.",
+    "type": "noun"
+  },
+  {
+    "word": "desk",
+    "translation": "میز",
+    "example": "I keep my computer on the desk.",
+    "type": "noun"
+  },
+  {
+    "word": "desperate",
+    "translation": "ناامید، بیچاره",
+    "example": "The desperate refugees needed food and shelter.",
+    "type": "adjective"
+  },
+  {
+    "word": "destroy",
+    "translation": "نابود کردن",
+    "example": "The fire destroyed the entire building.",
+    "type": "verb"
+  },
+  {
+    "word": "detail",
+    "translation": "جزئیات",
+    "example": "Please explain the details of the plan.",
+    "type": "noun"
+  },
+  {
+    "word": "detect",
+    "translation": "تشخیص دادن",
+    "example": "The security system can detect any movement.",
+    "type": "verb"
+  },
+  {
+    "word": "determine",
+    "translation": "تعیین کردن",
+    "example": "The doctor will determine the best treatment.",
+    "type": "verb"
+  },
+  {
+    "word": "develop",
+    "translation": "توسعه دادن",
+    "example": "The company plans to develop new products.",
+    "type": "verb"
+  },
+  {
+    "word": "development",
+    "translation": "توسعه",
+    "example": "The city has seen rapid development in recent years.",
+    "type": "noun"
+  },
+  {
+    "word": "device",
+    "translation": "دستگاه",
+    "example": "This device measures blood pressure accurately.",
+    "type": "noun"
+  },
+  {
+    "word": "devote",
+    "translation": "اختصاص دادن",
+    "example": "She devotes her free time to volunteering.",
+    "type": "verb"
+  },
+  {
+    "word": "diagram",
+    "translation": "نمودار",
+    "example": "The biology textbook contains detailed diagrams.",
+    "type": "noun"
+  },
+  {
+    "word": "dialogue",
+    "translation": "گفتگو",
+    "example": "The movie has excellent dialogue between characters.",
+    "type": "noun"
+  },
+  {
+    "word": "diamond",
+    "translation": "الماس",
+    "example": "The diamond ring sparkled in the sunlight.",
+    "type": "noun"
+  },
+  {
+    "word": "diary",
+    "translation": "روزنامه",
+    "example": "She writes in her diary every night before bed.",
+    "type": "noun"
+  },
+  {
+    "word": "dictionary",
+    "translation": "دیکشنری",
+    "example": "I use a dictionary to learn new words.",
+    "type": "noun"
+  },
+  {
+    "word": "die",
+    "translation": "مردن",
+    "example": "Plants die without water and sunlight.",
+    "type": "verb"
+  },
+  {
+    "word": "diet",
+    "translation": "رژیم غذایی",
+    "example": "A balanced diet is important for good health.",
+    "type": "noun"
+  },
+  {
+    "word": "differ",
+    "translation": "تفاوت داشتن",
+    "example": "People have different opinions on this matter.",
+    "type": "verb"
+  },
+  {
+    "word": "difference",
+    "translation": "تفاوت",
+    "example": "There's a big difference between these two products.",
+    "type": "noun"
+  },
+  {
+    "word": "different",
+    "translation": "مختلف",
+    "example": "We come from different cultural backgrounds.",
+    "type": "adjective"
+  },
+  {
+    "word": "difficult",
+    "translation": "دشوار",
+    "example": "The math problem was very difficult to solve.",
+    "type": "adjective"
+  },
+  {
+    "word": "difficulty",
+    "translation": "دشواری",
+    "example": "The team faced many difficulties during the project.",
+    "type": "noun"
+  },
+  {
+    "word": "dig",
+    "translation": "کندن",
+    "example": "The archaeologists will dig for ancient artifacts.",
+    "type": "verb"
+  },
+  {
+    "word": "digital",
+    "translation": "دیجیتال",
+    "example": "Digital cameras have replaced film cameras.",
+    "type": "adjective"
+  },
+  {
+    "word": "dimension",
+    "translation": "بعد، ابعاد",
+    "example": "The box has three dimensions: length, width, and height.",
+    "type": "noun"
+  },
+  {
+    "word": "dinner",
+    "translation": "شام",
+    "example": "We're having pasta for dinner tonight.",
+    "type": "noun"
+  },
+  {
+    "word": "direct",
+    "translation": "مستقیم، هدایت کردن",
+    "example": "Please follow the direct path to the beach.",
+    "type": "adjective"
+  },
+  {
+    "word": "direction",
+    "translation": "جهت",
+    "example": "Could you give me directions to the station?",
+    "type": "noun"
+  },
+  {
+    "word": "directly",
+    "translation": "مستقیماً",
+    "example": "The train goes directly to the city center.",
+    "type": "adverb"
+  },
+  {
+    "word": "director",
+    "translation": "مدیر",
+    "example": "The film director won an award for best movie.",
+    "type": "noun"
+  },
+  {
+    "word": "dirty",
+    "translation": "کثیف",
+    "example": "The children came inside with dirty shoes.",
+    "type": "adjective"
+  },
+  {
+    "word": "disappear",
+    "translation": "ناپدید شدن",
+    "example": "The sun disappeared behind the clouds.",
+    "type": "verb"
+  },
+  {
+    "word": "disappoint",
+    "translation": "ناامید کردن",
+    "example": "I don't want to disappoint my parents.",
+    "type": "verb"
+  },
+  {
+    "word": "disaster",
+    "translation": "فاجعه",
+    "example": "The earthquake caused a terrible disaster.",
+    "type": "noun"
+  },
+  {
+    "word": "discover",
+    "translation": "کشف کردن",
+    "example": "Scientists discover new species every year.",
+    "type": "verb"
+  },
+  {
+    "word": "discovery",
+    "translation": "کشف",
+    "example": "The discovery of penicillin saved many lives.",
+    "type": "noun"
+  },
+  {
+    "word": "discuss",
+    "translation": "بحث کردن",
+    "example": "Let's discuss this matter in private.",
+    "type": "verb"
+  },
+  {
+    "word": "discussion",
+    "translation": "بحث",
+    "example": "We had a productive discussion about the project.",
+    "type": "noun"
+  },
+  {
+    "word": "disease",
+    "translation": "بیماری",
+    "example": "Regular exercise can help prevent heart disease.",
+    "type": "noun"
+  },
+  {
+    "word": "dish",
+    "translation": "غذا، بشقاب",
+    "example": "This restaurant serves delicious Italian dishes.",
+    "type": "noun"
+  },
+  {
+    "word": "dismiss",
+    "translation": "رفت کردن، اخراج کردن",
+    "example": "The teacher dismissed the class early today.",
+    "type": "verb"
+  },
+  {
+    "word": "display",
+    "translation": "نمایش دادن",
+    "example": "The museum displays ancient artifacts.",
+    "type": "verb"
+  },
+  {
+    "word": "distance",
+    "translation": "فاصله",
+    "example": "The distance between the two cities is 200 miles.",
+    "type": "noun"
+  },
+  {
+    "word": "distant",
+    "translation": "دور",
+    "example": "The mountains look distant in the fog.",
+    "type": "adjective"
+  },
+  {
+    "word": "distinct",
+    "translation": "متمایز",
+    "example": "Each flower has a distinct fragrance.",
+    "type": "adjective"
+  },
+  {
+    "word": "distinguish",
+    "translation": "تمایز قائل شدن",
+    "example": "It's important to distinguish between right and wrong.",
+    "type": "verb"
+  },
+  {
+    "word": "distribute",
+    "translation": "توزیع کردن",
+    "example": "The organization distributes food to the poor.",
+    "type": "verb"
+  },
+  {
+    "word": "district",
+    "translation": "منطقه",
+    "example": "The financial district is busy during business hours.",
+    "type": "noun"
+  },
+  {
+    "word": "disturb",
+    "translation": "مختل کردن",
+    "example": "Please don't disturb the sleeping baby.",
+    "type": "verb"
+  },
+  {
+    "word": "divide",
+    "translation": "تقسیم کردن",
+    "example": "Let's divide the pizza into eight slices.",
+    "type": "verb"
+  },
+  {
+    "word": "division",
+    "translation": "بخش، تقسیم",
+    "example": "The company has several divisions worldwide.",
+    "type": "noun"
+  },
+  {
+    "word": "divorce",
+    "translation": "طلاق",
+    "example": "The couple decided to get a divorce.",
+    "type": "noun"
+  },
+  {
+    "word": "do",
+    "translation": "انجام دادن",
+    "example": "I have many things to do today.",
+    "type": "verb"
+  },
+  {
+    "word": "doctor",
+    "translation": "دکتر",
+    "example": "The doctor prescribed medicine for my illness.",
+    "type": "noun"
+  },
+  {
+    "word": "document",
+    "translation": "سند، مستند",
+    "example": "Please sign the document at the bottom.",
+    "type": "noun"
+  },
+  {
+    "word": "dollar",
+    "translation": "دلار",
+    "example": "The book costs twenty dollars.",
+    "type": "noun"
+  },
+  {
+    "word": "domestic",
+    "translation": "داخلی",
+    "example": "The company sells both domestic and international products.",
+    "type": "adjective"
+  },
+  {
+    "word": "dominant",
+    "translation": "مسلط",
+    "example": "The dominant team won the championship.",
+    "type": "adjective"
+  },
+  {
+    "word": "donate",
+    "translation": "اهدا کردن",
+    "example": "Please donate blood to save lives.",
+    "type": "verb"
+  },
+  {
+    "word": "door",
+    "translation": "در",
+    "example": "Please close the door behind you.",
+    "type": "noun"
+  },
+  {
+    "word": "double",
+    "translation": "دو برابر کردن، دو برابر",
+    "example": "The recipe calls for double the amount of sugar.",
+    "type": "verb"
+  },
+  {
+    "word": "doubt",
+    "translation": "شک",
+    "example": "I have no doubt that you'll succeed.",
+    "type": "noun"
+  },
+  {
+    "word": "down",
+    "translation": "پایین",
+    "example": "The ball rolled down the hill.",
+    "type": "adverb"
+  },
+  {
+    "word": "dozen",
+    "translation": "دوجین",
+    "example": "I bought a dozen eggs at the market.",
+    "type": "noun"
+  },
+  {
+    "word": "draft",
+    "translation": "پیش نویس",
+    "example": "The writer is working on the first draft of her novel.",
+    "type": "noun"
+  },
+  {
+    "word": "drag",
+    "translation": "کشیدن",
+    "example": "Please drag the heavy box to the other room.",
+    "type": "verb"
+  },
+  {
+    "word": "drama",
+    "translation": "دراما",
+    "example": "The theater company performs modern dramas.",
+    "type": "noun"
+  },
+  {
+    "word": "dramatic",
+    "translation": "دراماتیک",
+    "example": "The sunset created a dramatic display of colors.",
+    "type": "adjective"
+  },
+  {
+    "word": "draw",
+    "translation": "کشیدن",
+    "example": "The artist can draw beautiful portraits.",
+    "type": "verb"
+  },
+  {
+    "word": "drawing",
+    "translation": "نقاشی",
+    "example": "My daughter loves drawing pictures of animals.",
+    "type": "noun"
+  },
+  {
+    "word": "dream",
+    "translation": "رویا، رویا",
+    "example": "I had a strange dream last night.",
+    "type": "noun"
+  },
+  {
+    "word": "dress",
+    "translation": "لباس پوشیدن",
+    "example": "She wears a beautiful dress to parties.",
+    "type": "verb"
+  },
+  {
+    "word": "drink",
+    "translation": "نوشیدن",
+    "example": "Remember to drink plenty of water during summer.",
+    "type": "verb"
+  },
+  {
+    "word": "drive",
+    "translation": "رانندگی کردن",
+    "example": "I drive to work every morning.",
+    "type": "verb"
+  },
+  {
+    "word": "drop",
+    "translation": "انداختن، قطره",
+    "example": "Be careful not to drop the glass bottle.",
+    "type": "verb"
+  },
+  {
+    "word": "drought",
+    "translation": "خشکسالی",
+    "example": "The drought affected the farmers' crops.",
+    "type": "noun"
+  },
+  {
+    "word": "drug",
+    "translation": "دارو",
+    "example": "The pharmacist filled my prescription with the correct drug.",
+    "type": "noun"
+  },
+  {
+    "word": "drum",
+    "translation": "طبل",
+    "example": "The drummer played the drums with great energy.",
+    "type": "noun"
+  },
+  {
+    "word": "drunk",
+    "translation": "مست",
+    "example": "He got drunk at the party last night.",
+    "type": "adjective"
+  },
+  {
+    "word": "dry",
+    "translation": "خشک",
+    "example": "My throat feels dry in this weather.",
+    "type": "adjective"
+  },
+  {
+    "word": "dull",
+    "translation": "مات",
+    "example": "The knife is too dull to cut vegetables.",
+    "type": "adjective"
+  },
+  {
+    "word": "dust",
+    "translation": "غبار",
+    "example": "The furniture was covered with dust.",
+    "type": "noun"
+  },
+  {
+    "word": "duty",
+    "translation": "وظیفه",
+    "example": "It's my duty to protect my family.",
+    "type": "noun"
+  },
+  {
+    "word": "dynamic",
+    "translation": "پویا",
+    "example": "The company has a dynamic work environment.",
+    "type": "adjective"
+  },
+  {
+    "word": "each",
+    "translation": "هر یک",
+    "example": "Each student received a certificate.",
+    "type": "determiner"
+  },
+  {
+    "word": "eager",
+    "translation": "مشتاق",
+    "example": "The children are eager for the summer vacation.",
+    "type": "adjective"
+  },
+  {
+    "word": "early",
+    "translation": "زود",
+    "example": "I wake up early every morning.",
+    "type": "adverb"
+  },
+  {
+    "word": "earn",
+    "translation": "به دست آوردن",
+    "example": "She earns a good salary as a software engineer.",
+    "type": "verb"
+  },
+  {
+    "word": "earth",
+    "translation": "زمین",
+    "example": "The Earth revolves around the Sun.",
+    "type": "noun"
+  },
+  {
+    "word": "ease",
+    "translation": "آسانی",
+    "example": "He completed the task with ease.",
+    "type": "noun"
+  },
+  {
+    "word": "easily",
+    "translation": "به راحتی",
+    "example": "She solved the puzzle easily.",
+    "type": "adverb"
+  },
+  {
+    "word": "east",
+    "translation": "شرق",
+    "example": "The sun rises in the east.",
+    "type": "noun"
+  },
+  {
+    "word": "easy",
+    "translation": "آسان",
+    "example": "This math problem is very easy to solve.",
+    "type": "adjective"
+  },
+  {
+    "word": "eat",
+    "translation": "خوردن",
+    "example": "We eat dinner together as a family.",
+    "type": "verb"
+  },
+  {
+    "word": "economic",
+    "translation": "اقتصادی",
+    "example": "The country faces economic challenges.",
+    "type": "adjective"
+  },
+  {
+    "word": "economy",
+    "translation": "اقتصاد",
+    "example": "The national economy is growing steadily.",
+    "type": "noun"
+  },
+  {
+    "word": "edge",
+    "translation": "لبه",
+    "example": "Be careful not to fall off the edge of the cliff.",
+    "type": "noun"
+  },
+  {
+    "word": "edit",
+    "translation": "ویرایش کردن",
+    "example": "The editor will edit the article before publishing.",
+    "type": "verb"
+  },
+  {
+    "word": "edition",
+    "translation": "نسخه",
+    "example": "This is the special edition of the book.",
+    "type": "noun"
+  },
+  {
+    "word": "educate",
+    "translation": "آموزش دادن",
+    "example": "Parents should educate their children about values.",
+    "type": "verb"
+  },
+  {
+    "word": "education",
+    "translation": "آموزش",
+    "example": "Education is the key to success in life.",
+    "type": "noun"
+  },
+  {
+    "word": "effect",
+    "translation": "اثر",
+    "example": "The medicine had an immediate effect on the pain.",
+    "type": "noun"
+  },
+  {
+    "word": "effective",
+    "translation": "مؤثر",
+    "example": "This strategy is very effective for learning languages.",
+    "type": "adjective"
+  },
+  {
+    "word": "efficiency",
+    "translation": "بهره‌وری",
+    "example": "The new machine improved the factory's efficiency.",
+    "type": "noun"
+  },
+  {
+    "word": "efficient",
+    "translation": "بهرور",
+    "example": "She is an efficient worker who completes tasks quickly.",
+    "type": "adjective"
+  },
+  {
+    "word": "effort",
+    "translation": "تلاش",
+    "example": "Success requires consistent effort and dedication.",
+    "type": "noun"
+  },
+  {
+    "word": "eight",
+    "translation": "هشت",
+    "example": "There are eight planets in our solar system.",
+    "type": "number"
+  },
+  {
+    "word": "either",
+    "translation": "هر یک از دو",
+    "example": "You can choose either tea or coffee.",
+    "type": "determiner"
+  },
+  {
+    "word": "elect",
+    "translation": "انتخاب کردن",
+    "example": "The people will elect a new president next year.",
+    "type": "verb"
+  },
+  {
+    "word": "electric",
+    "translation": "برقی",
+    "example": "The car runs on electric power.",
+    "type": "adjective"
+  },
+  {
+    "word": "electricity",
+    "translation": "برق",
+    "example": "The storm knocked out the electricity for hours.",
+    "type": "noun"
+  },
+  {
+    "word": "electronic",
+    "translation": "الکترونیکی",
+    "example": "I prefer reading electronic books on my tablet.",
+    "type": "adjective"
+  },
+  {
+    "word": "element",
+    "translation": "عنصر",
+    "example": "Oxygen is an essential element for life.",
+    "type": "noun"
+  },
+  {
+    "word": "elevator",
+    "translation": "آسانسور",
+    "example": "Take the elevator to the tenth floor.",
+    "type": "noun"
+  },
+  {
+    "word": "eleven",
+    "translation": "یازده",
+    "example": "The movie starts at eleven o'clock.",
+    "type": "number"
+  },
+  {
+    "word": "eliminate",
+    "translation": "حذف کردن",
+    "example": "We need to eliminate waste from our process.",
+    "type": "verb"
+  },
+  {
+    "word": "else",
+    "translation": "غیره",
+    "example": "Would you like anything else to drink?",
+    "type": "adverb"
+  },
+  {
+    "word": "elsewhere",
+    "translation": "جای دیگر",
+    "example": "You can find this information elsewhere on the website.",
+    "type": "adverb"
+  },
+  {
+    "word": "email",
+    "translation": "ایمیل",
+    "example": "I will send you the details by email.",
+    "type": "noun"
+  },
+  {
+    "word": "embarrass",
+    "translation": "شرمسار کردن",
+    "example": "Don't embarrass me in front of my friends.",
+    "type": "verb"
+  },
+  {
+    "word": "emerge",
+    "translation": "پدیدار شدن",
+    "example": "The butterfly will emerge from its cocoon soon.",
+    "type": "verb"
+  },
+  {
+    "word": "emergency",
+    "translation": "وضعیت اضطراری",
+    "example": "Call 911 in case of emergency.",
+    "type": "noun"
+  },
+  {
+    "word": "emotion",
+    "translation": "احساس",
+    "example": "Love and joy are positive emotions.",
+    "type": "noun"
+  },
+  {
+    "word": "emotional",
+    "translation": "احساسی",
+    "example": "The movie was very emotional and touching.",
+    "type": "adjective"
+  },
+  {
+    "word": "emphasis",
+    "translation": "تأکید",
+    "example": "The teacher placed emphasis on reading skills.",
+    "type": "noun"
+  },
+  {
+    "word": "emphasize",
+    "translation": "تأکید کردن",
+    "example": "I want to emphasize the importance of safety.",
+    "type": "verb"
+  },
+  {
+    "word": "empire",
+    "translation": "امپراتوری",
+    "example": "The Roman Empire ruled much of the ancient world.",
+    "type": "noun"
+  },
+  {
+    "word": "employ",
+    "translation": "استخدام کردن",
+    "example": "The company will employ more workers next year.",
+    "type": "verb"
+  },
+  {
+    "word": "employee",
+    "translation": "کارمند",
+    "example": "The employee received a promotion for good work.",
+    "type": "noun"
+  },
+  {
+    "word": "employer",
+    "translation": "کارفرما",
+    "example": "The employer provides health insurance to workers.",
+    "type": "noun"
+  },
+  {
+    "word": "employment",
+    "translation": "اشتغال",
+    "example": "The unemployment rate affects employment opportunities.",
+    "type": "noun"
+  },
+  {
+    "word": "empty",
+    "translation": "خالی",
+    "example": "The bottle is empty now.",
+    "type": "adjective"
+  },
+  {
+    "word": "enable",
+    "translation": "فعال کردن",
+    "example": "Education enables people to achieve their dreams.",
+    "type": "verb"
+  },
+  {
+    "word": "encounter",
+    "translation": "مواجه شدن",
+    "example": "We encountered many problems during the trip.",
+    "type": "verb"
+  },
+  {
+    "word": "encourage",
+    "translation": "تشویق کردن",
+    "example": "Parents should encourage their children to read.",
+    "type": "verb"
+  },
+  {
+    "word": "end",
+    "translation": "پایان",
+    "example": "The movie will end at midnight.",
+    "type": "noun"
+  },
+  {
+    "word": "enemy",
+    "translation": "دشمن",
+    "example": "The army prepared to fight the enemy.",
+    "type": "noun"
+  },
+  {
+    "word": "energy",
+    "translation": "انرژی",
+    "example": "Children have a lot of energy to play.",
+    "type": "noun"
+  },
+  {
+    "word": "enforce",
+    "translation": "اجرا کردن",
+    "example": "The police will enforce the new traffic laws.",
+    "type": "verb"
+  },
+  {
+    "word": "engage",
+    "translation": "درگیر کردن",
+    "example": "The teacher engages students with interesting activities.",
+    "type": "verb"
+  },
+  {
+    "word": "engine",
+    "translation": "موتور",
+    "example": "The car's engine needs to be repaired.",
+    "type": "noun"
+  },
+  {
+    "word": "engineer",
+    "translation": "مهندس",
+    "example": "The engineer designed the bridge structure.",
+    "type": "noun"
+  },
+  {
+    "word": "enhance",
+    "translation": "بهبود بخشیدن",
+    "example": "Good lighting can enhance the room's appearance.",
+    "type": "verb"
+  },
+  {
+    "word": "enjoy",
+    "translation": "لذت بردن",
+    "example": "I enjoy reading books in my free time.",
+    "type": "verb"
+  },
+  {
+    "word": "enormous",
+    "translation": "عظیم",
+    "example": "The whale is an enormous sea creature.",
+    "type": "adjective"
+  },
+  {
+    "word": "enough",
+    "translation": "به اندازه کافی",
+    "example": "We have enough food for everyone.",
+    "type": "adverb"
+  },
+  {
+    "word": "ensure",
+    "translation": "اطمینان حاصل کردن",
+    "example": "Please ensure all doors are locked before leaving.",
+    "type": "verb"
+  },
+  {
+    "word": "enter",
+    "translation": "وارد شدن",
+    "example": "Please enter through the main entrance.",
+    "type": "verb"
+  },
+  {
+    "word": "entertainment",
+    "translation": "سرگرمی",
+    "example": "The city offers many forms of entertainment.",
+    "type": "noun"
+  },
+  {
+    "word": "entire",
+    "translation": "کل",
+    "example": "The entire family came to the reunion.",
+    "type": "adjective"
+  },
+  {
+    "word": "entirely",
+    "translation": "کاملاً",
+    "example": "I entirely agree with your decision.",
+    "type": "adverb"
+  },
+  {
+    "word": "entity",
+    "translation": "نهاد",
+    "example": "The corporation is a legal entity.",
+    "type": "noun"
+  },
+  {
+    "word": "entrance",
+    "translation": "ورودی",
+    "example": "The main entrance is on the north side.",
+    "type": "noun"
+  },
+  {
+    "word": "envelop",
+    "translation": "پوشاندن",
+    "example": "The fog began to envelop the valley.",
+    "type": "verb"
+  },
+  {
+    "word": "environment",
+    "translation": "محیط زیست",
+    "example": "We must protect the environment for future generations.",
+    "type": "noun"
+  },
+  {
+    "word": "environmental",
+    "translation": "زیست‌محیطی",
+    "example": "Environmental protection is everyone's responsibility.",
+    "type": "adjective"
+  },
+  {
+    "word": "episode",
+    "translation": "قسمت",
+    "example": "This is my favorite episode of the TV series.",
+    "type": "noun"
+  },
+  {
+    "word": "equal",
+    "translation": "مساوی",
+    "example": "All people should have equal rights.",
+    "type": "adjective"
+  },
+  {
+    "word": "equipment",
+    "translation": "تجهیزات",
+    "example": "The gym has modern exercise equipment.",
+    "type": "noun"
+  },
+  {
+    "word": "equivalent",
+    "translation": "معادل",
+    "example": "One mile is equivalent to 1.6 kilometers.",
+    "type": "adjective"
+  },
+  {
+    "word": "error",
+    "translation": "خطا",
+    "example": "The computer shows an error message.",
+    "type": "noun"
+  },
+  {
+    "word": "escape",
+    "translation": "فرار کردن",
+    "example": "The prisoner attempted to escape from jail.",
+    "type": "verb"
+  },
+  {
+    "word": "especially",
+    "translation": "به ویژه",
+    "example": "I love desserts, especially chocolate cake.",
+    "type": "adverb"
+  },
+  {
+    "word": "essential",
+    "translation": "ضروری",
+    "example": "Water is essential for all living things.",
+    "type": "adjective"
+  },
+  {
+    "word": "establish",
+    "translation": "استقرار دادن",
+    "example": "The company was established in 1990.",
+    "type": "verb"
+  },
+  {
+    "word": "establishment",
+    "translation": "نهاد",
+    "example": "The educational establishment serves many students.",
+    "type": "noun"
+  },
+  {
+    "word": "estate",
+    "translation": "املاک",
+    "example": "The real estate agent sells houses and apartments.",
+    "type": "noun"
+  },
+  {
+    "word": "estimate",
+    "translation": "تخمین زدن",
+    "example": "Can you estimate the cost of the repairs?",
+    "type": "verb"
+  },
+  {
+    "word": "etc",
+    "translation": "و غیره",
+    "example": "We need vegetables, fruits, bread, etc.",
+    "type": "adverb"
+  },
+  {
+    "word": "ethnic",
+    "translation": "قومی",
+    "example": "The city has a diverse ethnic population.",
+    "type": "adjective"
+  },
+  {
+    "word": "European",
+    "translation": "اروپایی",
+    "example": "The European Union has many member countries.",
+    "type": "adjective"
+  },
+  {
+    "word": "evaluate",
+    "translation": "ارزیابی کردن",
+    "example": "The committee will evaluate all applications.",
+    "type": "verb"
+  },
+  {
+    "word": "even",
+    "translation": "حتی",
+    "example": "Even the teacher was surprised by the answer.",
+    "type": "adverb"
+  },
+  {
+    "word": "evening",
+    "translation": "عصر",
+    "example": "We watch movies together on weekend evenings.",
+    "type": "noun"
+  },
+  {
+    "word": "event",
+    "translation": "رویداد",
+    "example": "The wedding was a memorable event.",
+    "type": "noun"
+  },
+  {
+    "word": "eventually",
+    "translation": "در نهایت",
+    "example": "After hours of searching, we eventually found the keys.",
+    "type": "adverb"
+  },
+  {
+    "word": "ever",
+    "translation": "هرگز",
+    "example": "Have you ever traveled to Asia?",
+    "type": "adverb"
+  },
+  {
+    "word": "every",
+    "translation": "هر",
+    "example": "Every student must submit their homework.",
+    "type": "determiner"
+  },
+  {
+    "word": "everybody",
+    "translation": "همه",
+    "example": "Everybody enjoyed the party last night.",
+    "type": "pronoun"
+  },
+  {
+    "word": "everyone",
+    "translation": "همه",
+    "example": "Everyone is welcome to join the meeting.",
+    "type": "pronoun"
+  },
+  {
+    "word": "everything",
+    "translation": "همه چیز",
+    "example": "Everything is ready for the celebration.",
+    "type": "pronoun"
+  },
+  {
+    "word": "everywhere",
+    "translation": "همه جا",
+    "example": "I looked everywhere for my lost keys.",
+    "type": "adverb"
+  },
+  {
+    "word": "evidence",
+    "translation": "شواهد",
+    "example": "The police found evidence at the crime scene.",
+    "type": "noun"
+  },
+  {
+    "word": "evident",
+    "translation": "آشکار",
+    "example": "It was evident that she was telling the truth.",
+    "type": "adjective"
+  },
+  {
+    "word": "evil",
+    "translation": "شریر",
+    "example": "The villain played an evil character in the movie.",
+    "type": "adjective"
+  },
+  {
+    "word": "exact",
+    "translation": "دقیق",
+    "example": "Please provide the exact address for delivery.",
+    "type": "adjective"
+  },
+  {
+    "word": "exactly",
+    "translation": "دقیقاً",
+    "example": "That's exactly what I wanted to say.",
+    "type": "adverb"
+  },
+  {
+    "word": "exam",
+    "translation": "امتحان",
+    "example": "The final exam will cover all chapters.",
+    "type": "noun"
+  },
+  {
+    "word": "examine",
+    "translation": "بررسی کردن",
+    "example": "The doctor will examine the patient carefully.",
+    "type": "verb"
+  },
+  {
+    "word": "example",
+    "translation": "مثال",
+    "example": "Let me give you an example of what I mean.",
+    "type": "noun"
+  },
+  {
+    "word": "exceed",
+    "translation": "فراتر رفتن",
+    "example": "The results exceeded our expectations.",
+    "type": "verb"
+  },
+  {
+    "word": "excellent",
+    "translation": "عالی",
+    "example": "The restaurant serves excellent food.",
+    "type": "adjective"
+  },
+  {
+    "word": "except",
+    "translation": "به جز",
+    "example": "Everyone attended the meeting except John.",
+    "type": "preposition"
+  },
+  {
+    "word": "exception",
+    "translation": "استثناء",
+    "example": "This is the only exception to the rule.",
+    "type": "noun"
+  },
+  {
+    "word": "exchange",
+    "translation": "تبادل کردن",
+    "example": "We exchange gifts during the holidays.",
+    "type": "verb"
+  },
+  {
+    "word": "excited",
+    "translation": "هیجان‌زده",
+    "example": "The children are excited about the trip to Disneyland.",
+    "type": "adjective"
+  },
+  {
+    "word": "exciting",
+    "translation": "هیجان‌انگیز",
+    "example": "The soccer match was very exciting to watch.",
+    "type": "adjective"
+  },
+  {
+    "word": "exclude",
+    "translation": "مستثنی کردن",
+    "example": "Please exclude me from the group activity.",
+    "type": "verb"
+  },
+  {
+    "word": "excuse",
+    "translation": "بهانه",
+    "example": "He made up an excuse for being late.",
+    "type": "noun"
+  },
+  {
+    "word": "execute",
+    "translation": "اجرا کردن",
+    "example": "The team will execute the plan perfectly.",
+    "type": "verb"
+  },
+  {
+    "word": "executive",
+    "translation": "اجرایی",
+    "example": "The executive director makes important decisions.",
+    "type": "adjective"
+  },
+  {
+    "word": "exercise",
+    "translation": "ورزش کردن",
+    "example": "I exercise for thirty minutes every day.",
+    "type": "verb"
+  },
+  {
+    "word": "exhibit",
+    "translation": "نمایش دادن",
+    "example": "The museum will exhibit paintings by local artists.",
+    "type": "verb"
+  },
+  {
+    "word": "exhibition",
+    "translation": "نمایشگاه",
+    "example": "The art exhibition attracted many visitors.",
+    "type": "noun"
+  },
+  {
+    "word": "exist",
+    "translation": "وجود داشتن",
+    "example": "Dinosaurs existed millions of years ago.",
+    "type": "verb"
+  },
+  {
+    "word": "existence",
+    "translation": "وجود",
+    "example": "The existence of life on other planets is possible.",
+    "type": "noun"
+  },
+  {
+    "word": "existing",
+    "translation": "موجود",
+    "example": "We need to improve the existing system.",
+    "type": "adjective"
+  },
+  {
+    "word": "exit",
+    "translation": "خروج",
+    "example": "The emergency exit is located at the back.",
+    "type": "noun"
+  },
+  {
+    "word": "expand",
+    "translation": "گسترش دادن",
+    "example": "The company plans to expand its business.",
+    "type": "verb"
+  },
+  {
+    "word": "expansion",
+    "translation": "گسترش",
+    "example": "The library's expansion will take two years.",
+    "type": "noun"
+  },
+  {
+    "word": "expect",
+    "translation": "انتظار داشتن",
+    "example": "I expect to receive good news soon.",
+    "type": "verb"
+  },
+  {
+    "word": "expectation",
+    "translation": "انتظار",
+    "example": "The movie didn't meet my expectations.",
+    "type": "noun"
+  },
+  {
+    "word": "expense",
+    "translation": "هزینه",
+    "example": "The company will cover all travel expenses.",
+    "type": "noun"
+  },
+  {
+    "word": "expensive",
+    "translation": "گران",
+    "example": "This luxury car is very expensive.",
+    "type": "adjective"
+  },
+  {
+    "word": "experience",
+    "translation": "تجربه",
+    "example": "Traveling gives you valuable life experiences.",
+    "type": "noun"
+  },
+  {
+    "word": "experiment",
+    "translation": "آزمایش",
+    "example": "The scientists will conduct a new experiment.",
+    "type": "noun"
+  },
+  {
+    "word": "expert",
+    "translation": "متخصص",
+    "example": "She is an expert in computer programming.",
+    "type": "noun"
+  },
+  {
+    "word": "explain",
+    "translation": "توضیح دادن",
+    "example": "Can you explain the instructions again?",
+    "type": "verb"
+  },
+  {
+    "word": "explanation",
+    "translation": "توضیح",
+    "example": "Your explanation was very clear and helpful.",
+    "type": "noun"
+  },
+  {
+    "word": "explore",
+    "translation": "اکتشاف کردن",
+    "example": "The astronauts will explore the surface of Mars.",
+    "type": "verb"
+  },
+  {
+    "word": "explosion",
+    "translation": "انفجار",
+    "example": "The explosion was heard miles away.",
+    "type": "noun"
+  },
+  {
+    "word": "export",
+    "translation": "صادر کردن",
+    "example": "The country exports coffee to many nations.",
+    "type": "verb"
+  },
+  {
+    "word": "expose",
+    "translation": "در معرض قرار دادن",
+    "example": "Don't expose your skin to direct sunlight.",
+    "type": "verb"
+  },
+  {
+    "word": "express",
+    "translation": "بیان کردن",
+    "example": "It's important to express your feelings honestly.",
+    "type": "verb"
+  },
+  {
+    "word": "expression",
+    "translation": "بیان",
+    "example": "Her facial expression showed surprise.",
+    "type": "noun"
+  },
+  {
+    "word": "extend",
+    "translation": "گسترش دادن",
+    "example": "They will extend the deadline by one week.",
+    "type": "verb"
+  },
+  {
+    "word": "extension",
+    "translation": "افزونه",
+    "example": "The company built an extension to the main building.",
+    "type": "noun"
+  },
+  {
+    "word": "extensive",
+    "translation": "گسترده",
+    "example": "The project requires extensive research.",
+    "type": "adjective"
+  },
+  {
+    "word": "extent",
+    "translation": "میزان",
+    "example": "The extent of the damage was surprising.",
+    "type": "noun"
+  },
+  {
+    "word": "external",
+    "translation": "خارجی",
+    "example": "The company hired external consultants.",
+    "type": "adjective"
+  },
+  {
+    "word": "extra",
+    "translation": "اضافی",
+    "example": "Would you like some extra dessert?",
+    "type": "adjective"
+  },
+  {
+    "word": "extreme",
+    "translation": "مفرط",
+    "example": "The extreme weather conditions affected travel.",
+    "type": "adjective"
+  },
+  {
+    "word": "extremely",
+    "translation": "بسیار",
+    "example": "The food was extremely delicious.",
+    "type": "adverb"
+  },
+  {
+    "word": "eye",
+    "translation": "چشم",
+    "example": "The human eye can distinguish millions of colors.",
+    "type": "noun"
   }
 ]
