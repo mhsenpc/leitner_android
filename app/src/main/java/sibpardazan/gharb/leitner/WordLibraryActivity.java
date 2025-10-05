@@ -5,9 +5,6 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.AdapterView;
-import android.widget.ArrayAdapter;
-import android.widget.AutoCompleteTextView;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.TextView;
@@ -38,11 +35,10 @@ import sibpardazan.gharb.leitner.models.Card;
 
 public class WordLibraryActivity extends AppCompatActivity {
 
-    private TextInputLayout tilLanguage;
-    private AutoCompleteTextView etLanguage;
     private RecyclerView recyclerViewWords;
     private TextView tvWordCount;
     private Button btnAddSelected;
+    private Button btnEnglish, btnGerman, btnSpanish, btnFrench, btnTurkish;
 
     private DatabaseHelper dbHelper;
     private WordLibraryAdapter adapter;
@@ -60,17 +56,20 @@ public class WordLibraryActivity extends AppCompatActivity {
         dbHelper = new DatabaseHelper(this);
         initViews();
         setupToolbar();
-        setupLanguageDropdown();
+        setupLanguageButtons();
         setupRecyclerView();
         setupClickListeners();
     }
 
     private void initViews() {
-        tilLanguage = findViewById(R.id.til_language);
-        etLanguage = findViewById(R.id.et_language);
         recyclerViewWords = findViewById(R.id.recycler_view_words);
         tvWordCount = findViewById(R.id.tv_word_count);
         btnAddSelected = findViewById(R.id.btn_add_selected);
+        btnEnglish = findViewById(R.id.btn_english);
+        btnGerman = findViewById(R.id.btn_german);
+        btnSpanish = findViewById(R.id.btn_spanish);
+        btnFrench = findViewById(R.id.btn_french);
+        btnTurkish = findViewById(R.id.btn_turkish);
 
         libraryWords = new ArrayList<>();
         selectedWords = new ArrayList<>();
@@ -83,14 +82,26 @@ public class WordLibraryActivity extends AppCompatActivity {
         }
     }
 
-    private void setupLanguageDropdown() {
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_dropdown_item_1line, LANGUAGES);
-        etLanguage.setAdapter(adapter);
-        etLanguage.setOnItemClickListener(new AdapterView.OnItemClickListener() {
-            @Override
-            public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
-                loadWordsForLanguage(position);
-            }
+    private void setupLanguageButtons() {
+        btnEnglish.setOnClickListener(v -> {
+            loadWordsForLanguage(0);
+            updateButtonStates(0);
+        });
+        btnGerman.setOnClickListener(v -> {
+            loadWordsForLanguage(1);
+            updateButtonStates(1);
+        });
+        btnSpanish.setOnClickListener(v -> {
+            loadWordsForLanguage(2);
+            updateButtonStates(2);
+        });
+        btnFrench.setOnClickListener(v -> {
+            loadWordsForLanguage(3);
+            updateButtonStates(3);
+        });
+        btnTurkish.setOnClickListener(v -> {
+            loadWordsForLanguage(4);
+            updateButtonStates(4);
         });
     }
 
@@ -159,6 +170,45 @@ public class WordLibraryActivity extends AppCompatActivity {
         btnAddSelected.setText("Add Selected Words (" + selectedWords.size() + ")");
         btnAddSelected.setEnabled(selectedWords.size() > 0);
         adapter.notifyDataSetChanged();
+    }
+
+    private void updateButtonStates(int selectedLanguageIndex) {
+        // Reset all buttons to default state
+        resetButtonState(btnEnglish);
+        resetButtonState(btnGerman);
+        resetButtonState(btnSpanish);
+        resetButtonState(btnFrench);
+        resetButtonState(btnTurkish);
+
+        // Highlight selected button
+        Button selectedButton = null;
+        switch (selectedLanguageIndex) {
+            case 0:
+                selectedButton = btnEnglish;
+                break;
+            case 1:
+                selectedButton = btnGerman;
+                break;
+            case 2:
+                selectedButton = btnSpanish;
+                break;
+            case 3:
+                selectedButton = btnFrench;
+                break;
+            case 4:
+                selectedButton = btnTurkish;
+                break;
+        }
+
+        if (selectedButton != null) {
+            selectedButton.setBackgroundColor(getResources().getColor(android.R.color.holo_blue_dark));
+            selectedButton.setTextColor(getResources().getColor(android.R.color.white));
+        }
+    }
+
+    private void resetButtonState(Button button) {
+        button.setBackgroundColor(getResources().getColor(android.R.color.transparent));
+        button.setTextColor(getResources().getColor(android.R.color.primary_text_light));
     }
 
     private void addSelectedWords() {
