@@ -118,5 +118,4403 @@
     "translation": "خانواده",
     "example": "Büyük bir ailem var.",
     "type": "noun"
+  },
+  {
+    "word": "su",
+    "translation": "آب",
+    "example": "Su içmek sağlıklıdır.",
+    "type": "noun"
+  },
+  {
+    "word": "ekmek",
+    "translation": "نان",
+    "example": "Sabah ekmek yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "çay",
+    "translation": "چای",
+    "example": "Türk çayı çok meşhurdur.",
+    "type": "noun"
+  },
+  {
+    "word": "anne",
+    "translation": "مادر",
+    "example": "Annem beni çok sever.",
+    "type": "noun"
+  },
+  {
+    "word": "baba",
+    "translation": "پدر",
+    "example": "Babam işe gitti.",
+    "type": "noun"
+  },
+  {
+    "word": "kapı",
+    "translation": "در",
+    "example": "Kapıyı açtım.",
+    "type": "noun"
+  },
+  {
+    "word": "pencere",
+    "translation": "پنجره",
+    "example": "Pencereden bakıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "odam",
+    "translation": "اتاقم",
+    "example": "Odam çok temiz.",
+    "type": "noun"
+  },
+  {
+    "word": "sabah",
+    "translation": "صبح",
+    "example": "Sabah erken kalkıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "akşam",
+    "translation": "عصر",
+    "example": "Akşam yemeği yiyeceğiz.",
+    "type": "noun"
+  },
+  {
+    "word": "gece",
+    "translation": "شب",
+    "example": "Gece yıldızlar görünüyor.",
+    "type": "noun"
+  },
+  {
+    "word": "gün",
+    "translation": "روز",
+    "example": "Bugün güzel bir gün.",
+    "type": "noun"
+  },
+  {
+    "word": "hafta",
+    "translation": "هفته",
+    "example": "Hafta sonunu bekliyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "ay",
+    "translation": "ماه",
+    "example": "Bu ay sonunda tatil yapacağım.",
+    "type": "noun"
+  },
+  {
+    "word": "yıl",
+    "translation": "سال",
+    "example": "Yeni yılınız kutlu olsun.",
+    "type": "noun"
+  },
+  {
+    "word": "şehir",
+    "translation": "شهر",
+    "example": "İstanbul büyük bir şehir.",
+    "type": "noun"
+  },
+  {
+    "word": "köy",
+    "translation": "روستا",
+    "example": "Köy hayatı çok sakin.",
+    "type": "noun"
+  },
+  {
+    "word": "sokak",
+    "translation": "خیابان",
+    "example": "Sokakta çocuklar oynuyor.",
+    "type": "noun"
+  },
+  {
+    "word": "bahçe",
+    "translation": "باغ",
+    "example": "Bahçede çiçekler var.",
+    "type": "noun"
+  },
+  {
+    "word": "ağaç",
+    "translation": "درخت",
+    "example": "Ağaçların gölgesinde oturduk.",
+    "type": "noun"
+  },
+  {
+    "word": "çiçek",
+    "translation": "گل",
+    "example": "Bahçede çok güzel çiçekler var.",
+    "type": "noun"
+  },
+  {
+    "word": "güneş",
+    "translation": "خورشید",
+    "example": "Güneş parlıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ay",
+    "translation": "ماه",
+    "example": "Gece ayı gördüm.",
+    "type": "noun"
+  },
+  {
+    "word": "yıldız",
+    "translation": "ستاره",
+    "example": "Gökyüzünde çok yıldız var.",
+    "type": "noun"
+  },
+  {
+    "word": "hava",
+    "translation": "هوا",
+    "example": "Hava çok güzel.",
+    "type": "noun"
+  },
+  {
+    "word": "yağmur",
+    "translation": "باران",
+    "example": "Yağmur yağıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "kar",
+    "translation": "برف",
+    "example": "Kışın kar yağar.",
+    "type": "noun"
+  },
+  {
+    "word": "rüzgar",
+    "translation": "باد",
+    "example": "Rüzgar eseiyor.",
+    "type": "noun"
+  },
+  {
+    "word": "deniz",
+    "translation": "دریا",
+    "example": "Deniz çok mavi.",
+    "type": "noun"
+  },
+  {
+    "word": "göl",
+    "translation": "دریاچه",
+    "example": "Gölün kenarında oturduk.",
+    "type": "noun"
+  },
+  {
+    "word": "nehir",
+    "translation": "رودخانه",
+    "example": "Nehir suyu serin.",
+    "type": "noun"
+  },
+  {
+    "word": "dağ",
+    "translation": "کوه",
+    "example": "Dağa tırmandık.",
+    "type": "noun"
+  },
+  {
+    "word": "tepe",
+    "translation": "تپه",
+    "example": "Tepeden manzara güzel.",
+    "type": "noun"
+  },
+  {
+    "word": "ova",
+    "translation": "دشت",
+    "example": "Ovada buğday yetişir.",
+    "type": "noun"
+  },
+  {
+    "word": "köprü",
+    "translation": "پل",
+    "example": "Köprüden geçtik.",
+    "type": "noun"
+  },
+  {
+    "word": "yol",
+    "translation": "جاده",
+    "example": "Yol uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "tren",
+    "translation": "قطار",
+    "example": "Trenle seyahat edeceğiz.",
+    "type": "noun"
+  },
+  {
+    "word": "otobüs",
+    "translation": "اتوبوس",
+    "example": "Otobüs durağındayız.",
+    "type": "noun"
+  },
+  {
+    "word": "uçak",
+    "translation": "هواپیما",
+    "example": "Uçak havalandı.",
+    "type": "noun"
+  },
+  {
+    "word": "gemi",
+    "translation": "کشتی",
+    "example": "Gemi limana yanaştı.",
+    "type": "noun"
+  },
+  {
+    "word": "istasyon",
+    "translation": "ایستگاه",
+    "example": "Tren istasyonuna gittik.",
+    "type": "noun"
+  },
+  {
+    "word": "havaalanı",
+    "translation": "فرودگاه",
+    "example": "Havaalanına erken vardık.",
+    "type": "noun"
+  },
+  {
+    "word": "liman",
+    "translation": "بندر",
+    "example": "Liman gemilerle dolu.",
+    "type": "noun"
+  },
+  {
+    "word": "market",
+    "translation": "بازار",
+    "example": "Marketten alışveriş yaptım.",
+    "type": "noun"
+  },
+  {
+    "word": "dükkân",
+    "translation": "فروشگاه",
+    "example": "Dükkân saati dokuzda açılıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "restoran",
+    "translation": "رستوران",
+    "example": "Restoranda yemek yedik.",
+    "type": "noun"
+  },
+  {
+    "word": "kafeterya",
+    "translation": "کافه",
+    "example": "Kafeteryada kahve içtik.",
+    "type": "noun"
+  },
+  {
+    "word": "otel",
+    "translation": "هتل",
+    "example": "Otele yerleştim.",
+    "type": "noun"
+  },
+  {
+    "word": "hastane",
+    "translation": "بیمارستان",
+    "example": "Hastane çok kalabalık.",
+    "type": "noun"
+  },
+  {
+    "word": "doktor",
+    "translation": "دکتر",
+    "example": "Doktora randevum var.",
+    "type": "noun"
+  },
+  {
+    "word": "hemşire",
+    "translation": "پرستار",
+    "example": "Hemşire ilaç getirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "hasta",
+    "translation": "بیمار",
+    "example": "Hasta dinlenmesi gerekiyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ilaç",
+    "translation": "دارو",
+    "example": "Doktor ilaç yazdı.",
+    "type": "noun"
+  },
+  {
+    "word": "sağlık",
+    "translation": "سلامتی",
+    "example": "Sağlık her şeyden önemli.",
+    "type": "noun"
+  },
+  {
+    "word": "spor",
+    "translation": "ورزش",
+    "example": "Her gün spor yaparım.",
+    "type": "noun"
+  },
+  {
+    "word": "futbol",
+    "translation": "فوتبال",
+    "example": "Futbol maçını izledik.",
+    "type": "noun"
+  },
+  {
+    "word": "basketbol",
+    "translation": "بسکتبال",
+    "example": "Basketbol oynamayı severim.",
+    "type": "noun"
+  },
+  {
+    "word": "voleybol",
+    "translation": "والیبال",
+    "example": "Voleybol takımındayım.",
+    "type": "noun"
+  },
+  {
+    "word": "yüzme",
+    "translation": "شنا",
+    "example": "Yüzme havuzuna gittik.",
+    "type": "noun"
+  },
+  {
+    "word": "koşmak",
+    "translation": "دویدن",
+    "example": "Her sabah koşarım.",
+    "type": "verb"
+  },
+  {
+    "word": "yürümek",
+    "translation": "راه رفتن",
+    "example": "Parkta yürüdük.",
+    "type": "verb"
+  },
+  {
+    "word": "oturmak",
+    "translation": "نشستن",
+    "example": "Masa başında oturuyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "kalkmak",
+    "translation": "برخاستن",
+    "example": "Sabah erken kalkıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "uyumak",
+    "translation": "خوابیدن",
+    "example": "Geç yattım, erken uyudum.",
+    "type": "verb"
+  },
+  {
+    "word": "uyanmak",
+    "translation": "بیدار شدن",
+    "example": "Sabah saat yedide uyandım.",
+    "type": "verb"
+  },
+  {
+    "word": "yemek yapmak",
+    "translation": "آشپزی کردن",
+    "example": "Annem yemek yapıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "temizlemek",
+    "translation": "تمیز کردن",
+    "example": "Odamı temizledim.",
+    "type": "verb"
+  },
+  {
+    "word": "yıkamak",
+    "translation": "شستن",
+    "example": "Ellerimi yıkadım.",
+    "type": "verb"
+  },
+  {
+    "word": "giymek",
+    "translation": "پوشیدن",
+    "example": "Yeni ceketimi giyeceğim.",
+    "type": "verb"
+  },
+  {
+    "word": "çıkarmak",
+    "translation": "درآوردن",
+    "example": "Ayakkabılarımı çıkardım.",
+    "type": "verb"
+  },
+  {
+    "word": "satın almak",
+    "translation": "خریدن",
+    "example": "Yeni kitap satın aldım.",
+    "type": "verb"
+  },
+  {
+    "word": "satmak",
+    "translation": "فروختن",
+    "example": "Eski arabamı sattım.",
+    "type": "verb"
+  },
+  {
+    "word": "vermek",
+    "translation": "دادن",
+    "example": "Arkadaşımı hediye verdim.",
+    "type": "verb"
+  },
+  {
+    "word": "almak",
+    "translation": "گرفتن",
+    "example": "Marketten alışveriş aldım.",
+    "type": "verb"
+  },
+  {
+    "word": "bulmak",
+    "translation": "پیدا کردن",
+    "example": "Cüzdanımı buldum.",
+    "type": "verb"
+  },
+  {
+    "word": "kaybetmek",
+    "translation": "گم کردن",
+    "example": "Anahtarımı kaybettim.",
+    "type": "verb"
+  },
+  {
+    "word": "aramak",
+    "translation": "جستجو کردن",
+    "example": "Kaybettiğim şeyi arıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "beklemek",
+    "translation": "منتظر ماندن",
+    "example": "Otobüs bekliyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "bağır",
+    "translation": "فریاد زدن",
+    "example": "Çocuk bağırıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "fısılda",
+    "translation": "زیر لب گفتن",
+    "example": "Kulağıma fısıldadı.",
+    "type": "verb"
+  },
+  {
+    "word": "gülmek",
+    "translation": "خندیدن",
+    "example": "Film çok komikti, güldük.",
+    "type": "verb"
+  },
+  {
+    "word": "ağlamak",
+    "translation": "گریستن",
+    "example": "Üzüldüğü için ağladı.",
+    "type": "verb"
+  },
+  {
+    "word": "sevmek",
+    "translation": "دوست داشتن",
+    "example": "Ailemi çok severim.",
+    "type": "verb"
+  },
+  {
+    "word": "nefret etmek",
+    "translation": "تنفر داشتن",
+    "example": "Yalandan nefret ederim.",
+    "type": "verb"
+  },
+  {
+    "word": "inanmak",
+    "translation": "باور کردن",
+    "example": "Söylediklerine inanıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "düşünmek",
+    "translation": "فکر کردن",
+    "example": "Bu konuyu düşünüyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "hatırlamak",
+    "translation": "به خاطر آوردن",
+    "example": "Geçmişi hatırlıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "unutmak",
+    "translation": "فراموش کردن",
+    "example": "Telefon numaranı unuttum.",
+    "type": "verb"
+  },
+  {
+    "word": "anlamak",
+    "translation": "فهمیدن",
+    "example": "Dersi anladım.",
+    "type": "verb"
+  },
+  {
+    "word": "anlatmak",
+    "translation": "تعریف کردن",
+    "example": "Hikaye anlattı.",
+    "type": "verb"
+  },
+  {
+    "word": "okumak",
+    "translation": "خواندن",
+    "example": "Kitap okumayı severim.",
+    "type": "verb"
+  },
+  {
+    "word": "yazmak",
+    "translation": "نوشتن",
+    "example": "Makale yazıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "çizmek",
+    "translation": "کشیدن",
+    "example": "Resim çiziyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "boyamak",
+    "translation": "رنگ کردن",
+    "example": "Duvarları boyadık.",
+    "type": "verb"
+  },
+  {
+    "word": "inşa etmek",
+    "translation": "ساختن",
+    "example": "Yeni ev inşa ediyorlar.",
+    "type": "verb"
+  },
+  {
+    "word": "tamir etmek",
+    "translation": "تعمیر کردن",
+    "example": "Arabayı tamir etti.",
+    "type": "verb"
+  },
+  {
+    "word": "kırmak",
+    "translation": "شکستن",
+    "example": "Bardak düştü ve kırıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "açmak",
+    "translation": "باز کردن",
+    "example": "Kapıyı açtım.",
+    "type": "verb"
+  },
+  {
+    "word": "kapatmak",
+    "translation": "بستن",
+    "example": "Pencereyi kapattım.",
+    "type": "verb"
+  },
+  {
+    "word": "döndürmek",
+    "translation": "چرخاندن",
+    "example": "Anahtarı döndürdü.",
+    "type": "verb"
+  },
+  {
+    "word": "itmek",
+    "translation": "هل دادن",
+    "example": "Kapıyı itti.",
+    "type": "verb"
+  },
+  {
+    "word": "çekmek",
+    "translation": "کشیدن",
+    "example": "Sandalyeyi çekti.",
+    "type": "verb"
+  },
+  {
+    "word": "taşımak",
+    "translation": "حمل کردن",
+    "example": "Kutuları taşıdı.",
+    "type": "verb"
+  },
+  {
+    "word": "kaldırmak",
+    "translation": "بالا بردن",
+    "example": "Kollarını kaldırdı.",
+    "type": "verb"
+  },
+  {
+    "word": "indirmek",
+    "translation": "پایین آوردن",
+    "example": "Fiyatları indirdiler.",
+    "type": "verb"
+  },
+  {
+    "word": "söylemek",
+    "translation": "گفتن",
+    "example": "Gerçeği söyledi.",
+    "type": "verb"
+  },
+  {
+    "word": "sormak",
+    "translation": "پرسیدن",
+    "example": "Soru sormaktan çekinme.",
+    "type": "verb"
+  },
+  {
+    "word": "cevap vermek",
+    "translation": "پاسخ دادن",
+    "example": "Soruma cevap verdi.",
+    "type": "verb"
+  },
+  {
+    "word": "çağırmak",
+    "translation": "صدا زدن",
+    "example": "Beni içeri çağırdı.",
+    "type": "verb"
+  },
+  {
+    "word": "uymak",
+    "translation": "پیروی کردن",
+    "example": "Kurallara uymalıyız.",
+    "type": "verb"
+  },
+  {
+    "word": "yardım etmek",
+    "translation": "کمک کردن",
+    "example": "Arkadaşına yardım etti.",
+    "type": "verb"
+  },
+  {
+    "word": "korunmak",
+    "translation": "محافظت کردن",
+    "example": "Kendini korumalı.",
+    "type": "verb"
+  },
+  {
+    "word": "savunmak",
+    "translation": "دفاع کردن",
+    "example": "Haklarını savundu.",
+    "type": "verb"
+  },
+  {
+    "word": "saldırmak",
+    "translation": "حمله کردن",
+    "example": "Hayvan saldırdı.",
+    "type": "verb"
+  },
+  {
+    "word": "kaçmak",
+    "translation": "فرار کردن",
+    "example": "Tehlikeden kaçtı.",
+    "type": "verb"
+  },
+  {
+    "word": "kovalamak",
+    "translation": "تعقیب کردن",
+    "example": "Polis hırsızı kovaladı.",
+    "type": "verb"
+  },
+  {
+    "word": "yakalamak",
+    "translation": "گرفتن",
+    "example": "Topu yakaladı.",
+    "type": "verb"
+  },
+  {
+    "word": "bırakmak",
+    "translation": "رها کردن",
+    "example": "Üzerindekileri bıraktı.",
+    "type": "verb"
+  },
+  {
+    "word": "durmak",
+    "translation": "ایستادن",
+    "example": "Araba durdu.",
+    "type": "verb"
+  },
+  {
+    "word": "devam etmek",
+    "translation": "ادامه دادن",
+    "example": "Çalışmaya devam etti.",
+    "type": "verb"
+  },
+  {
+    "word": "başlamak",
+    "translation": "شروع کردن",
+    "example": "Film başladı.",
+    "type": "verb"
+  },
+  {
+    "word": "bitirmek",
+    "translation": "تمام کردن",
+    "example": "Ödevini bitirdi.",
+    "type": "verb"
+  },
+  {
+    "word": "kazanmak",
+    "translation": "بردن",
+    "example": "Maçı kazandık.",
+    "type": "verb"
+  },
+  {
+    "word": "kaybetmek",
+    "translation": "باختن",
+    "example": "Maçı kaybettik.",
+    "type": "verb"
+  },
+  {
+    "word": "oynamak",
+    "translation": "بازی کردن",
+    "example": "Çocuklar bahçede oynuyor.",
+    "type": "verb"
+  },
+  {
+    "word": "dinlemek",
+    "translation": "گوش دادن",
+    "example": "Müzik dinliyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "izlemek",
+    "translation": "تماشا کردن",
+    "example": "Televizyon izliyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "beklemek",
+    "translation": "انتظار کردن",
+    "example": "Otobüs bekliyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "karşılamak",
+    "translation": "استقبال کردن",
+    "example": "Misafirleri karşıladı.",
+    "type": "verb"
+  },
+  {
+    "word": "uğurlamak",
+    "translation": "بدرقه کردن",
+    "example": "Arkadaşını uğurladı.",
+    "type": "verb"
+  },
+  {
+    "word": "karar vermek",
+    "translation": "تصمیم گرفتن",
+    "example": "Karar verdiğini söyledi.",
+    "type": "verb"
+  },
+  {
+    "word": "seçmek",
+    "translation": "انتخاب کردن",
+    "example": "En iyisini seçti.",
+    "type": "verb"
+  },
+  {
+    "word": "tercih etmek",
+    "translation": "ترجیح دادن",
+    "example": "Kahveyi çaya tercih ederim.",
+    "type": "verb"
+  },
+  {
+    "word": "kabul etmek",
+    "translation": "قبول کردن",
+    "example": "Teklifi kabul etti.",
+    "type": "verb"
+  },
+  {
+    "word": "reddetmek",
+    "translation": "رد کردن",
+    "example": "Daveti reddetti.",
+    "type": "verb"
+  },
+  {
+    "word": "öğretmek",
+    "translation": "آموزش دادن",
+    "example": "Öğretmen ders anlatıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "öğrenmek",
+    "translation": "یاد گرفتن",
+    "example": "Yeni dil öğreniyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "geliştirmek",
+    "translation": "توسعه دادن",
+    "example": "Kendini geliştiriyor.",
+    "type": "verb"
+  },
+  {
+    "word": "değiştirmek",
+    "translation": "تغییر دادن",
+    "example": "Planını değiştirdi.",
+    "type": "verb"
+  },
+  {
+    "word": "gelişmek",
+    "translation": "توسعه یافتن",
+    "example": "Şehir hızla gelişiyor.",
+    "type": "verb"
+  },
+  {
+    "word": "büyümek",
+    "translation": "بزرگ شدن",
+    "example": "Çocuk hızla büyüyor.",
+    "type": "verb"
+  },
+  {
+    "word": "küçülmek",
+    "translation": "کوچک شدن",
+    "example": "Giydiğim tişört küçüldü.",
+    "type": "verb"
+  },
+  {
+    "word": "artmak",
+    "translation": "افزایش یافتن",
+    "example": "Fiyatlar artıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "azalmak",
+    "translation": "کاهش یافتن",
+    "example": "Sıcaklık azalıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "artırmak",
+    "translation": "افزایش دادن",
+    "example": "Maaşı artırdılar.",
+    "type": "verb"
+  },
+  {
+    "word": "azaltmak",
+    "translation": "کاهش دادن",
+    "example": "Giderlerini azalttı.",
+    "type": "verb"
+  },
+  {
+    "word": "bölmek",
+    "translation": "تقسیم کردن",
+    "example": "Kekimi arkadaşlarımla böldüm.",
+    "type": "verb"
+  },
+  {
+    "word": "birleştirmek",
+    "translation": "ترکیب کردن",
+    "example": "Şirketleri birleştirdiler.",
+    "type": "verb"
+  },
+  {
+    "word": "karıştırmak",
+    "translation": "هم زدن",
+    "example": "Çorbayı karıştırdı.",
+    "type": "verb"
+  },
+  {
+    "word": "ayrılmak",
+    "translation": "جداشدن",
+    "example": "Tren istasyondan ayrıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "katılmak",
+    "translation": "پیوستن",
+    "example": "Topluluğa katıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "katılmak",
+    "translation": "شرکت کردن",
+    "example": "Oyuna katıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "kullanmak",
+    "translation": "استفاده کردن",
+    "example": "Telefonumu kullanıyorum.",
+    "type": "verb"
+  },
+  {
+    "word": "paylaşmak",
+    "translation": "اشتراک گذاشتن",
+    "example": "Sırrımı paylaştım.",
+    "type": "verb"
+  },
+  {
+    "word": "gizlemek",
+    "translation": "مخفی کردن",
+    "example": "Hediyesini gizledi.",
+    "type": "verb"
+  },
+  {
+    "word": "göstermek",
+    "translation": "نشان دادن",
+    "example": "Yolunu gösterdi.",
+    "type": "verb"
+  },
+  {
+    "word": "saklamak",
+    "translation": "نگهداری کردن",
+    "example": "Parasını bankada saklıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "harcamak",
+    "translation": "خرج کردن",
+    "example": "Parasını harcadı.",
+    "type": "verb"
+  },
+  {
+    "word": "biriktirmek",
+    "translation": "جمع کردن",
+    "example": "Para biriktiriyor.",
+    "type": "verb"
+  },
+  {
+    "word": "borç almak",
+    "translation": "قرض گرفتن",
+    "example": "Bankadan borç aldı.",
+    "type": "verb"
+  },
+  {
+    "word": "borç vermek",
+    "translation": "قرض دادن",
+    "example": "Arkadaşına borç verdi.",
+    "type": "verb"
+  },
+  {
+    "word": "ödemek",
+    "translation": "پرداخت کردن",
+    "example": "Faturayı ödedi.",
+    "type": "verb"
+  },
+  {
+    "word": "satın almak",
+    "translation": "خریدن",
+    "example": "Yeni bilgisayar satın aldı.",
+    "type": "verb"
+  },
+  {
+    "word": "satmak",
+    "translation": "فروختن",
+    "example": "Eski eşyalarını sattı.",
+    "type": "verb"
+  },
+  {
+    "word": "değerlendirmek",
+    "translation": "ارزیابی کردن",
+    "example": "Durumu değerlendirdi.",
+    "type": "verb"
+  },
+  {
+    "word": "ölçmek",
+    "translation": "اندازه گیری کردن",
+    "example": "Boyunu ölçtüler.",
+    "type": "verb"
+  },
+  {
+    "word": "saymak",
+    "translation": "شمردن",
+    "example": "Parayı saydı.",
+    "type": "verb"
+  },
+  {
+    "word": "hesaplamak",
+    "translation": "محاسبه کردن",
+    "example": "Maliyeti hesapladı.",
+    "type": "verb"
+  },
+  {
+    "word": "planlamak",
+    "translation": "برنامه ریزی کردن",
+    "example": "Tatilini planladı.",
+    "type": "verb"
+  },
+  {
+    "word": "organize etmek",
+    "translation": "سازماندهی کردن",
+    "example": "Etkinliği organize etti.",
+    "type": "verb"
+  },
+  {
+    "word": "yönetmek",
+    "translation": "مدیریت کردن",
+    "example": "Şirketi yönetiyor.",
+    "type": "verb"
+  },
+  {
+    "word": "kontrol etmek",
+    "translation": "کنترل کردن",
+    "example": "Durumu kontrol etti.",
+    "type": "verb"
+  },
+  {
+    "word": "denetlemek",
+    "translation": "بازرسی کردن",
+    "example": "Müfettiş iş yerini denetledi.",
+    "type": "verb"
+  },
+  {
+    "word": "denemek",
+    "translation": "تلاش کردن",
+    "example": "Her şeyi denedi.",
+    "type": "verb"
+  },
+  {
+    "word": "çalışmak",
+    "translation": "تلاش کردن",
+    "example": "Sınav için çok çalıştı.",
+    "type": "verb"
+  },
+  {
+    "word": "başarmak",
+    "translation": "موفق شدن",
+    "example": "Hedefine ulaştı ve başardı.",
+    "type": "verb"
+  },
+  {
+    "word": "başarısız olmak",
+    "translation": "شکست خوردن",
+    "example": "Denemesi başarısız oldu.",
+    "type": "verb"
+  },
+  {
+    "word": "umut etmek",
+    "translation": "امیدوار بودن",
+    "example": "Gelecek için umut ediyor.",
+    "type": "verb"
+  },
+  {
+    "word": "korkmak",
+    "translation": "ترسیدن",
+    "example": "Karanlıktan korkuyor.",
+    "type": "verb"
+  },
+  {
+    "word": "endişelenmek",
+    "translation": "نگرانی داشتن",
+    "example": "Sınavı için endişeleniyor.",
+    "type": "verb"
+  },
+  {
+    "word": "rahatlamak",
+    "translation": "آرام شدن",
+    "example": "Tatile çıktı ve rahatladı.",
+    "type": "verb"
+  },
+  {
+    "word": "stres yapmak",
+    "translation": "استرس داشتن",
+    "example": "İşinden stres yapıyor.",
+    "type": "verb"
+  },
+  {
+    "word": "mutlu olmak",
+    "translation": "خوشحال بودن",
+    "example": "Haber duyunca mutlu oldu.",
+    "type": "verb"
+  },
+  {
+    "word": "üzülmek",
+    "translation": "ناراحت شدن",
+    "example": "Sonuçtan üzüldü.",
+    "type": "verb"
+  },
+  {
+    "word": "şaşırmak",
+    "translation": "شگفت زده شدن",
+    "example": "Beklenmedik habere şaşırdı.",
+    "type": "verb"
+  },
+  {
+    "word": "merak etmek",
+    "translation": "کنجکاو شدن",
+    "example": "Neler olduğunu merak ediyor.",
+    "type": "verb"
+  },
+  {
+    "word": "tatmin olmak",
+    "translation": "راضی شدن",
+    "example": "Sonuçtan tatmin oldu.",
+    "type": "verb"
+  },
+  {
+    "word": "hayal etmek",
+    "translation": "رویا دیدن",
+    "example": "Gelecek için hayal kuruyor.",
+    "type": "verb"
+  },
+  {
+    "word": "hayal kurmak",
+    "translation": "رویا کردن",
+    "example": "Çocuk hayal kuruyor.",
+    "type": "verb"
+  },
+  {
+    "word": "beklentisi olmak",
+    "translation": "انتظار داشتن",
+    "example": "İyi sonuç bekliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "talep etmek",
+    "translation": "خواستن",
+    "example": "Haklarını talep etti.",
+    "type": "verb"
+  },
+  {
+    "word": "rica etmek",
+    "translation": "التماس کردن",
+    "example": "Yardım etmesini rica etti.",
+    "type": "verb"
+  },
+  {
+    "word": "istemek",
+    "translation": "خواستن",
+    "example": "Buzlu su istiyor.",
+    "type": "verb"
+  },
+  {
+    "word": "ihtiyaç duymak",
+    "translation": "نیاز داشتن",
+    "example": "Yardıma ihtiyacı var.",
+    "type": "verb"
+  },
+  {
+    "word": "gereksinim duymak",
+    "translation": "ضرورت داشتن",
+    "example": "Desteğe gereksinimi var.",
+    "type": "verb"
+  },
+  {
+    "word": "zorunluluk hissetmek",
+    "translation": "مجبور بودن",
+    "example": "Gitmesi zorunlu.",
+    "type": "verb"
+  },
+  {
+    "word": "mecbur olmak",
+    "translation": "مجبور شدن",
+    "example": "Erken dönmek zorunda kaldı.",
+    "type": "verb"
+  },
+  {
+    "word": "izin almak",
+    "translation": "اجازه گرفتن",
+    "example": "İzin almadan giremezsin.",
+    "type": "verb"
+  },
+  {
+    "word": "izin vermek",
+    "translation": "اجازه دادن",
+    "example": "İçeri girmene izin verdi.",
+    "type": "verb"
+  },
+  {
+    "word": "yasaklamak",
+    "translation": "ممنوع کردن",
+    "example": "Girmeyi yasakladılar.",
+    "type": "verb"
+  },
+  {
+    "word": "engellemek",
+    "translation": "جلوگیری کردن",
+    "example": "Gelişini engelledi.",
+    "type": "verb"
+  },
+  {
+    "word": "sağlamak",
+    "translation": "تأمین کردن",
+    "example": "Güvenliği sağladı.",
+    "type": "verb"
+  },
+  {
+    "word": "garanti etmek",
+    "translation": "ضمانت کردن",
+    "example": "Kalitesini garanti etti.",
+    "type": "verb"
+  },
+  {
+    "word": "vaat etmek",
+    "translation": "قول دادن",
+    "example": "Yardımcı olacağını vaat etti.",
+    "type": "verb"
+  },
+  {
+    "word": "söz vermek",
+    "translation": "قول دادن",
+    "example": "Sözünü tuttu.",
+    "type": "verb"
+  },
+  {
+    "word": "ihlal etmek",
+    "translation": "نقض کردن",
+    "example": "Kuralları ihlal etti.",
+    "type": "verb"
+  },
+  {
+    "word": "saygı duymak",
+    "translation": "احترام گذاشتن",
+    "example": "Büyüklerine saygı duyuyor.",
+    "type": "verb"
+  },
+  {
+    "word": "sevgi göstermek",
+    "translation": "عشق نشان دادن",
+    "example": "Sevgisini gösterdi.",
+    "type": "verb"
+  },
+  {
+    "word": "affetmek",
+    "translation": "بخشیدن",
+    "example": "Yanlışını affetti.",
+    "type": "verb"
+  },
+  {
+    "word": "özür dilemek",
+    "translation": "عذرخواهی کردن",
+    "example": "Geç kaldığı için özür diledi.",
+    "type": "verb"
+  },
+  {
+    "word": "teşekkür etmek",
+    "translation": "تشکر کردن",
+    "example": "Yardımı için teşekkür etti.",
+    "type": "verb"
+  },
+  {
+    "word": "kutlamak",
+    "translation": "جشن گرفتن",
+    "example": "Doğum gününü kutladılar.",
+    "type": "verb"
+  },
+  {
+    "word": "kutlamak",
+    "translation": "تبریک گفتن",
+    "example": "Başarısını tebrik etti.",
+    "type": "verb"
+  },
+  {
+    "word": "teşvik etmek",
+    "translation": "تشویق کردن",
+    "example": "Çocuğunu teşvik ediyor.",
+    "type": "verb"
+  },
+  {
+    "word": "desteklemek",
+    "translation": "حمایت کردن",
+    "example": "Fikrini destekledi.",
+    "type": "verb"
+  },
+  {
+    "word": "methetmek",
+    "translation": "ستایش کردن",
+    "example": "Başarısını övdü.",
+    "type": "verb"
+  },
+  {
+    "word": "eleştirmek",
+    "translation": "انتقاد کردن",
+    "example": "Kararını eleştirdi.",
+    "type": "verb"
+  },
+  {
+    "word": "suçlamak",
+    "translation": "متهم کردن",
+    "example": "Suçu ona yükledi.",
+    "type": "verb"
+  },
+  {
+    "word": "savunmak",
+    "translation": "دفاع کردن",
+    "example": "Kendini savundu.",
+    "type": "verb"
+  },
+  {
+    "word": "hakaret etmek",
+    "translation": "توهین کردن",
+    "example": "Kaba sözlerle hakaret etti.",
+    "type": "verb"
+  },
+  {
+    "word": "saygısızlık etmek",
+    "translation": "بی احترامی کردن",
+    "example": "Öğretmenine saygısızlık etti.",
+    "type": "verb"
+  },
+  {
+    "word": "kibar olmak",
+    "translation": "مودب بودن",
+    "example": "Herkese karşı kibar.",
+    "type": "verb"
+  },
+  {
+    "word": "düşünceli olmak",
+    "translation": "دلگرم بودن",
+    "example": "Arkadaşlarına düşünceli.",
+    "type": "verb"
+  },
+  {
+    "word": "cömert olmak",
+    "translation": "بخشنده بودن",
+    "example": "Cömert biri.",
+    "type": "verb"
+  },
+  {
+    "word": "cimri olmak",
+    "translation": "خسیس بودن",
+    "example": "Parasından cimri.",
+    "type": "verb"
+  },
+  {
+    "word": "dürüst olmak",
+    "translation": "صادق بودن",
+    "example": "Her zaman dürüst.",
+    "type": "verb"
+  },
+  {
+    "word": "yalan söylemek",
+    "translation": "دروغ گفتن",
+    "example": "Asla yalan söylemez.",
+    "type": "verb"
+  },
+  {
+    "word": "ihanet etmek",
+    "translation": "خیانت کردن",
+    "example": "Güvenine ihanet etti.",
+    "type": "verb"
+  },
+  {
+    "word": "sadık kalmak",
+    "translation": "وفادار بودن",
+    "example": "İlkelerine sadık.",
+    "type": "verb"
+  },
+  {
+    "word": "inatçı olmak",
+    "translation": "لجباز بودن",
+    "example": "Çok inatçı bir çocuk.",
+    "type": "verb"
+  },
+  {
+    "word": "esnek olmak",
+    "translation": "منعطف بودن",
+    "example": "Esnek bir tutumu var.",
+    "type": "verb"
+  },
+  {
+    "word": "sabırlı olmak",
+    "translation": "صبور بودن",
+    "example": "Sabırlı biri.",
+    "type": "verb"
+  },
+  {
+    "word": "aceleci olmak",
+    "translation": "عجول بودن",
+    "example": "Aceleciden bir şey olmaz.",
+    "type": "verb"
+  },
+  {
+    "word": "tembel olmak",
+    "translation": "تنبل بودن",
+    "example": "Çalışmayı sevmiyor, tembel.",
+    "type": "verb"
+  },
+  {
+    "word": "çalışkan olmak",
+    "translation": "سخت کوش بودن",
+    "example": "Çok çalışkan bir öğrenci.",
+    "type": "verb"
+  },
+  {
+    "word": "zeki olmak",
+    "translation": "باهوش بودن",
+    "example": "Zeki ve akıllı biri.",
+    "type": "verb"
+  },
+  {
+    "word": "aptal olmak",
+    "translation": "احمق بودن",
+    "example": "Aptalca bir şey yaptı.",
+    "type": "verb"
+  },
+  {
+    "word": "akıllı olmak",
+    "translation": "عاقل بودن",
+    "example": "Akıllıca kararlar veriyor.",
+    "type": "verb"
+  },
+  {
+    "word": "anlayışlı olmak",
+    "translation": "درک کننده بودن",
+    "example": "Anlayışlı bir anne.",
+    "type": "verb"
+  },
+  {
+    "word": "hoşgörülü olmak",
+    "translation": "با تحمل بودن",
+    "example": "Hoşgörülü bir insan.",
+    "type": "verb"
+  },
+  {
+    "word": "kibirli olmak",
+    "translation": "مغرور بودن",
+    "example": "Kibirli tavırları var.",
+    "type": "verb"
+  },
+  {
+    "word": "alçakgönüllü olmak",
+    "translation": "متواضع بودن",
+    "example": "Alçakgönüllü bir bilim insanı.",
+    "type": "verb"
+  },
+  {
+    "word": "kendine güvenmek",
+    "translation": "اعتماد به نفس داشتن",
+    "example": "Kendine güveniyor.",
+    "type": "verb"
+  },
+  {
+    "word": "çekingen olmak",
+    "translation": "خجالتی بودن",
+    "example": "Çekingen bir mizaç.",
+    "type": "verb"
+  },
+  {
+    "word": "açık sözlü olmak",
+    "translation": "صریح بودن",
+    "example": "Açık sözlü bir arkadaş.",
+    "type": "verb"
+  },
+  {
+    "word": "gizemli olmak",
+    "translation": "مرموز بودن",
+    "example": "Gizemli bir kişilik.",
+    "type": "verb"
+  },
+  {
+    "word": "samimi olmak",
+    "translation": "صمیمی بودن",
+    "example": "Samimi bir ilişkileri var.",
+    "type": "verb"
+  },
+  {
+    "word": "soğuk olmak",
+    "translation": "سرد بودن",
+    "example": "Soğuk ve mesafeli.",
+    "type": "verb"
+  },
+  {
+    "word": "sıcakkanlı olmak",
+    "translation": "صمیمی بودن",
+    "example": "Sıcakkanlı biri.",
+    "type": "verb"
+  },
+  {
+    "word": "enerjik olmak",
+    "translation": "پرانرژی بودن",
+    "example": "Çok enerjik bir genç.",
+    "type": "verb"
+  },
+  {
+    "word": "yorgun olmak",
+    "translation": "خسته بودن",
+    "example": "Çok yorgun görünüyor.",
+    "type": "verb"
+  },
+  {
+    "word": "halsiz olmak",
+    "translation": "بی حال بودن",
+    "example": "Hasta ve halsiz.",
+    "type": "verb"
+  },
+  {
+    "word": "güçlü olmak",
+    "translation": "قوی بودن",
+    "example": "Fiziksel olarak güçlü.",
+    "type": "verb"
+  },
+  {
+    "word": "zayıf olmak",
+    "translation": "ضعیف بودن",
+    "example": "Zayıf ama azimli.",
+    "type": "verb"
+  },
+  {
+    "word": "sağlıklı olmak",
+    "translation": "سالم بودن",
+    "example": "Sağlıklı ve dinç.",
+    "type": "verb"
+  },
+  {
+    "word": "hasta olmak",
+    "translation": "بیمار بودن",
+    "example": "Geçen hafta hastaydı.",
+    "type": "verb"
+  },
+  {
+    "word": "zengin olmak",
+    "translation": "ثروتمند بودن",
+    "example": "Zengin bir aileden geliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "fakir olmak",
+    "translation": "فقیر بودن",
+    "example": "Fakir ama mutlu.",
+    "type": "verb"
+  },
+  {
+    "word": "başarılı olmak",
+    "translation": "موفق بودن",
+    "example": "Mesleğinde başarılı.",
+    "type": "verb"
+  },
+  {
+    "word": "başarısız olmak",
+    "translation": "ناموفق بودن",
+    "example": "İşinde başarısız oldu.",
+    "type": "verb"
+  },
+  {
+    "word": "ünlü olmak",
+    "translation": "مشهور بودن",
+    "example": "Ünlü bir sanatçı.",
+    "type": "verb"
+  },
+  {
+    "word": "bilinmeyen olmak",
+    "translation": "ناشناخته بودن",
+    "example": "Hala bilinmeyen bir kişi.",
+    "type": "verb"
+  },
+  {
+    "word": "popüler olmak",
+    "translation": "محبوب بودن",
+    "example": "Okulda çok popüler.",
+    "type": "verb"
+  },
+  {
+    "word": "sevilmek",
+    "translation": "دوست داشته شدن",
+    "example": "Herkes tarafından seviliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "sevilmemek",
+    "translation": "دوست نداشته شدن",
+    "example": "Kimsesi tarafından sevilmiyor.",
+    "type": "verb"
+  },
+  {
+    "word": "takdir edilmek",
+    "translation": "تحسین شدن",
+    "example": "Çalışması takdir ediliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "eleştirilmek",
+    "translation": "انتقاد شدن",
+    "example": "Yaptığı her şey eleştiriliyor.",
+    "type": "verb"
+  },
+  {
+    "word": "anlaşılmak",
+    "translation": "فهمیده شدن",
+    "example": "Ne anlatmak istediği anlaşıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "yanlış anlaşılmak",
+    "translation": "اشتباه فهمیده شدن",
+    "example": "Söylediği yanlış anlaşıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "kabul edilmek",
+    "translation": "پذیرفته شدن",
+    "example": "Gruba kabul edildi.",
+    "type": "verb"
+  },
+  {
+    "word": "reddedilmek",
+    "translation": "رد شدن",
+    "example": "Talebi reddedildi.",
+    "type": "verb"
+  },
+  {
+    "word": "üniversite",
+    "translation": "دانشگاه",
+    "example": "Üniversitede okuyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "kütüphane",
+    "translation": "کتابخانه",
+    "example": "Kütüphanede kitap ödünç aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "laboratuvar",
+    "translation": "آزمایشگاه",
+    "example": "Laboratuvarda deney yaptık.",
+    "type": "noun"
+  },
+  {
+    "word": "sınıf",
+    "translation": "کلاس",
+    "example": "Sınıfa geç geldim.",
+    "type": "noun"
+  },
+  {
+    "word": "öğretmen",
+    "translation": "معلم",
+    "example": "Öğretmen ders anlatıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "öğrenci",
+    "translation": "دانش آموز",
+    "example": "Sınıfta yirmi öğrenci var.",
+    "type": "noun"
+  },
+  {
+    "word": "ders",
+    "translation": "درس",
+    "example": "Matematik dersi zor.",
+    "type": "noun"
+  },
+  {
+    "word": "sınav",
+    "translation": "امتحان",
+    "example": "Yarın sınavım var.",
+    "type": "noun"
+  },
+  {
+    "word": "not",
+    "translation": "نمره",
+    "example": "Sınavdan iyi not aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "eğitim",
+    "translation": "آموزش",
+    "example": "Eğitim çok önemli.",
+    "type": "noun"
+  },
+  {
+    "word": "bilgi",
+    "translation": "اطلاعات",
+    "example": "Bilgi güçtür.",
+    "type": "noun"
+  },
+  {
+    "word": "bilim",
+    "translation": "علم",
+    "example": "Bilim insanları çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "araştırma",
+    "translation": "تحقیق",
+    "example": "Araştırma yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "buluş",
+    "translation": "اختراع",
+    "example": "Yeni bir buluş yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "teknoloji",
+    "translation": "فناوری",
+    "example": "Teknoloji hızla gelişiyor.",
+    "type": "noun"
+  },
+  {
+    "word": "bilgisayar",
+    "translation": "کامپیوتر",
+    "example": "Bilgisayarım çok hızlı.",
+    "type": "noun"
+  },
+  {
+    "word": "telefon",
+    "translation": "تلفن",
+    "example": "Telefonum çaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "internet",
+    "translation": "اینترنت",
+    "example": "İnternet hızlı.",
+    "type": "noun"
+  },
+  {
+    "word": "web sitesi",
+    "translation": "وب سایت",
+    "example": "Web sitesi kuruyor.",
+    "type": "noun"
+  },
+  {
+    "word": "uygulama",
+    "translation": "اپلیکیشن",
+    "example": "Yeni uygulama indirdim.",
+    "type": "noun"
+  },
+  {
+    "word": "yazılım",
+    "translation": "نرم افزار",
+    "example": "Yazılım geliştiriyor.",
+    "type": "noun"
+  },
+  {
+    "word": "donanım",
+    "translation": "سخت افزار",
+    "example": "Bilgisayar donanımı güncelledi.",
+    "type": "noun"
+  },
+  {
+    "word": "program",
+    "translation": "برنامه",
+    "example": "Program yazdı.",
+    "type": "noun"
+  },
+  {
+    "word": "kod",
+    "translation": "کد",
+    "example": "Kod yazıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "veri",
+    "translation": "داده",
+    "example": "Veri analizi yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "sistem",
+    "translation": "سیستم",
+    "example": "Sistem çalışmıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ağ",
+    "translation": "شبکه",
+    "example": "Bilgisayar ağı kurdu.",
+    "type": "noun"
+  },
+  {
+    "word": "sunucu",
+    "translation": "سرور",
+    "example": "Sunucu kapandı.",
+    "type": "noun"
+  },
+  {
+    "word": "veritabanı",
+    "translation": "پایگاه داده",
+    "example": "Veritabanı oluşturdu.",
+    "type": "noun"
+  },
+  {
+    "word": "güvenlik",
+    "translation": "امنیت",
+    "example": "Güvenlik önlemleri aldı.",
+    "type": "noun"
+  },
+  {
+    "word": "şifre",
+    "translation": "رمز عبور",
+    "example": "Şifremi unuttum.",
+    "type": "noun"
+  },
+  {
+    "word": "kullanıcı adı",
+    "translation": "نام کاربری",
+    "example": "Kullanıcı adımı değiştirdim.",
+    "type": "noun"
+  },
+  {
+    "word": "e-posta",
+    "translation": "ایمیل",
+    "example": "E-posta gönderdim.",
+    "type": "noun"
+  },
+  {
+    "word": "mesaj",
+    "translation": "پیام",
+    "example": "Mesaj geldi.",
+    "type": "noun"
+  },
+  {
+    "word": "sohbet",
+    "translation": "گپ",
+    "example": "Arkadaşlarımla sohbet ediyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "sosyal medya",
+    "translation": "شبکه اجتماعی",
+    "example": "Sosyal medyada çok aktif.",
+    "type": "noun"
+  },
+  {
+    "word": "arkadaş",
+    "translation": "دوست",
+    "example": "En iyi arkadaşım.",
+    "type": "noun"
+  },
+  {
+    "word": "dost",
+    "translation": "رفیق",
+    "example": "Eski dostumu gördüm.",
+    "type": "noun"
+  },
+  {
+    "word": "düşman",
+    "translation": "دشمن",
+    "example": "Düşmanı yok.",
+    "type": "noun"
+  },
+  {
+    "word": "komşu",
+    "translation": "همسایه",
+    "example": "Komşu çok sessiz.",
+    "type": "noun"
+  },
+  {
+    "word": "iş arkadaşı",
+    "translation": "همکار",
+    "example": "İş arkadaşımla tanıştım.",
+    "type": "noun"
+  },
+  {
+    "word": "sınıf arkadaşı",
+    "translation": "همکلاسی",
+    "example": "Sınıf arkadaşımdan yardım istedim.",
+    "type": "noun"
+  },
+  {
+    "word": "insan",
+    "translation": "انسان",
+    "example": "Her insan hata yapar.",
+    "type": "noun"
+  },
+  {
+    "word": "kişi",
+    "translation": "شخص",
+    "example": "Bu kişi kim?",
+    "type": "noun"
+  },
+  {
+    "word": "birey",
+    "translation": "فرد",
+    "example": "Toplumda her birey önemlidir.",
+    "type": "noun"
+  },
+  {
+    "word": "toplum",
+    "translation": "جامعه",
+    "example": "Toplum düzenine uyar.",
+    "type": "noun"
+  },
+  {
+    "word": "ülke",
+    "translation": "کشور",
+    "example": "Türkiye güzel bir ülke.",
+    "type": "noun"
+  },
+  {
+    "word": "devlet",
+    "translation": "دولت",
+    "example": "Devlet hizmetleri.",
+    "type": "noun"
+  },
+  {
+    "word": "hükümet",
+    "translation": "دولت",
+    "example": "Yeni hükümet kuruldu.",
+    "type": "noun"
+  },
+  {
+    "word": "başkan",
+    "translation": "رئیس",
+    "example": "Cumhurbaşkanını izledim.",
+    "type": "noun"
+  },
+  {
+    "word": "bakan",
+    "translation": "وزیر",
+    "example": "Sağlık bakanı konuştu.",
+    "type": "noun"
+  },
+  {
+    "word": "milletvekili",
+    "translation": "نماینده",
+    "example": "Milletvekili seçildi.",
+    "type": "noun"
+  },
+  {
+    "word": "belediye",
+    "translation": "شهرداری",
+    "example": "Belediye hizmetleri.",
+    "type": "noun"
+  },
+  {
+    "word": "belediye başkanı",
+    "translation": "شهردار",
+    "example": "Belediye başkanı projeler anlattı.",
+    "type": "noun"
+  },
+  {
+    "word": "kanun",
+    "translation": "قانون",
+    "example": "Kanun herkes için geçerli.",
+    "type": "noun"
+  },
+  {
+    "word": "yasa",
+    "translation": "قانون",
+    "example": "Yeni yasa çıktı.",
+    "type": "noun"
+  },
+  {
+    "word": "yönetmelik",
+    "translation": "آیین نامه",
+    "example": "Yönetmeliklere uymak gerek.",
+    "type": "noun"
+  },
+  {
+    "word": "hak",
+    "translation": "حق",
+    "example": "Haklarım korunuyor.",
+    "type": "noun"
+  },
+  {
+    "word": "hukuk",
+    "translation": "حقوق",
+    "example": "Hukuk öğrencisiyim.",
+    "type": "noun"
+  },
+  {
+    "word": "adalet",
+    "translation": "عدالت",
+    "example": "Adalet sağlandı.",
+    "type": "noun"
+  },
+  {
+    "word": "mahkeme",
+    "translation": "دادگاه",
+    "example": "Mahkemeye gitti.",
+    "type": "noun"
+  },
+  {
+    "word": "hâkim",
+    "translation": "قاضی",
+    "example": "Hâkim karar verdi.",
+    "type": "noun"
+  },
+  {
+    "word": "savcı",
+    "translation": "دادستان",
+    "example": "Savcı suçladı.",
+    "type": "noun"
+  },
+  {
+    "word": "avukat",
+    "translation": "وکیل",
+    "example": "Avukatım bana yardım etti.",
+    "type": "noun"
+  },
+  {
+    "word": "polis",
+    "translation": "پلیس",
+    "example": "Polis geldi.",
+    "type": "noun"
+  },
+  {
+    "word": "asker",
+    "translation": "سرباز",
+    "example": "Asker üniforması giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "ordu",
+    "translation": "ارتش",
+    "example": "Ordu güçlü.",
+    "type": "noun"
+  },
+  {
+    "word": "silah",
+    "translation": "سلاح",
+    "example": "Silah taşıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "barış",
+    "translation": "صلح",
+    "example": "Barış için çalışıyoruz.",
+    "type": "noun"
+  },
+  {
+    "word": "savaş",
+    "translation": "جنگ",
+    "example": "Savaş başladı.",
+    "type": "noun"
+  },
+  {
+    "word": "çatışma",
+    "translation": "درگیری",
+    "example": "Çatışma çıktı.",
+    "type": "noun"
+  },
+  {
+    "word": "anlaşma",
+    "translation": "توافق",
+    "example": "Anlaşma imzaladılar.",
+    "type": "noun"
+  },
+  {
+    "word": "antlaşma",
+    "translation": "پیمان",
+    "example": "Antlaşma yapıldı.",
+    "type": "noun"
+  },
+  {
+    "word": "barış",
+    "translation": "صلح",
+    "example": "Barış antlaşması.",
+    "type": "noun"
+  },
+  {
+    "word": "diplomat",
+    "translation": "دیپلمات",
+    "example": "Diplomat görüşmelere katıldı.",
+    "type": "noun"
+  },
+  {
+    "word": "elçi",
+    "translation": "سفیر",
+    "example": "Elçi atandı.",
+    "type": "noun"
+  },
+  {
+    "word": "konsolos",
+    "translation": "کنسول",
+    "example": "Konsolos yardım etti.",
+    "type": "noun"
+  },
+  {
+    "word": "pasaport",
+    "translation": "پاسپورت",
+    "example": "Pasaportumu yeniledim.",
+    "type": "noun"
+  },
+  {
+    "word": "vize",
+    "translation": "ویزا",
+    "example": "Vize aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "sınır",
+    "translation": "مرز",
+    "example": "Sıra sınırdayız.",
+    "type": "noun"
+  },
+  {
+    "word": "gümrük",
+    "translation": "گمرک",
+    "example": "Gümrükten geçtik.",
+    "type": "noun"
+  },
+  {
+    "word": "ekonomi",
+    "translation": "اقتصاد",
+    "example": "Ekonomi büyüyor.",
+    "type": "noun"
+  },
+  {
+    "word": "para",
+    "translation": "پول",
+    "example": "Param yok.",
+    "type": "noun"
+  },
+  {
+    "word": "para birimi",
+    "translation": "واحد پول",
+    "example": "Türk Lirası para birimi.",
+    "type": "noun"
+  },
+  {
+    "word": "banka",
+    "translation": "بانک",
+    "example": "Bankaya gittim.",
+    "type": "noun"
+  },
+  {
+    "word": "bankamatik",
+    "translation": "عابربانک",
+    "example": "Bankamatikten para çektim.",
+    "type": "noun"
+  },
+  {
+    "word": "kredi kartı",
+    "translation": "کارت اعتباری",
+    "example": "Kredi kartımı kullandım.",
+    "type": "noun"
+  },
+  {
+    "word": "banka kartı",
+    "translation": "کارت بانکی",
+    "example": "Banka kartım çalındı.",
+    "type": "noun"
+  },
+  {
+    "word": "cek",
+    "translation": "چک",
+    "example": "Çek yazdım.",
+    "type": "noun"
+  },
+  {
+    "word": "senet",
+    "translation": "سفته",
+    "example": "Senet imzaladı.",
+    "type": "noun"
+  },
+  {
+    "word": "borç",
+    "translation": "بدهی",
+    "example": "Borcum var.",
+    "type": "noun"
+  },
+  {
+    "word": "alacak",
+    "translation": "طلبکار",
+    "example": "Alacağım var.",
+    "type": "noun"
+  },
+  {
+    "word": "faiz",
+    "translation": "بهره",
+    "example": "Faiz oranları arttı.",
+    "type": "noun"
+  },
+  {
+    "word": "enflasyon",
+    "translation": "تورم",
+    "example": "Enflasyon yüksek.",
+    "type": "noun"
+  },
+  {
+    "word": "devalüasyon",
+    "translation": "ارزش پایین آمدن",
+    "example": "Para birimi değer kaybetti.",
+    "type": "noun"
+  },
+  {
+    "word": "borsa",
+    "translation": "بورس",
+    "example": "Borsa düştü.",
+    "type": "noun"
+  },
+  {
+    "word": "hisse",
+    "translation": "سهام",
+    "example": "Hisse senedi aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "yatırım",
+    "translation": "سرمایه گذاری",
+    "example": "Yatırım yaptım.",
+    "type": "noun"
+  },
+  {
+    "word": "iş",
+    "translation": "کار",
+    "example": "İşe gidiyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "meslek",
+    "translation": "شغل",
+    "example": "Doktorluk zor bir meslek.",
+    "type": "noun"
+  },
+  {
+    "word": "şirket",
+    "translation": "شرکت",
+    "example": "Şirkette çalışıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "fabrika",
+    "translation": "کارخانه",
+    "example": "Fabrikada çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "atölye",
+    "translation": "کارگاه",
+    "example": "Atölyede ürün yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ofis",
+    "translation": "دفتر",
+    "example": "Ofiste çalışıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "maaş",
+    "translation": "حقوق",
+    "example": "Maaşımı aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "ücret",
+    "translation": "دستمزد",
+    "example": "Ücretimi almadım.",
+    "type": "noun"
+  },
+  {
+    "word": "gelir",
+    "translation": "درآمد",
+    "example": "Gelirim arttı.",
+    "type": "noun"
+  },
+  {
+    "word": "gider",
+    "translation": "هزینه",
+    "example": "Giderlerim azaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "bütçe",
+    "translation": "بودجه",
+    "example": "Bütçe hazırladım.",
+    "type": "noun"
+  },
+  {
+    "word": "vergi",
+    "translation": "مالیات",
+    "example": "Vergi ödedim.",
+    "type": "noun"
+  },
+  {
+    "word": "sigorta",
+    "translation": "بیمه",
+    "example": "Sağlık sigortam var.",
+    "type": "noun"
+  },
+  {
+    "word": "emeklilik",
+    "translation": "بازنشستگی",
+    "example": "Emeklilik yaşını bekliyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "işsizlik",
+    "translation": "بیکاری",
+    "example": "İşsizlik oranı düştü.",
+    "type": "noun"
+  },
+  {
+    "word": "iş bulmak",
+    "translation": "کار پیدا کردن",
+    "example": "Yeni iş buldum.",
+    "type": "verb"
+  },
+  {
+    "word": "işten çıkarılmak",
+    "translation": "اخراج شدن",
+    "example": "İşten çıkarıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "terfi etmek",
+    "translation": "ترفیع گرفتن",
+    "example": "Terfi etti.",
+    "type": "verb"
+  },
+  {
+    "word": "istifa etmek",
+    "translation": "استعفا دادن",
+    "example": "İşinden istifa etti.",
+    "type": "verb"
+  },
+  {
+    "word": "eğlence",
+    "translation": "سرگرمی",
+    "example": "Eğlence için dışarı çıktık.",
+    "type": "noun"
+  },
+  {
+    "word": "parti",
+    "translation": "مهمانی",
+    "example": "Partiye davet edildim.",
+    "type": "noun"
+  },
+  {
+    "word": "kutlama",
+    "translation": "جشن",
+    "example": "Doğum günü kutlaması.",
+    "type": "noun"
+  },
+  {
+    "word": "festival",
+    "translation": "جشنواره",
+    "example": "Müzik festivaline gittik.",
+    "type": "noun"
+  },
+  {
+    "word": "konser",
+    "translation": "کنسرت",
+    "example": "Konser bileti aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "tiyatro",
+    "translation": "تئاتر",
+    "example": "Tiyatro oyunu izledik.",
+    "type": "noun"
+  },
+  {
+    "word": "sinema",
+    "translation": "سینما",
+    "example": "Sinemaya gittik.",
+    "type": "noun"
+  },
+  {
+    "word": "film",
+    "translation": "فیلم",
+    "example": "Film izledik.",
+    "type": "noun"
+  },
+  {
+    "word": "dizi",
+    "translation": "سریال",
+    "example": "Dizi izliyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "program",
+    "translation": "برنامه",
+    "example": "Televizyon programı.",
+    "type": "noun"
+  },
+  {
+    "word": "yayın",
+    "translation": "پخش",
+    "example": "Canlı yayın.",
+    "type": "noun"
+  },
+  {
+    "word": "haber",
+    "translation": "خبر",
+    "example": "Haberleri dinledim.",
+    "type": "noun"
+  },
+  {
+    "word": "gazete",
+    "translation": "روزنامه",
+    "example": "Gazete okudum.",
+    "type": "noun"
+  },
+  {
+    "word": "dergi",
+    "translation": "مجله",
+    "example": "Dergi aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "kitap",
+    "translation": "کتاب",
+    "example": "Kitap okudum.",
+    "type": "noun"
+  },
+  {
+    "word": "roman",
+    "translation": "رمان",
+    "example": "Roman okumayı severim.",
+    "type": "noun"
+  },
+  {
+    "word": "hikaye",
+    "translation": "داستان",
+    "example": "Hikaye anlattı.",
+    "type": "noun"
+  },
+  {
+    "word": "şiir",
+    "translation": "شعر",
+    "example": "Şiir yazdım.",
+    "type": "noun"
+  },
+  {
+    "word": "şair",
+    "translation": "شاعر",
+    "example": "Şair şiirini okudu.",
+    "type": "noun"
+  },
+  {
+    "word": "yazar",
+    "translation": "نویسنده",
+    "example": "Yazar kitabını imzaladı.",
+    "type": "noun"
+  },
+  {
+    "word": "sanat",
+    "translation": "هنر",
+    "example": "Sanat sergisi.",
+    "type": "noun"
+  },
+  {
+    "word": "sanatçı",
+    "translation": "هنرمند",
+    "example": "Sanatçı eserini sergiledi.",
+    "type": "noun"
+  },
+  {
+    "word": "tablo",
+    "translation": "تابلو",
+    "example": "Tablo duvarda asılı.",
+    "type": "noun"
+  },
+  {
+    "word": "resim",
+    "translation": "نقاشی",
+    "example": "Resim çizdim.",
+    "type": "noun"
+  },
+  {
+    "word": "heykel",
+    "translation": "مجسمه",
+    "example": "Heykel parkta duruyor.",
+    "type": "noun"
+  },
+  {
+    "word": "müze",
+    "translation": "موزه",
+    "example": "Müzeyi gezdik.",
+    "type": "noun"
+  },
+  {
+    "word": "sergi",
+    "translation": "نمایشگاه",
+    "example": "Sergi ziyaret ettim.",
+    "type": "noun"
+  },
+  {
+    "word": "müzik",
+    "translation": "موسیقی",
+    "example": "Müzik dinliyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "şarkı",
+    "translation": "آهنگ",
+    "example": "Şarkı söyledi.",
+    "type": "noun"
+  },
+  {
+    "word": "melodi",
+    "translation": "ملودی",
+    "example": "Melodi çok güzel.",
+    "type": "noun"
+  },
+  {
+    "word": "ritim",
+    "translation": "ضرب",
+    "example": "Ritim tuttum.",
+    "type": "noun"
+  },
+  {
+    "word": "enstrüman",
+    "translation": "ساز",
+    "example": "Müzik enstrümanı çalıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "piyano",
+    "translation": "پیانو",
+    "example": "Piyano çalıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "gitar",
+    "translation": "گیتار",
+    "example": "Gitar çalmayı öğreniyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "keman",
+    "translation": "ویولن",
+    "example": "Keman çaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "davul",
+    "translation": "طبل",
+    "example": "Davul çaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "flüt",
+    "translation": "فلوت",
+    "example": "Flüt çalan öğrenci.",
+    "type": "noun"
+  },
+  {
+    "word": "saksafon",
+    "translation": "ساکسیفون",
+    "example": "Saksafon çalıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "orkestra",
+    "translation": "ارکستر",
+    "example": "Orkestra konser verdi.",
+    "type": "noun"
+  },
+  {
+    "word": "korolar",
+    "translation": "گروه کر",
+    "example": "Korolar söyledi.",
+    "type": "noun"
+  },
+  {
+    "word": "solist",
+    "translation": "تکنواز",
+    "example": "Solist sahneye çıktı.",
+    "type": "noun"
+  },
+  {
+    "word": "besteci",
+    "translation": "آهنگساز",
+    "example": "Besteci eserini besteledi.",
+    "type": "noun"
+  },
+  {
+    "word": "dans",
+    "translation": "رقص",
+    "example": "Dans ediyor.",
+    "type": "noun"
+  },
+  {
+    "word": "bale",
+    "translation": "باله",
+    "example": "Bale yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "halk oyunları",
+    "translation": "رقص محلی",
+    "example": "Halk oyunları sergiledi.",
+    "type": "noun"
+  },
+  {
+    "word": "fotoğraf",
+    "translation": "عکس",
+    "example": "Fotoğraf çektim.",
+    "type": "noun"
+  },
+  {
+    "word": "fotoğrafçı",
+    "translation": "عکاس",
+    "example": "Fotoğrafçı portre çekti.",
+    "type": "noun"
+  },
+  {
+    "word": "kamera",
+    "translation": "دوربین",
+    "example": "Kamera aldım.",
+    "type": "noun"
+  },
+  {
+    "word": "video",
+    "translation": "ویدیو",
+    "example": "Video çektim.",
+    "type": "noun"
+  },
+  {
+    "word": "film",
+    "translation": "فیلم",
+    "example": "Film çektik.",
+    "type": "noun"
+  },
+  {
+    "word": "oyun",
+    "translation": "بازی",
+    "example": "Oyun oynadık.",
+    "type": "noun"
+  },
+  {
+    "word": "oyuncak",
+    "translation": "اسباب بازی",
+    "example": "Çocuk oyuncakla oynuyor.",
+    "type": "noun"
+  },
+  {
+    "word": "tasarım",
+    "translation": "طراحی",
+    "example": "Tasarım yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "model",
+    "translation": "مدل",
+    "example": "Model poz verdi.",
+    "type": "noun"
+  },
+  {
+    "word": "moda",
+    "translation": "مد",
+    "example": "Moda takip ediyor.",
+    "type": "noun"
+  },
+  {
+    "word": "giyim",
+    "translation": "پوشاک",
+    "example": "Giyim mağazası.",
+    "type": "noun"
+  },
+  {
+    "word": "elbise",
+    "translation": "لباس",
+    "example": "Elbise giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "pantolon",
+    "translation": "شلوار",
+    "example": "Mavi pantolon giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "gömlek",
+    "translation": "پیراهن",
+    "example": "Beyaz gömlek giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "tişört",
+    "translation": "تی شرت",
+    "example": "Tişört giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "ceket",
+    "translation": "جلیقه",
+    "example": "Ceket giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "palto",
+    "translation": "کاپشن",
+    "example": "Palto giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "mont",
+    "translation": "کاپشن",
+    "example": "Mont giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "kazak",
+    "translation": "سویشرت",
+    "example": "Kazak giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "etek",
+    "translation": "دامن",
+    "example": "Kısa etek giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "çorap",
+    "translation": "جوراب",
+    "example": "Çorap giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "ayakkabı",
+    "translation": "کفش",
+    "example": "Yeni ayakkabı aldı.",
+    "type": "noun"
+  },
+  {
+    "word": "bot",
+    "translation": "چکمه",
+    "example": "Kışın bot giyerim.",
+    "type": "noun"
+  },
+  {
+    "word": "terlik",
+    "translation": "دمپایی",
+    "example": "Evde terlik giyerim.",
+    "type": "noun"
+  },
+  {
+    "word": "şapka",
+    "translation": "کلاه",
+    "example": "Şapka taktı.",
+    "type": "noun"
+  },
+  {
+    "word": "bere",
+    "translation": "کلاه",
+    "example": "Kışın bere takarım.",
+    "type": "noun"
+  },
+  {
+    "word": "eldiven",
+    "translation": "دستکش",
+    "example": "Eldiven giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "fular",
+    "translation": "شال",
+    "example": "Fular taktı.",
+    "type": "noun"
+  },
+  {
+    "word": "kemer",
+    "translation": "کمربند",
+    "example": "Kemer taktı.",
+    "type": "noun"
+  },
+  {
+    "word": "çanta",
+    "translation": "کیف",
+    "example": "Çanta taşıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "çorap",
+    "translation": "جوراب",
+    "example": "Temiz çorap giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "pijama",
+    "translation": "لباس خواب",
+    "example": "Pijama giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "havlu",
+    "translation": " حوله",
+    "example": "Havluyla kurulandı.",
+    "type": "noun"
+  },
+  {
+    "word": "yatak",
+    "translation": "تخت",
+    "example": "Yatağa girdi.",
+    "type": "noun"
+  },
+  {
+    "word": "yastık",
+    "translation": "بالش",
+    "example": "Yastık başında.",
+    "type": "noun"
+  },
+  {
+    "word": "yorgan",
+    "translation": "پتو",
+    "example": "Yorganla kaplandı.",
+    "type": "noun"
+  },
+  {
+    "word": "çarşaf",
+    "translation": "ملحفه",
+    "example": "Çarşafı değiştirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "mobilya",
+    "translation": "مبلمان",
+    "example": "Yeni mobilya aldık.",
+    "type": "noun"
+  },
+  {
+    "word": "sandalye",
+    "translation": "صندلی",
+    "example": "Sandalyeye oturdu.",
+    "type": "noun"
+  },
+  {
+    "word": "koltuk",
+    "translation": "مبل",
+    "example": "Koltukta oturuyor.",
+    "type": "noun"
+  },
+  {
+    "word": "masa",
+    "translation": "میز",
+    "example": "Masada yemek var.",
+    "type": "noun"
+  },
+  {
+    "word": "sehpa",
+    "translation": "میز عسلی",
+    "example": "Sehpa koyduk.",
+    "type": "noun"
+  },
+  {
+    "word": "dolap",
+    "translation": "کمد",
+    "example": "Dolabı açtı.",
+    "type": "noun"
+  },
+  {
+    "word": "raflar",
+    "translation": "قفسه",
+    "example": "Raflara kitap dizdi.",
+    "type": "noun"
+  },
+  {
+    "word": "bavul",
+    "translation": "چمدان",
+    "example": "Bavulu hazırladı.",
+    "type": "noun"
+  },
+  {
+    "word": "çanta",
+    "translation": "کیف",
+    "example": "Çantayı taşıdı.",
+    "type": "noun"
+  },
+  {
+    "word": "cüzdan",
+    "translation": "کیف پول",
+    "example": "Cüzdanını çıkardı.",
+    "type": "noun"
+  },
+  {
+    "word": "anahtar",
+    "translation": "کلید",
+    "example": "Anahtarı kaybetti.",
+    "type": "noun"
+  },
+  {
+    "word": "kilit",
+    "translation": "قفل",
+    "example": "Kapıyı kilitledi.",
+    "type": "noun"
+  },
+  {
+    "word": "pena",
+    "translation": "درب",
+    "example": "Penayı açtı.",
+    "type": "noun"
+  },
+  {
+    "word": "pencere",
+    "translation": "پنجره",
+    "example": "Pencereyi açtı.",
+    "type": "noun"
+  },
+  {
+    "word": "perde",
+    "translation": "پرده",
+    "example": "Perdeyi kapattı.",
+    "type": "noun"
+  },
+  {
+    "word": "halı",
+    "translation": "فرش",
+    "example": "Halı serdik.",
+    "type": "noun"
+  },
+  {
+    "word": "kilim",
+    "translation": "قالی",
+    "example": "Kilim serdik.",
+    "type": "noun"
+  },
+  {
+    "word": "paspas",
+    "translation": "پادری",
+    "example": "Kapının önüne paspas koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "süpürge",
+    "translation": "جارو",
+    "example": "Süpürgeyle süpürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "çöp kutusu",
+    "translation": "سطل زباله",
+    "example": "Çöp kutusu doldu.",
+    "type": "noun"
+  },
+  {
+    "word": "çatal",
+    "translation": "چنگال",
+    "example": "Çatal tuttu.",
+    "type": "noun"
+  },
+  {
+    "word": "kaşık",
+    "translation": "قاشق",
+    "example": "Kaşıkla yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "bıçak",
+    "translation": "چاقو",
+    "example": "Bıçakla kesti.",
+    "type": "noun"
+  },
+  {
+    "word": "tabak",
+    "translation": "بشقاب",
+    "example": "Tabağı yıkadı.",
+    "type": "noun"
+  },
+  {
+    "word": "bardak",
+    "translation": "لیوان",
+    "example": "Bardak doldurdu.",
+    "type": "noun"
+  },
+  {
+    "word": "fincan",
+    "translation": "فنجان",
+    "example": "Fincandan çay içti.",
+    "type": "noun"
+  },
+  {
+    "word": "tencere",
+    "translation": "قابلمه",
+    "example": "Tencerede yemek pişti.",
+    "type": "noun"
+  },
+  {
+    "word": "tava",
+    "translation": "ماهیتابه",
+    "example": "Tavada yumurta pişirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "mutfak",
+    "translation": "آشپزخانه",
+    "example": "Mutfakta yemek yapıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "buzdolabı",
+    "translation": "یخچال",
+    "example": "Buzdolabında yiyecek var.",
+    "type": "noun"
+  },
+  {
+    "word": "fırın",
+    "translation": "فر",
+    "example": "Fırında kek pişiyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ocak",
+    "translation": "اجاق گاز",
+    "example": "Ocağı yaktı.",
+    "type": "noun"
+  },
+  {
+    "word": "mikrodalga",
+    "translation": "مایکروویو",
+    "example": "Mikrodalgada ısıttı.",
+    "type": "noun"
+  },
+  {
+    "word": "bulaşık makinesi",
+    "translation": "ماشین ظرفشویی",
+    "example": "Bulaşık makinesi çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "çamaşır makinesi",
+    "translation": "ماشین لباسشویی",
+    "example": "Çamaşır makinesi çalıor.",
+    "type": "noun"
+  },
+  {
+    "word": "tüp",
+    "translation": "سیلندر گاز",
+    "example": "Tüp bitti.",
+    "type": "noun"
+  },
+  {
+    "word": "su",
+    "translation": "آب",
+    "example": "Su içtim.",
+    "type": "noun"
+  },
+  {
+    "word": "süt",
+    "translation": "شیر",
+    "example": "Süt içtim.",
+    "type": "noun"
+  },
+  {
+    "word": "çay",
+    "translation": "چای",
+    "example": "Çay içtik.",
+    "type": "noun"
+  },
+  {
+    "word": "kahve",
+    "translation": "قهوه",
+    "example": "Kahve içtim.",
+    "type": "noun"
+  },
+  {
+    "word": "meyve suyu",
+    "translation": "آب میوه",
+    "example": "Meyve suyu içtim.",
+    "type": "noun"
+  },
+  {
+    "word": "kola",
+    "translation": "کولا",
+    "example": "Kola içti.",
+    "type": "noun"
+  },
+  {
+    "word": "limonata",
+    "translation": "لیموناد",
+    "example": "Limonata yaptık.",
+    "type": "noun"
+  },
+  {
+    "word": "bira",
+    "translation": "آبجو",
+    "example": "Bira içti.",
+    "type": "noun"
+  },
+  {
+    "word": "şarap",
+    "translation": "شراب",
+    "example": "Kırmızı şarap içti.",
+    "type": "noun"
+  },
+  {
+    "word": "rakı",
+    "translation": "راکی",
+    "example": "Rakı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "viski",
+    "translation": "ویسکی",
+    "example": "Viski içti.",
+    "type": "noun"
+  },
+  {
+    "word": "votka",
+    "translation": "ودکا",
+    "example": "Votka içti.",
+    "type": "noun"
+  },
+  {
+    "word": "meyve",
+    "translation": "میوه",
+    "example": "Meyve yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "elma",
+    "translation": "سیب",
+    "example": "Elma yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "armut",
+    "translation": "گلابی",
+    "example": "Armut yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "portakal",
+    "translation": "پرتقال",
+    "example": "Portakal soydum.",
+    "type": "noun"
+  },
+  {
+    "word": "mandalina",
+    "translation": "ماندارین",
+    "example": "Mandalina soydum.",
+    "type": "noun"
+  },
+  {
+    "word": "limon",
+    "translation": "لیمو",
+    "example": "Limon sıkıyorum.",
+    "type": "noun"
+  },
+  {
+    "word": "greyfurt",
+    "translation": "گریپ فروت",
+    "example": "Greyfurt yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "muz",
+    "translation": "موز",
+    "example": "Muz soydum.",
+    "type": "noun"
+  },
+  {
+    "word": "üzüm",
+    "translation": "انگور",
+    "example": "Üzüm yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "karpuz",
+    "translation": "هندوانه",
+    "example": "Karpuz kestik.",
+    "type": "noun"
+  },
+  {
+    "word": "kavun",
+    "translation": "طالبی",
+    "example": "Kavun kestik.",
+    "type": "noun"
+  },
+  {
+    "word": "çilek",
+    "translation": "توت فرنگی",
+    "example": "Çilek yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "kiraz",
+    "translation": "گیلاس",
+    "example": "Kiraz yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "vişne",
+    "translation": "آلبالو",
+    "example": "Vişne yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "şeftali",
+    "translation": "هلو",
+    "example": "Şeftali soydum.",
+    "type": "noun"
+  },
+  {
+    "word": "kayısı",
+    "translation": "زردآلو",
+    "example": "Kayısı yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "erik",
+    "translation": "آلو",
+    "example": "Erik yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "incir",
+    "translation": "انجیر",
+    "example": "Incir yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "nar",
+    "translation": "انار",
+    "example": "Nar soydum.",
+    "type": "noun"
+  },
+  {
+    "word": "hurma",
+    "translation": "خرما",
+    "example": "Hurma yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "şeker",
+    "translation": "شکر",
+    "example": "Çaya şeker attı.",
+    "type": "noun"
+  },
+  {
+    "word": "tuz",
+    "translation": "نمک",
+    "example": "Yemeğe tuz attı.",
+    "type": "noun"
+  },
+  {
+    "word": "karabiber",
+    "translation": "فلفل سیاه",
+    "example": "Yemeğe karabiber attı.",
+    "type": "noun"
+  },
+  {
+    "word": "kırmızı biber",
+    "translation": "فلفل قرمز",
+    "example": "Yemeğe kırmızı biber attı.",
+    "type": "noun"
+  },
+  {
+    "word": "pul biber",
+    "translation": "پودر فلفل",
+    "example": "Yemeğe pul biber attı.",
+    "type": "noun"
+  },
+  {
+    "word": "tarçın",
+    "translation": "دارچین",
+    "example": "Pasta için tarçın kullandım.",
+    "type": "noun"
+  },
+  {
+    "word": "karanfil",
+    "translation": "میخک",
+    "example": "Çaya karanfil attı.",
+    "type": "noun"
+  },
+  {
+    "word": "zerdeçal",
+    "translation": "زردچوبه",
+    "example": "Yemeğe zerdeçal attı.",
+    "type": "noun"
+  },
+  {
+    "word": "kimyon",
+    "translation": "زیره",
+    "example": "Salataya kimyon attı.",
+    "type": "noun"
+  },
+  {
+    "word": "nane",
+    "translation": "نعناع",
+    "example": "Çaya nane attı.",
+    "type": "noun"
+  },
+  {
+    "word": "kekik",
+    "translation": "آویشن",
+    "example": "Kebaba kekik attı.",
+    "type": "noun"
+  },
+  {
+    "word": "reçel",
+    "translation": "مربا",
+    "example": "Kahvaltıda reçel yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "bal",
+    "translation": "عسل",
+    "example": "Çaya bal kattı.",
+    "type": "noun"
+  },
+  {
+    "word": "pekmez",
+    "translation": "شیره انگور",
+    "example": "Kahvaltıda pekmez yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "zeytinyağı",
+    "translation": "روغن زیتون",
+    "example": "Salataya zeytinyağı gezdirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "tereyağı",
+    "translation": "کره",
+    "example": "Ekmeğe tereyağı sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "peynir",
+    "translation": "پنیر",
+    "example": "Kahvaltıda peynir yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "zeytin",
+    "translation": "زیتون",
+    "example": "Kahvaltıda zeytin yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "yumurta",
+    "translation": "تخم مرغ",
+    "example": "Kahvaltıda yumurta yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "salam",
+    "translation": "سوسیس",
+    "example": "Sandalviçe salam koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "sosis",
+    "translation": "سوسیس",
+    "example": "Sosis yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "sucuk",
+    "translation": "سوجوق",
+    "example": "Kahvaltıda sucuk yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "pastırma",
+    "translation": "پاستورما",
+    "example": "Kahvaltıda pastırma yedim.",
+    "type": "noun"
+  },
+  {
+    "word": "domates",
+    "translation": "گوجه فرنگی",
+    "example": "Salatada domates var.",
+    "type": "noun"
+  },
+  {
+    "word": "salatalık",
+    "translation": "خیار",
+    "example": "Salatada salatalık var.",
+    "type": "noun"
+  },
+  {
+    "word": "soğan",
+    "translation": "پیاز",
+    "example": "Yemeğe soğan koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "sarımsak",
+    "translation": "سیر",
+    "example": "Yemeğe sarımsak koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "biber",
+    "translation": "فلفل دلمه",
+    "example": "Yemeğe biber koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "patlıcan",
+    "translation": "بادمجان",
+    "example": "Karnıyarık yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "kabak",
+    "translation": "کدو",
+    "example": "Kabak dolması yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "lahana",
+    "translation": "کلم",
+    "example": "Lahana sarması yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "marul",
+    "translation": "کاهو",
+    "example": "Salataya marul koydu.",
+    "type": "noun"
+  },
+  {
+    "word": "ıspanak",
+    "translation": "اسفناج",
+    "example": "Ispanak yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "pırasa",
+    "translation": "تره فرنگی",
+    "example": "Pırasa yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "enginar",
+    "translation": "خرگوشی",
+    "example": "Enginar zeytinyağlı yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "brüksel lahanası",
+    "translation": "کلم بروکسل",
+    "example": "Brüksel lahanası haşladı.",
+    "type": "noun"
+  },
+  {
+    "word": "brokoli",
+    "translation": "بروکلی",
+    "example": "Brokoli buharda pişirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "karnabahar",
+    "translation": "گل کلم",
+    "example": "Karnabahar yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "kuşkonmaz",
+    "translation": "مارچوبه",
+    "example": "Kuşkonmaz fırında pişirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "mantar",
+    "translation": "قارچ",
+    "example": "Mantar sote yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "patates",
+    "translation": "سیب زمینی",
+    "example": "Patates kızartması yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "pirinç",
+    "translation": "برنج",
+    "example": "Pilav yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "bulgur",
+    "translation": "بلغور",
+    "example": "Bulgur pilavı yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "makarna",
+    "translation": "پاستا",
+    "example": "Makarna yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "erişte",
+    "translation": "نودل",
+    "example": "Erişte yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "kepek",
+    "translation": "سبوس",
+    "example": "Kepekli ekmek yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "çavdar",
+    "translation": "چاودار",
+    "example": "Çavdar ekmeği yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "arpa",
+    "translation": "جو",
+    "example": "Arpa ekildi.",
+    "type": "noun"
+  },
+  {
+    "word": "yulaf",
+    "translation": "جو دوسر",
+    "example": "Yulaf ezmesi yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "mısır",
+    "translation": "ذرت",
+    "example": "Mısır patlatığı yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "buğday",
+    "translation": "گندم",
+    "example": "Buğday tarlası.",
+    "type": "noun"
+  },
+  {
+    "word": "çorba",
+    "translation": "سوپ",
+    "example": "Çorba içti.",
+    "type": "noun"
+  },
+  {
+    "word": "mercimek",
+    "translation": "عدس",
+    "example": "Mercimek çorbası yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "nohut",
+    "translation": "نخود",
+    "example": "Nohut yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "kuru fasulye",
+    "translation": "لوبیا خشک",
+    "example": "Kuru fasulye pişirdi.",
+    "type": "noun"
+  },
+  {
+    "word": "barbunya",
+    "translation": "لوبیا قرمز",
+    "example": "Barbunya pilaki yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "börülce",
+    "translation": "لوپیا",
+    "example": "Börülce yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "bakla",
+    "translation": "باقلا",
+    "example": "Bakla yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "bezelye",
+    "translation": "نخود فرنگی",
+    "example": "Bezelye yemeği yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "kenevir",
+    "translation": "شاهدانه",
+    "example": "Kenevir bitkisi.",
+    "type": "noun"
+  },
+  {
+    "word": "keten",
+    "translation": "کتان",
+    "example": "Keten tohumu.",
+    "type": "noun"
+  },
+  {
+    "word": "susam",
+    "translation": "کنجد",
+    "example": "Susam ekti.",
+    "type": "noun"
+  },
+  {
+    "word": "ayçiçeği",
+    "translation": "آفتابگردان",
+    "example": "Ayçiçeği tarlası.",
+    "type": "noun"
+  },
+  {
+    "word": "pamuk",
+    "translation": "پنبه",
+    "example": "Pamuk tarlası.",
+    "type": "noun"
+  },
+  {
+    "word": "tütün",
+    "translation": "تنباکو",
+    "example": "Tütün tarlası.",
+    "type": "noun"
+  },
+  {
+    "word": "kahve",
+    "translation": "قهوه",
+    "example": "Kahve tarlası.",
+    "type": "noun"
+  },
+  {
+    "word": "çay",
+    "translation": "چای",
+    "example": "Çay bahçesi.",
+    "type": "noun"
+  },
+  {
+    "word": "baharat",
+    "translation": "ادویه",
+    "example": "Yemeğe baharat attı.",
+    "type": "noun"
+  },
+  {
+    "word": "nane",
+    "translation": "نعناع",
+    "example": "Nane çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "papatya",
+    "translation": "بابونه",
+    "example": "Papatya çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "ıhlamur",
+    "translation": "لیمو",
+    "example": "Ihlamur çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "kuşburnu",
+    "translation": "گل سرخ",
+    "example": "Kuşburnu reçeli yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "melisa",
+    "translation": "مربا لیمو",
+    "example": "Melisa çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "adaçayı",
+    "translation": "مریم گلی",
+    "example": "Adaçayı çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "rezene",
+    "translation": "رازیانه",
+    "example": "Rezene çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "ekinezya",
+    "translation": "گیاه دارویی",
+    "example": "Ekinezya çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "zencefil",
+    "translation": "زنجبیل",
+    "example": "Zencefil çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "tarçın",
+    "translation": "دارچین",
+    "example": "Tarçın çayı içti.",
+    "type": "noun"
+  },
+  {
+    "word": "karabiber",
+    "translation": "فلفل سیاه",
+    "example": "Yemeğe karabiber attı.",
+    "type": "noun"
+  },
+  {
+    "word": "acı biber",
+    "translation": "فلفل تند",
+    "example": "Acı biber yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "sarı biber",
+    "translation": "فلفل زرد",
+    "example": "Sarı biber yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "yeşil biber",
+    "translation": "فلفل سبز",
+    "example": "Yeşil biber yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "kırmızı biber",
+    "translation": "فلفل قرمز",
+    "example": "Kırmızı biber yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "kırmızı et",
+    "translation": "گوشت قرمز",
+    "example": "Kırmızı et yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "dana eti",
+    "translation": "گوشت گاو",
+    "example": "Dana eti yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "koyun eti",
+    "translation": "گوشت گوسفند",
+    "example": "Koyun eti yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "kebap",
+    "translation": "کباب",
+    "example": "Kebap yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "köfte",
+    "translation": "کوفته",
+    "example": "Köfte yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "pide",
+    "translation": "پیده",
+    "example": "Pide yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "lahmacun",
+    "translation": "لاماجون",
+    "example": "Lahmacun yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "börek",
+    "translation": "بورک",
+    "example": "Börek yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "gözleme",
+    "translation": "گوزلمه",
+    "example": "Gözleme yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "çörek",
+    "translation": "چورک",
+    "example": "Çörek yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "simit",
+    "translation": "سیمیت",
+    "example": "Simit yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "açma",
+    "translation": "آچما",
+    "example": "Açma yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "poğaça",
+    "translation": "پوآچا",
+    "example": "Poğaça yedi.",
+    "type": "noun"
+  },
+  {
+    "word": "çorap",
+    "translation": "جوراب",
+    "example": "Çorap giydi.",
+    "type": "noun"
+  },
+  {
+    "word": "çanta",
+    "translation": "کیف",
+    "example": "Çanta taşıdı.",
+    "type": "noun"
+  },
+  {
+    "word": "parfüm",
+    "translation": "عطر",
+    "example": "Parfüm sıktı.",
+    "type": "noun"
+  },
+  {
+    "word": "deodorant",
+    "translation": "دئودورانت",
+    "example": "Deodorant kullandı.",
+    "type": "noun"
+  },
+  {
+    "word": "diş macunu",
+    "translation": "خمیردندان",
+    "example": "Diş macunu sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "diş fırçası",
+    "translation": "مسواک",
+    "example": "Diş fırçası kullandı.",
+    "type": "noun"
+  },
+  {
+    "word": "sabun",
+    "translation": "صابون",
+    "example": "Sabunla yıkadı.",
+    "type": "noun"
+  },
+  {
+    "word": "şampuan",
+    "translation": "شامپو",
+    "example": "Şampuanla yıkadı.",
+    "type": "noun"
+  },
+  {
+    "word": "losyon",
+    "translation": "لوسیون",
+    "example": "Losyon sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "krem",
+    "translation": "کرم",
+    "example": "Yüz kremi sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "makyaj",
+    "translation": "آرایش",
+    "example": "Makyaj yaptı.",
+    "type": "noun"
+  },
+  {
+    "word": "ruj",
+    "translation": "رژ لب",
+    "example": "Ruj sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "far",
+    "translation": "سایه چشم",
+    "example": "Göz farı sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "maskara",
+    "translation": "ریمل",
+    "example": "Maskara sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "rimel",
+    "translation": "ریمل",
+    "example": "Rimel sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "pudra",
+    "translation": "پودر",
+    "example": "Yüzüne pudra sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "fondöten",
+    "translation": "کرم پودر",
+    "example": "Fondöten sürdü.",
+    "type": "noun"
+  },
+  {
+    "word": "cilt",
+    "translation": "پوست",
+    "example": "Cildi güzeldi.",
+    "type": "noun"
+  },
+  {
+    "word": "saç",
+    "translation": "مو",
+    "example": "Saçları uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "göz",
+    "translation": "چشم",
+    "example": "Gözleri mavi.",
+    "type": "noun"
+  },
+  {
+    "word": "burun",
+    "translation": "بینی",
+    "example": "Burnu küçük.",
+    "type": "noun"
+  },
+  {
+    "word": "ağız",
+    "translation": "دهان",
+    "example": "Ağzı açık.",
+    "type": "noun"
+  },
+  {
+    "word": "dil",
+    "translation": "زبان",
+    "example": "Dilini çıkardı.",
+    "type": "noun"
+  },
+  {
+    "word": "diş",
+    "translation": "دندان",
+    "example": "Dişleri beyaz.",
+    "type": "noun"
+  },
+  {
+    "word": "kulak",
+    "translation": "گوش",
+    "example": "Kulakları büyük.",
+    "type": "noun"
+  },
+  {
+    "word": "yüz",
+    "translation": "صورت",
+    "example": "Yüzü güzel.",
+    "type": "noun"
+  },
+  {
+    "word": "alın",
+    "translation": "پیشانی",
+    "example": "Alnı terledi.",
+    "type": "noun"
+  },
+  {
+    "word": "el",
+    "translation": "دست",
+    "example": "Eli temiz.",
+    "type": "noun"
+  },
+  {
+    "word": "parmak",
+    "translation": "انگشت",
+    "example": "Parmakları uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "tırnak",
+    "translation": "ناخن",
+    "example": "Tırnakları kırmızı.",
+    "type": "noun"
+  },
+  {
+    "word": "kol",
+    "translation": "بازو",
+    "example": "Kolu güçlü.",
+    "type": "noun"
+  },
+  {
+    "word": "bacak",
+    "translation": "پا",
+    "example": "Bacakları uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "ayak",
+    "translation": "پا",
+    "example": "Ayakları küçük.",
+    "type": "noun"
+  },
+  {
+    "word": "baş",
+    "translation": "سر",
+    "example": "Başı ağrıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "boyun",
+    "translation": "گردن",
+    "example": "Boynu uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "omuz",
+    "translation": "شانه",
+    "example": "Omuzları geniş.",
+    "type": "noun"
+  },
+  {
+    "word": "göğüs",
+    "translation": "سینه",
+    "example": "Göğsü geniş.",
+    "type": "noun"
+  },
+  {
+    "word": "karın",
+    "translation": "شکم",
+    "example": "Karını tuttu.",
+    "type": "noun"
+  },
+  {
+    "word": "sırt",
+    "translation": "پشت",
+    "example": "Sırtı ağrıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "kalça",
+    "translation": "لگن",
+    "example": "Kalçası geniş.",
+    "type": "noun"
+  },
+  {
+    "word": "bel",
+    "translation": "کمر",
+    "example": "Beli inceldi.",
+    "type": "noun"
+  },
+  {
+    "word": "diz",
+    "translation": "زانو",
+    "example": "Dizi acıdı.",
+    "type": "noun"
+  },
+  {
+    "word": "bilek",
+    "translation": "مچ",
+    "example": "Bileği incindi.",
+    "type": "noun"
+  },
+  {
+    "word": "dirsek",
+    "translation": "آرنج",
+    "example": "Dirseği destekledi.",
+    "type": "noun"
+  },
+  {
+    "word": "çene",
+    "translation": "چانه",
+    "example": "Çenesi sivri.",
+    "type": "noun"
+  },
+  {
+    "word": "yanak",
+    "translation": "گونه",
+    "example": "Yanağı kızardı.",
+    "type": "noun"
+  },
+  {
+    "word": "kaş",
+    "translation": "ابرو",
+    "example": "Kaşları koyun.",
+    "type": "noun"
+  },
+  {
+    "word": "kirpik",
+    "translation": "مژه",
+    "example": "Kirpikleri uzun.",
+    "type": "noun"
+  },
+  {
+    "word": "dudak",
+    "translation": "لب",
+    "example": "Dudakları dolgun.",
+    "type": "noun"
+  },
+  {
+    "word": "çene",
+    "translation": "چانه",
+    "example": "Çenesi güçlü.",
+    "type": "noun"
+  },
+  {
+    "word": "damak",
+    "translation": "سقف دهان",
+    "example": "Damak tadı güzel.",
+    "type": "noun"
+  },
+  {
+    "word": "boğaz",
+    "translation": "گلو",
+    "example": "Boğazı ağrıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "ciğer",
+    "translation": "ریه",
+    "example": "Ciğerleri sağlıklı.",
+    "type": "noun"
+  },
+  {
+    "word": "kalp",
+    "translation": "قلب",
+    "example": "Kalbi hızlı atıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "beyin",
+    "translation": "مغز",
+    "example": "Beyni çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "mide",
+    "translation": "معده",
+    "example": "Midesi ağrıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "bağırsak",
+    "translation": "روده",
+    "example": "Bağırsakları çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "karaciğer",
+    "translation": "کبد",
+    "example": "Karaciğeri sağlıklı.",
+    "type": "noun"
+  },
+  {
+    "word": "böbrek",
+    "translation": "کلیه",
+    "example": "Böbrekleri çalışıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "akciğer",
+    "translation": "ریه",
+    "example": "Akciğerleri temiz.",
+    "type": "noun"
+  },
+  {
+    "word": "kan",
+    "translation": "خون",
+    "example": "Kanı temiz.",
+    "type": "noun"
+  },
+  {
+    "word": "kemik",
+    "translation": "استخوان",
+    "example": "Kemikleri güçlü.",
+    "type": "noun"
+  },
+  {
+    "word": "kas",
+    "translation": "عضله",
+    "example": "Kasları gelişmiş.",
+    "type": "noun"
+  },
+  {
+    "word": "cilt",
+    "translation": "پوست",
+    "example": "Cildi sağlıklı.",
+    "type": "noun"
+  },
+  {
+    "word": "tüy",
+    "translation": "کرک",
+    "example": "Tüyleri dökülüyor.",
+    "type": "noun"
+  },
+  {
+    "word": "kıl",
+    "translation": "مو",
+    "example": "Kılları azaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "sivilce",
+    "translation": "جوش",
+    "example": "Yüzünde sivilce var.",
+    "type": "noun"
+  },
+  {
+    "word": "yara",
+    "translation": "زخم",
+    "example": "Yarası iyileşti.",
+    "type": "noun"
+  },
+  {
+    "word": "çizi",
+    "translation": "خط",
+    "example": "Yüzünde çizik var.",
+    "type": "noun"
+  },
+  {
+    "word": "leke",
+    "translation": "لکه",
+    "example": "Cildinde leke var.",
+    "type": "noun"
+  },
+  {
+    "word": "dövme",
+    "translation": "خالکوبی",
+    "example": "Kolunda dövme var.",
+    "type": "noun"
+  },
+  {
+    "word": "delik",
+    "translation": "سوراخ",
+    "example": "Kulak deligi var.",
+    "type": "noun"
+  },
+  {
+    "word": "yara izi",
+    "translation": "اسکار",
+    "example": "Yara izi kaldı.",
+    "type": "noun"
+  },
+  {
+    "word": "morluk",
+    "translation": "کبودی",
+    "example": "Kolunda morluk var.",
+    "type": "noun"
+  },
+  {
+    "word": "şişlik",
+    "translation": "ورم",
+    "example": "Ayakta şişlik var.",
+    "type": "noun"
+  },
+  {
+    "word": "ateş",
+    "translation": "تب",
+    "example": "Ateşi var.",
+    "type": "noun"
+  },
+  {
+    "word": "ağrı",
+    "translation": "درد",
+    "example": "Başı ağrıyor.",
+    "type": "noun"
+  },
+  {
+    "word": "hastalık",
+    "translation": "بیماری",
+    "example": "Hastalığı geçti.",
+    "type": "noun"
+  },
+  {
+    "word": "sağlık",
+    "translation": "سلامتی",
+    "example": "Sağlığı yerinde.",
+    "type": "noun"
+  },
+  {
+    "word": "ilaç",
+    "translation": "دارو",
+    "example": "İlaç içti.",
+    "type": "noun"
+  },
+  {
+    "word": "hapis",
+    "translation": "حبس",
+    "example": "Hapis cezası.",
+    "type": "noun"
+  },
+  {
+    "word": "ceza",
+    "translation": "مجازات",
+    "example": "Cezası ağır.",
+    "type": "noun"
+  },
+  {
+    "word": "suç",
+    "translation": "جرم",
+    "example": "Suçu sabit.",
+    "type": "noun"
+  },
+  {
+    "word": "fail",
+    "translation": "مرتکب",
+    "example": "Faili meçhul.",
+    "type": "noun"
+  },
+  {
+    "word": "mahkûm",
+    "translation": "محکوم",
+    "example": "Mahkûm edildi.",
+    "type": "noun"
+  },
+  {
+    "word": "sanık",
+    "translation": "متهم",
+    "example": "Sanık duruşmaya çıktı.",
+    "type": "noun"
+  },
+  {
+    "word": "tanık",
+    "translation": "شاهد",
+    "example": "Tanık ifade verdi.",
+    "type": "noun"
+  },
+  {
+    "word": "delil",
+    "translation": "مدلک",
+    "example": "Delil yeterli.",
+    "type": "noun"
+  },
+  {
+    "word": "kanıtlamak",
+    "translation": "اثبات کردن",
+    "example": "Suçu kanıtladı.",
+    "type": "verb"
+  },
+  {
+    "word": "suçlamak",
+    "translation": "متهم کردن",
+    "example": "Suçladı.",
+    "type": "verb"
+  },
+  {
+    "word": "yargılamak",
+    "translation": "قضاوت کردن",
+    "example": "Yargıladı.",
+    "type": "verb"
+  },
+  {
+    "word": "hüküm giymek",
+    "translation": "محکوم شدن",
+    "example": "Hüküm giydi.",
+    "type": "verb"
+  },
+  {
+    "word": "tahliye etmek",
+    "translation": "تخلیه کردن",
+    "example": "Tahliye edildi.",
+    "type": "verb"
+  },
+  {
+    "word": "serbest bırakmak",
+    "translation": "آزاد کردن",
+    "example": "Serbest bırakıldı.",
+    "type": "verb"
+  },
+  {
+    "word": "kaçmak",
+    "translation": "فرار کردن",
+    "example": "Kaçtı.",
+    "type": "verb"
+  },
+  {
+    "word": "yakalanmak",
+    "translation": "گرفته شدن",
+    "example": "Yakalandı.",
+    "type": "verb"
+  },
+  {
+    "word": "takip etmek",
+    "translation": "تعقیب کردن",
+    "example": "Takip etti.",
+    "type": "verb"
+  },
+  {
+    "word": "kovuşturmak",
+    "translation": "تعقیب قضایی",
+    "example": "Kovuşturuldu.",
+    "type": "verb"
+  },
+  {
+    "word": "soruşturmak",
+    "translation": "تحقیق کردن",
+    "example": "Soruşturma başlattı.",
+    "type": "verb"
   }
 ]
