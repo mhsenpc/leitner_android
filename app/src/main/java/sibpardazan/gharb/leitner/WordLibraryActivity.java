@@ -261,6 +261,7 @@ public class WordLibraryActivity extends AppCompatActivity {
             private TextView tvTranslation;
             private TextView tvExample;
             private TextView tvType;
+            private LibraryWord currentWord;
 
             WordViewHolder(View itemView) {
                 super(itemView);
@@ -270,32 +271,59 @@ public class WordLibraryActivity extends AppCompatActivity {
                 tvTranslation = itemView.findViewById(R.id.tv_translation);
                 tvExample = itemView.findViewById(R.id.tv_example);
                 tvType = itemView.findViewById(R.id.tv_type);
+
+                // Set up the listener once in the constructor
+                checkboxSelect.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                    if (currentWord != null) {
+                        if (isChecked) {
+                            if (!selectedWords.contains(currentWord)) {
+                                selectedWords.add(currentWord);
+                            }
+                        } else {
+                            selectedWords.remove(currentWord);
+                        }
+                        updateUI();
+                    }
+                });
+
+                cardView.setOnClickListener(v -> {
+                    if (currentWord != null) {
+                        boolean newCheckedState = !checkboxSelect.isChecked();
+                        checkboxSelect.setChecked(newCheckedState);
+                    }
+                });
             }
 
             void bind(LibraryWord word) {
+                currentWord = word;
                 tvWord.setText(word.getWord());
                 tvTranslation.setText(word.getTranslation());
                 tvExample.setText(word.getExample());
                 tvType.setText(word.getType());
 
+                // Remove listener temporarily to avoid triggering it during binding
+                checkboxSelect.setOnCheckedChangeListener(null);
                 checkboxSelect.setChecked(selectedWords.contains(word));
-                checkboxSelect.setOnCheckedChangeListener((buttonView, isChecked) -> {
-                    if (isChecked) {
-                        selectedWords.add(word);
-                    } else {
-                        selectedWords.remove(word);
-                    }
-                    updateUI();
-                });
 
-                cardView.setOnClickListener(v -> {
-                    checkboxSelect.setChecked(!checkboxSelect.isChecked());
+                // Re-attach the listener
+                checkboxSelect.setOnCheckedChangeListener((buttonView, isChecked) -> {
+                    if (currentWord != null) {
+                        if (isChecked) {
+                            if (!selectedWords.contains(currentWord)) {
+                                selectedWords.add(currentWord);
+                            }
+                        } else {
+                            selectedWords.remove(currentWord);
+                        }
+                        updateUI();
+                    }
                 });
             }
         }
     }
 
     private static class LibraryWord {
+        private long id;
         private String word;
         private String translation;
         private String example;
@@ -303,6 +331,8 @@ public class WordLibraryActivity extends AppCompatActivity {
         private String language;
 
         // Getters and setters
+        public long getId() { return id; }
+        public void setId(long id) { this.id = id; }
         public String getWord() { return word; }
         public void setWord(String word) { this.word = word; }
         public String getTranslation() { return translation; }
@@ -313,6 +343,31 @@ public class WordLibraryActivity extends AppCompatActivity {
         public void setType(String type) { this.type = type; }
         public String getLanguage() { return language; }
         public void setLanguage(String language) { this.language = language; }
+
+        @Override
+        public boolean equals(Object obj) {
+            if (this == obj) return true;
+            if (obj == null || getClass() != obj.getClass()) return false;
+            LibraryWord that = (LibraryWord) obj;
+
+            // Handle null checks
+            boolean wordEqual = (word == null && that.word == null) ||
+                               (word != null && word.equals(that.word));
+            boolean translationEqual = (translation == null && that.translation == null) ||
+                                      (translation != null && translation.equals(that.translation));
+            boolean languageEqual = (language == null && that.language == null) ||
+                                   (language != null && language.equals(that.language));
+
+            return wordEqual && translationEqual && languageEqual;
+        }
+
+        @Override
+        public int hashCode() {
+            int result = word != null ? word.hashCode() : 0;
+            result = 31 * result + (translation != null ? translation.hashCode() : 0);
+            result = 31 * result + (language != null ? language.hashCode() : 0);
+            return result;
+        }
     }
 
     @Override
