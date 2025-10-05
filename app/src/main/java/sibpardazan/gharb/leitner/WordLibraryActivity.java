@@ -229,9 +229,10 @@ public class WordLibraryActivity extends AppCompatActivity {
 
         Toast.makeText(this, addedCount + " words added successfully!", Toast.LENGTH_SHORT).show();
 
-        // Clear selection
-        selectedWords.clear();
-        updateUI();
+        // Return to MainActivity after successful addition
+        if (addedCount > 0) {
+            finish();
+        }
     }
 
     private class WordLibraryAdapter extends RecyclerView.Adapter<WordLibraryAdapter.WordViewHolder> {
