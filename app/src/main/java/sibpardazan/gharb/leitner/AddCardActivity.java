@@ -3,9 +3,6 @@ package sibpardazan.gharb.leitner;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
-import android.widget.AdapterView;
-import android.widget.ArrayAdapter;
-import android.widget.AutoCompleteTextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,10 +17,7 @@ public class AddCardActivity extends AppCompatActivity {
     private TextInputEditText etWord;
     private TextInputEditText etTranslation;
     private TextInputEditText etExample;
-    private AutoCompleteTextView etLanguage;
     private DatabaseHelper dbHelper;
-
-    private static final String[] LANGUAGES = {"English", "German", "Spanish", "French", "Turkish"};
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -34,7 +28,6 @@ public class AddCardActivity extends AppCompatActivity {
 
         initViews();
         setupToolbar();
-        setupLanguageDropdown();
         setupClickListeners();
     }
 
@@ -42,7 +35,6 @@ public class AddCardActivity extends AppCompatActivity {
         etWord = findViewById(R.id.et_word);
         etTranslation = findViewById(R.id.et_translation);
         etExample = findViewById(R.id.et_example);
-        etLanguage = findViewById(R.id.et_language);
     }
 
     private void setupToolbar() {
@@ -52,12 +44,7 @@ public class AddCardActivity extends AppCompatActivity {
         }
     }
 
-    private void setupLanguageDropdown() {
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_dropdown_item_1line, LANGUAGES);
-        etLanguage.setAdapter(adapter);
-        etLanguage.setText("English", false); // Default to English
-    }
-
+    
     private void setupClickListeners() {
         findViewById(R.id.btn_save_word).setOnClickListener(v -> saveWord(false));
         findViewById(R.id.btn_add_another).setOnClickListener(v -> saveWord(true));
@@ -67,7 +54,6 @@ public class AddCardActivity extends AppCompatActivity {
         String word = etWord.getText().toString().trim();
         String translation = etTranslation.getText().toString().trim();
         String example = etExample.getText().toString().trim();
-        String language = etLanguage.getText().toString().trim();
 
         if (TextUtils.isEmpty(word)) {
             etWord.setError("Please enter a word");
@@ -81,13 +67,8 @@ public class AddCardActivity extends AppCompatActivity {
             return;
         }
 
-        if (TextUtils.isEmpty(language)) {
-            Toast.makeText(this, "Please select a language", Toast.LENGTH_SHORT).show();
-            return;
-        }
-
-        // Convert language name to lowercase for storage
-        String languageCode = language.toLowerCase();
+        // Default to "english" as the language since language selection was removed
+        String languageCode = "english";
 
         Card card = new Card(word, translation, example, languageCode);
 
