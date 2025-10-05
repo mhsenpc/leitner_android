@@ -118,5 +118,3767 @@
     "translation": "خانواده",
     "example": "Tengo una familia grande.",
     "type": "noun"
+  },
+  {
+    "word": "agua",
+    "translation": "آب",
+    "example": "Bebo mucha agua durante el día.",
+    "type": "noun"
+  },
+  {
+    "word": "hacer",
+    "translation": "انجام دادن",
+    "example": "Hago mi tarea todas las tardes.",
+    "type": "verb"
+  },
+  {
+    "word": "pequeño",
+    "translation": "کوچک",
+    "example": "Mi perro es muy pequeño.",
+    "type": "adjective"
+  },
+  {
+    "word": "gato",
+    "translation": "گربه",
+    "example": "El gato duerme en el sofá.",
+    "type": "noun"
+  },
+  {
+    "word": "escribir",
+    "translation": "نوشتن",
+    "example": "Escribo cartas a mis amigos.",
+    "type": "verb"
+  },
+  {
+    "word": "feliz",
+    "translation": "خوشحال",
+    "example": "Estoy muy feliz hoy.",
+    "type": "adjective"
+  },
+  {
+    "word": "pan",
+    "translation": "نان",
+    "example": "Comemos pan con mantequilla.",
+    "type": "noun"
+  },
+  {
+    "word": "tener",
+    "translation": "داشتن",
+    "example": "Tengo dos hermanos.",
+    "type": "verb"
+  },
+  {
+    "word": "bajo",
+    "translation": "کوتاه/پایین",
+    "example": "El estante es demasiado bajo.",
+    "type": "adjective"
+  },
+  {
+    "word": "sol",
+    "translation": "خورشید",
+    "example": "El sol brilla intensamente.",
+    "type": "noun"
+  },
+  {
+    "word": "decir",
+    "translation": "گفتن",
+    "example": "Siempre digo la verdad.",
+    "type": "verb"
+  },
+  {
+    "word": "alto",
+    "translation": "بالا/بلند",
+    "example": "Mi hermano es muy alto.",
+    "type": "adjective"
+  },
+  {
+    "word": "luna",
+    "translation": "ماه",
+    "example": "La luna está llena esta noche.",
+    "type": "noun"
+  },
+  {
+    "word": "poder",
+    "translation": "توانستن",
+    "example": "Puedo nadar muy bien.",
+    "type": "verb"
+  },
+  {
+    "word": "viejo",
+    "translation": "قدیمی",
+    "example": "Mi abuelo es muy viejo.",
+    "type": "adjective"
+  },
+  {
+    "word": "puerta",
+    "translation": "در",
+    "example": "Cierra la puerta por favor.",
+    "type": "noun"
+  },
+  {
+    "word": "querer",
+    "translation": "خواستن",
+    "example": "Quiero ir al cine.",
+    "type": "verb"
+  },
+  {
+    "word": "joven",
+    "translation": "جوان",
+    "example": "Mi primo es muy joven.",
+    "type": "adjective"
+  },
+  {
+    "word": "ventana",
+    "translation": "پنجره",
+    "example": "La ventana está abierta.",
+    "type": "noun"
+  },
+  {
+    "word": "vivir",
+    "translation": "زندگی کردن",
+    "example": "Vivo en Barcelona.",
+    "type": "verb"
+  },
+  {
+    "word": "rico",
+    "translation": "ثروتمند/خوشمزه",
+    "example": "La paella está muy rica.",
+    "type": "adjective"
+  },
+  {
+    "word": "árbol",
+    "translation": "درخت",
+    "example": "El pájaro está en el árbol.",
+    "type": "noun"
+  },
+  {
+    "word": "correr",
+    "translation": "دویدن",
+    "example": "Corro en el parque todas las mañanas.",
+    "type": "verb"
+  },
+  {
+    "word": "malo",
+    "translation": "بد",
+    "example": "No me gusta la comida mala.",
+    "type": "adjective"
+  },
+  {
+    "word": "flor",
+    "translation": "گل",
+    "example": "La flor es muy bonita.",
+    "type": "noun"
+  },
+  {
+    "word": "saber",
+    "translation": "دانستن",
+    "example": "Sé hablar español.",
+    "type": "verb"
+  },
+  {
+    "word": "difícil",
+    "translation": "سخت",
+    "example": "El examen fue muy difícil.",
+    "type": "adjective"
+  },
+  {
+    "word": "calle",
+    "translation": "خیابان",
+    "example": "Mi casa está en esa calle.",
+    "type": "noun"
+  },
+  {
+    "word": "dar",
+    "translation": "دادن",
+    "example": "Doy un regalo a mi madre.",
+    "type": "verb"
+  },
+  {
+    "word": "fácil",
+    "translation": "آسان",
+    "example": "El libro es fácil de leer.",
+    "type": "adjective"
+  },
+  {
+    "word": "ciudad",
+    "translation": "شهر",
+    "example": "La ciudad es muy grande.",
+    "type": "noun"
+  },
+  {
+    "word": "pensar",
+    "translation": "فکر کردن",
+    "example": "Pienso en ti todo el tiempo.",
+    "type": "verb"
+  },
+  {
+    "word": "limpio",
+    "translation": "تمیز",
+    "example": "Mi habitación siempre está limpia.",
+    "type": "adjective"
+  },
+  {
+    "word": "playa",
+    "translation": "ساحل",
+    "example": "Nadamos en la playa.",
+    "type": "noun"
+  },
+  {
+    "word": "dormir",
+    "translation": "خوابیدن",
+    "example": "Duermo ocho horas cada noche.",
+    "type": "verb"
+  },
+  {
+    "word": "sucio",
+    "translation": "کثیف",
+    "example": "Los zapatos están sucios.",
+    "type": "adjective"
+  },
+  {
+    "word": "montaña",
+    "translation": "کوه",
+    "example": "La montaña está nevada.",
+    "type": "noun"
+  },
+  {
+    "word": "abrir",
+    "translation": "باز کردن",
+    "example": "Abro la ventana por la mañana.",
+    "type": "verb"
+  },
+  {
+    "word": "interesante",
+    "translation": "جالب",
+    "example": "La película es muy interesante.",
+    "type": "adjective"
+  },
+  {
+    "word": "comida",
+    "translation": "غذا",
+    "example": "La comida está deliciosa.",
+    "type": "noun"
+  },
+  {
+    "word": "leer",
+    "translation": "خواندن",
+    "example": "Leo un libro cada semana.",
+    "type": "verb"
+  },
+  {
+    "word": "importante",
+    "translation": "مهم",
+    "example": "Esta decisión es muy importante.",
+    "type": "adjective"
+  },
+  {
+    "word": "dinero",
+    "translation": "پول",
+    "example": "Necesito más dinero.",
+    "type": "noun"
+  },
+  {
+    "word": "estudiar",
+    "translation": "درس خواندن",
+    "example": "Estudio inglés todas las noches.",
+    "type": "verb"
+  },
+  {
+    "word": "divertido",
+    "translation": "جذاب/خوش‌گذران",
+    "example": "La fiesta fue muy divertida.",
+    "type": "adjective"
+  },
+  {
+    "word": "tienda",
+    "translation": "فروشگاه",
+    "example": "Compro en la tienda del barrio.",
+    "type": "noun"
+  },
+  {
+    "word": "caminar",
+    "translation": "پیاده‌روی کردن",
+    "example": "Camino al trabajo cada día.",
+    "type": "verb"
+  },
+  {
+    "word": "tranquilo",
+    "translation": "آرام",
+    "example": "El jardín es muy tranquilo.",
+    "type": "adjective"
+  },
+  {
+    "word": "hospital",
+    "translation": "بیمارستان",
+    "example": "Mi madre trabaja en el hospital.",
+    "type": "noun"
+  },
+  {
+    "word": "sentir",
+    "translation": "احساس کردن",
+    "example": "Siento mucha felicidad.",
+    "type": "verb"
+  },
+  {
+    "word": "fuerte",
+    "translation": "قوی",
+    "example": "Mi hermano es muy fuerte.",
+    "type": "adjective"
+  },
+  {
+    "word": "música",
+    "translation": "موسیقی",
+    "example": "Me gusta la música clásica.",
+    "type": "noun"
+  },
+  {
+    "word": "jugar",
+    "translation": "بازی کردن",
+    "example": "Juego al fútbol los domingos.",
+    "type": "verb"
+  },
+  {
+    "word": "débil",
+    "translation": "ضعیف",
+    "example": "El paciente está muy débil.",
+    "type": "adjective"
+  },
+  {
+    "word": "pelo",
+    "translation": "مو",
+    "example": "Mi pelo es castaño.",
+    "type": "noun"
+  },
+  {
+    "word": "llegar",
+    "translation": "رسیدن",
+    "example": "Llego a casa a las seis.",
+    "type": "verb"
+  },
+  {
+    "word": "guapo",
+    "translation": "خوش‌تیپ",
+    "example": "El actor es muy guapo.",
+    "type": "adjective"
+  },
+  {
+    "word": "ojo",
+    "translation": "چشم",
+    "example": "Tengo ojos azules.",
+    "type": "noun"
+  },
+  {
+    "word": "buscar",
+    "translation": "جستجو کردن",
+    "example": "Busco mis llaves.",
+    "type": "verb"
+  },
+  {
+    "word": "fea",
+    "translation": "زشت",
+    "example": "No me gusta esa película, es fea.",
+    "type": "adjective"
+  },
+  {
+    "word": "mano",
+    "translation": "دست",
+    "example": "Escribo con la mano derecha.",
+    "type": "noun"
+  },
+  {
+    "word": "esperar",
+    "translation": "انتظار داشتن",
+    "example": "Espero el autobús.",
+    "type": "verb"
+  },
+  {
+    "word": "rápido",
+    "translation": "سریع",
+    "example": "El coche va muy rápido.",
+    "type": "adjective"
+  },
+  {
+    "word": "pie",
+    "translation": "پا",
+    "example": "Camino mucho y mis pies duelen.",
+    "type": "noun"
+  },
+  {
+    "word": "deber",
+    "translation": "باید",
+    "example": "Debo hacer mi tarea.",
+    "type": "verb"
+  },
+  {
+    "word": "lento",
+    "translation": "آهسته",
+    "example": "El caracol es muy lento.",
+    "type": "adjective"
+  },
+  {
+    "word": "cabeza",
+    "translation": "سر",
+    "example": "Me duele la cabeza.",
+    "type": "noun"
+  },
+  {
+    "word": "usar",
+    "translation": "استفاده کردن",
+    "example": "Uso el ordenador para trabajar.",
+    "type": "verb"
+  },
+  {
+    "word": "caliente",
+    "translation": "داغ",
+    "example": "El café está muy caliente.",
+    "type": "adjective"
+  },
+  {
+    "word": "corazón",
+    "translation": "قلب",
+    "example": "Mi corazón late rápido.",
+    "type": "noun"
+  },
+  {
+    "word": "salir",
+    "translation": "بیرون رفتن",
+    "example": "Salgo con mis amigos.",
+    "type": "verb"
+  },
+  {
+    "word": "frío",
+    "translation": "سرد",
+    "example": "Hace mucho frío en invierno.",
+    "type": "adjective"
+  },
+  {
+    "word": "mente",
+    "translation": "ذهن",
+    "example": "Tengo la mente abierta.",
+    "type": "noun"
+  },
+  {
+    "word": "entrar",
+    "translation": "وارد شدن",
+    "example": "Entro en casa silenciosamente.",
+    "type": "verb"
+  },
+  {
+    "word": "inteligente",
+    "translation": "باهوش",
+    "example": "Mi estudiante es muy inteligente.",
+    "type": "adjective"
+  },
+  {
+    "word": "nombre",
+    "translation": "نام",
+    "example": "Mi nombre es Ana.",
+    "type": "noun"
+  },
+  {
+    "word": "empezar",
+    "translation": "شروع کردن",
+    "example": "Empiezo a trabajar temprano.",
+    "type": "verb"
+  },
+  {
+    "word": "tonto",
+    "translation": "احمق",
+    "example": "No seas tonto, eso es peligroso.",
+    "type": "adjective"
+  },
+  {
+    "word": "papel",
+    "translation": "کاغذ",
+    "example": "Necesito papel para escribir.",
+    "type": "noun"
+  },
+  {
+    "word": "terminar",
+    "translation": "تمام کردن",
+    "example": "Termino el trabajo a las cinco.",
+    "type": "verb"
+  },
+  {
+    "word": "blanco",
+    "translation": "سفید",
+    "example": "La nieve es blanca.",
+    "type": "adjective"
+  },
+  {
+    "word": "teléfono",
+    "translation": "تلفن",
+    "example": "Uso el teléfono para llamar.",
+    "type": "noun"
+  },
+  {
+    "word": "encontrar",
+    "translation": "پیدا کردن",
+    "example": "Encuentro las respuestas.",
+    "type": "verb"
+  },
+  {
+    "word": "negro",
+    "translation": "سیاه",
+    "example": "El cielo es negro por la noche.",
+    "type": "adjective"
+  },
+  {
+    "word": "ordenador",
+    "translation": "کامپیوتر",
+    "example": "Trabajo con el ordenador.",
+    "type": "noun"
+  },
+  {
+    "word": "dejar",
+    "translation": "رها کردن",
+    "example": "Dejo mi trabajo el próximo mes.",
+    "type": "verb"
+  },
+  {
+    "word": "rojo",
+    "translation": "قرمز",
+    "example": "El coche es rojo.",
+    "type": "adjective"
+  },
+  {
+    "word": "teléfono",
+    "translation": "تلفن",
+    "example": "Contesto el teléfono.",
+    "type": "noun"
+  },
+  {
+    "word": "creer",
+    "translation": "باور داشتن",
+    "example": "Creo en los milagros.",
+    "type": "verb"
+  },
+  {
+    "word": "verde",
+    "translation": "سبز",
+    "example": "El árbol tiene hojas verdes.",
+    "type": "adjective"
+  },
+  {
+    "word": "jardín",
+    "translation": "باغ",
+    "example": "Mi jardín tiene muchas flores.",
+    "type": "noun"
+  },
+  {
+    "word": "traer",
+    "translation": "آوردن",
+    "example": "Traigo el pastel a la fiesta.",
+    "type": "verb"
+  },
+  {
+    "word": "azul",
+    "translation": "آبی",
+    "example": "El mar es azul.",
+    "type": "adjective"
+  },
+  {
+    "word": "parque",
+    "translation": "پارک",
+    "example": "Paseo por el parque.",
+    "type": "noun"
+  },
+  {
+    "word": "poner",
+    "translation": "گذاشتن",
+    "example": "Pongo la mesa para cenar.",
+    "type": "verb"
+  },
+  {
+    "word": "amarillo",
+    "translation": "زرد",
+    "example": "El sol es amarillo.",
+    "type": "adjective"
+  },
+  {
+    "word": "restaurante",
+    "translation": "رستوران",
+    "example": "Cenamos en el restaurante.",
+    "type": "noun"
+  },
+  {
+    "word": "quedar",
+    "translation": "ماندن",
+    "example": "Me quedo en casa hoy.",
+    "type": "verb"
+  },
+  {
+    "word": "naranja",
+    "translation": "نارنجی",
+    "example": "La naranja es mi fruta favorita.",
+    "type": "adjective"
+  },
+  {
+    "word": "película",
+    "translation": "فیلم",
+    "example": "Vemos una película el sábado.",
+    "type": "noun"
+  },
+  {
+    "word": "conocer",
+    "translation": "شناختن",
+    "example": "Conozco bien esta ciudad.",
+    "type": "verb"
+  },
+  {
+    "word": "rosa",
+    "translation": "صورتی",
+    "example": "La flor es rosa.",
+    "type": "adjective"
+  },
+  {
+    "word": "canción",
+    "translation": "آهنگ",
+    "example": "Canto una canción.",
+    "type": "noun"
+  },
+  {
+    "word": "entender",
+    "translation": "فهمیدن",
+    "example": "Entiendo la lección.",
+    "type": "verb"
+  },
+  {
+    "word": "morado",
+    "translation": "بنفش",
+    "example": "Me gusta el color morado.",
+    "type": "adjective"
+  },
+  {
+    "word": "colegio",
+    "translation": "مدرسه",
+    "example": "Mis hijos van al colegio.",
+    "type": "noun"
+  },
+  {
+    "word": "perder",
+    "translation": "از دست دادن",
+    "example": "No quiero perder mi teléfono.",
+    "type": "verb"
+  },
+  {
+    "word": "gris",
+    "translation": "خاکستری",
+    "example": "El cielo está gris hoy.",
+    "type": "adjective"
+  },
+  {
+    "word": "museo",
+    "translation": "موزه",
+    "example": "Visitamos el museo.",
+    "type": "noun"
+  },
+  {
+    "word": "ganar",
+    "translation": "بردن/به دست آوردن",
+    "example": "Gano el premio.",
+    "type": "verb"
+  },
+  {
+    "word": "marrón",
+    "translation": "قهوه‌ای",
+    "example": "Tengo ojos marrones.",
+    "type": "adjective"
+  },
+  {
+    "word": "iglesia",
+    "translation": "کلیسا",
+    "example": "La iglesia es muy antigua.",
+    "type": "noun"
+  },
+  {
+    "word": "gustar",
+    "translation": "پسندیدن",
+    "example": "Me gusta la pizza.",
+    "type": "verb"
+  },
+  {
+    "word": "oscuro",
+    "translation": "تاریک",
+    "example": "La noche es muy oscura.",
+    "type": "adjective"
+  },
+  {
+    "word": "mercado",
+    "translation": "بازار",
+    "example": "Compro fruta en el mercado.",
+    "type": "noun"
+  },
+  {
+    "word": "comprar",
+    "translation": "خریدن",
+    "example": "Compro ropa nueva.",
+    "type": "verb"
+  },
+  {
+    "word": "claro",
+    "translation": "روشن/واضح",
+    "example": "El agua está muy clara.",
+    "type": "adjective"
+  },
+  {
+    "word": "supermercado",
+    "translation": "سوپرمارکت",
+    "example": "Hago la compra en el supermercado.",
+    "type": "noun"
+  },
+  {
+    "word": "vender",
+    "translation": "فروختن",
+    "example": "Vendo mi coche viejo.",
+    "type": "verb"
+  },
+  {
+    "word": "corto",
+    "translation": "کوتاه",
+    "example": "El camino es muy corto.",
+    "type": "adjective"
+  },
+  {
+    "word": "cine",
+    "translation": "سینما",
+    "example": "Vamos al cine.",
+    "type": "noun"
+  },
+  {
+    "word": "recibir",
+    "translation": "دریافت کردن",
+    "example": "Recibo una carta.",
+    "type": "verb"
+  },
+  {
+    "word": "largo",
+    "translation": "طولانی",
+    "example": "La película es muy larga.",
+    "type": "adjective"
+  },
+  {
+    "word": "teatro",
+    "translation": "تئاتر",
+    "example": "Actúo en el teatro.",
+    "type": "noun"
+  },
+  {
+    "word": "escribir",
+    "translation": "نوشتن",
+    "example": "Escribo un diario.",
+    "type": "verb"
+  },
+  {
+    "word": "ancho",
+    "translation": "پهن",
+    "example": "El río es muy ancho.",
+    "type": "adjective"
+  },
+  {
+    "word": "biblioteca",
+    "translation": "کتابخانه",
+    "example": "Estudio en la biblioteca.",
+    "type": "noun"
+  },
+  {
+    "word": "contar",
+    "translation": "شماریدن/تعریف کردن",
+    "example": "Cuento hasta diez.",
+    "type": "verb"
+  },
+  {
+    "word": "estrecho",
+    "translation": "تنگ",
+    "example": "La calle es muy estrecha.",
+    "type": "adjective"
+  },
+  {
+    "word": "hotel",
+    "translation": "هتل",
+    "example": "Me alojo en un hotel.",
+    "type": "noun"
+  },
+  {
+    "word": "explicar",
+    "translation": "توضیح دادن",
+    "example": "Explico el problema.",
+    "type": "verb"
+  },
+  {
+    "word": "delgado",
+    "translation": "لاغر",
+    "example": "Mi amigo es muy delgado.",
+    "type": "adjective"
+  },
+  {
+    "word": "aeropuerto",
+    "translation": "فرودگاه",
+    "example": "El avión despega del aeropuerto.",
+    "type": "noun"
+  },
+  {
+    "word": "recordar",
+    "translation": "به خاطر سپردن",
+    "example": "Recuerdo mi infancia.",
+    "type": "verb"
+  },
+  {
+    "word": "gordo",
+    "translation": "چاق",
+    "example": "El gato está muy gordo.",
+    "type": "adjective"
+  },
+  {
+    "word": "estación",
+    "translation": "ایستگاه",
+    "example": "Espero en la estación de tren.",
+    "type": "noun"
+  },
+  {
+    "word": "olvidar",
+    "translation": "فراموش کردن",
+    "example": "Olvido mi cartera.",
+    "type": "verb"
+  },
+  {
+    "word": "sano",
+    "translation": "سالم",
+    "example": "Como comida sana.",
+    "type": "adjective"
+  },
+  {
+    "word": "fábrica",
+    "translation": "کارخانه",
+    "example": "Trabajo en la fábrica.",
+    "type": "noun"
+  },
+  {
+    "word": "intentar",
+    "translation": "تلاش کردن",
+    "example": "Intento aprender japonés.",
+    "type": "verb"
+  },
+  {
+    "word": "enfermo",
+    "translation": "بیمار",
+    "example": "Estoy enfermo hoy.",
+    "type": "adjective"
+  },
+  {
+    "word": "oficina",
+    "translation": "دفتر",
+    "example": "Trabajo en la oficina.",
+    "type": "noun"
+  },
+  {
+    "word": "pedir",
+    "translation": "خواستن/سفارش دادن",
+    "example": "Pido ayuda.",
+    "type": "verb"
+  },
+  {
+    "word": "duro",
+    "translation": "سخت",
+    "example": "El trabajo es muy duro.",
+    "type": "adjective"
+  },
+  {
+    "word": "banco",
+    "translation": "بانک/نیمکت",
+    "example": "Voy al banco por la mañana.",
+    "type": "noun"
+  },
+  {
+    "word": "ayudar",
+    "translation": "کمک کردن",
+    "example": "Ayudo a mi madre.",
+    "type": "verb"
+  },
+  {
+    "word": "blando",
+    "translation": "نرم",
+    "example": "La almohada es muy blanda.",
+    "type": "adjective"
+  },
+  {
+    "word": "parada",
+    "translation": "ایستگاه",
+    "example": "Espero en la parada de autobús.",
+    "type": "noun"
+  },
+  {
+    "word": "conseguir",
+    "translation": "به دست آوردن",
+    "example": "Consigo buenas notas.",
+    "type": "verb"
+  },
+  {
+    "word": "suave",
+    "translation": "نرم/ملایم",
+    "example": "La música es muy suave.",
+    "type": "adjective"
+  },
+  {
+    "word": "puente",
+    "translation": "پل",
+    "example": "Cruzamos el puente.",
+    "type": "noun"
+  },
+  {
+    "word": "lograr",
+    "translation": "موفق شدن",
+    "example": "Logro mis objetivos.",
+    "type": "verb"
+  },
+  {
+    "word": "áspero",
+    "translation": "زبر",
+    "example": "El papel es muy áspero.",
+    "type": "adjective"
+  },
+  {
+    "word": "túnel",
+    "translation": "تونل",
+    "example": "Pasamos por el túnel.",
+    "type": "noun"
+  },
+  {
+    "word": "seguir",
+    "translation": "دنبال کردن",
+    "example": "Sigo mis sueños.",
+    "type": "verb"
+  },
+  {
+    "word": "lisso",
+    "translation": "صاف",
+    "example": "Tengo el pelo liso.",
+    "type": "adjective"
+  },
+  {
+    "word": "río",
+    "translation": "رودخانه",
+    "example": "El río fluye hacia el mar.",
+    "type": "noun"
+  },
+  {
+    "word": "romper",
+    "translation": "شکستن",
+    "example": "No rompas el juguete.",
+    "type": "verb"
+  },
+  {
+    "word": "rugoso",
+    "translation": "چین‌دار/خشن",
+    "example": "El mar está rugoso.",
+    "type": "adjective"
+  },
+  {
+    "word": "lago",
+    "translation": "دریاچه",
+    "example": "Hay peces en el lago.",
+    "type": "noun"
+  },
+  {
+    "word": "subir",
+    "translation": "بالا رفتن",
+    "example": "Subo las escaleras.",
+    "type": "verb"
+  },
+  {
+    "word": "brillante",
+    "translation": "درخشان",
+    "example": "La estrella es brillante.",
+    "type": "adjective"
+  },
+  {
+    "word": "bosque",
+    "translation": "جنگل",
+    "example": "Caminamos por el bosque.",
+    "type": "noun"
+  },
+  {
+    "word": "bajar",
+    "translation": "پایین رفتن",
+    "example": "Bajo la montaña.",
+    "type": "verb"
+  },
+  {
+    "word": "opaco",
+    "translation": "مات",
+    "example": "El cristal es opaco.",
+    "type": "adjective"
+  },
+  {
+    "word": "desierto",
+    "translation": "بیابان",
+    "example": "El desierto está muy seco.",
+    "type": "noun"
+  },
+  {
+    "word": "levantar",
+    "translation": "بلند کردن",
+    "example": "Levanto la mano.",
+    "type": "verb"
+  },
+  {
+    "word": "transparente",
+    "translation": "شفاف",
+    "example": "El agua es transparente.",
+    "type": "adjective"
+  },
+  {
+    "word": "isla",
+    "translation": "جزیره",
+    "example": "La isla es paradisíaca.",
+    "type": "noun"
+  },
+  {
+    "word": "sentar",
+    "translation": "نشستن",
+    "example": "Me siento en la silla.",
+    "type": "verb"
+  },
+  {
+    "word": "invisible",
+    "translation": "نامرئی",
+    "example": "El aire es invisible.",
+    "type": "adjective"
+  },
+  {
+    "word": "volcán",
+    "translation": "آتشفشان",
+    "example": "El volcán está en erupción.",
+    "type": "noun"
+  },
+  {
+    "word": "acostar",
+    "translation": "خوابیدن",
+    "example": "Me acuesto temprano.",
+    "type": "verb"
+  },
+  {
+    "word": "visile",
+    "translation": "قابل دیدن",
+    "example": "La luna es visible esta noche.",
+    "type": "adjective"
+  },
+  {
+    "word": "cascada",
+    "translation": "آبشار",
+    "example": "La cascada es muy alta.",
+    "type": "noun"
+  },
+  {
+    "word": "mover",
+    "translation": "حرکت دادن",
+    "example": "Muevo los muebles.",
+    "type": "verb"
+  },
+  {
+    "word": "audible",
+    "translation": "قابل شنیدن",
+    "example": "La música es audible.",
+    "type": "adjective"
+  },
+  {
+    "word": "cueva",
+    "translation": "غار",
+    "example": "Hay murciélagos en la cueva.",
+    "type": "noun"
+  },
+  {
+    "word": "cortar",
+    "translation": "بریدن",
+    "example": "Corto el pastel.",
+    "type": "verb"
+  },
+  {
+    "word": "táctil",
+    "translation": "لمسی",
+    "example": "La pantalla es táctil.",
+    "type": "adjective"
+  },
+  {
+    "word": "prado",
+    "translation": "چمنزار",
+    "example": "Las vacas pastan en el prado.",
+    "type": "noun"
+  },
+  {
+    "word": "pegar",
+    "translation": "چسباندن",
+    "example": "Pego la postal en la pared.",
+    "type": "verb"
+  },
+  {
+    "word": "oleoso",
+    "translation": "روغنی",
+    "example": "La comida está muy oleosa.",
+    "type": "adjective"
+  },
+  {
+    "word": "arroyo",
+    "translation": "جوی آب",
+    "example": "El arroyo corre por el valle.",
+    "type": "noun"
+  },
+  {
+    "word": "tejer",
+    "translation": "بافتن",
+    "example": "Tejo un suéter.",
+    "type": "verb"
+  },
+  {
+    "word": "húmedo",
+    "translation": "مرطوب",
+    "example": "El jardín está húmedo.",
+    "type": "adjective"
+  },
+  {
+    "word": "colina",
+    "translation": "تپه",
+    "example": "La casa está en la colina.",
+    "type": "noun"
+  },
+  {
+    "word": "cocer",
+    "translation": "پختن",
+    "example": "Cocemos la pasta.",
+    "type": "verb"
+  },
+  {
+    "word": "seco",
+    "translation": "خشک",
+    "example": "El desierto es muy seco.",
+    "type": "adjective"
+  },
+  {
+    "word": "valle",
+    "translation": "دره",
+    "example": "El valle es muy verde.",
+    "type": "noun"
+  },
+  {
+    "word": "freír",
+    "translation": "سرخ کردن",
+    "example": "Frío los huevos.",
+    "type": "verb"
+  },
+  {
+    "word": "mojado",
+    "translation": "خیس",
+    "example": "Mi camisa está mojada.",
+    "type": "adjective"
+  },
+  {
+    "word": "pueblo",
+    "translation": "دهکده/شهر کوچک",
+    "example": "El pueblo es muy tranquilo.",
+    "type": "noun"
+  },
+  {
+    "word": "asar",
+    "translation": "کباب کردن",
+    "example": "Asamos pollo.",
+    "type": "verb"
+  },
+  {
+    "word": "caliente",
+    "translation": "داغ",
+    "example": "La sopa está caliente.",
+    "type": "adjective"
+  },
+  {
+    "word": "aldea",
+    "translation": "روستا",
+    "example": "La aldea es pequeña.",
+    "type": "noun"
+  },
+  {
+    "word": "hervir",
+    "translation": "جوشیدن",
+    "example": "Hiervo el agua.",
+    "type": "verb"
+  },
+  {
+    "word": "frío",
+    "translation": "سرد",
+    "example": "El invierno es frío.",
+    "type": "adjective"
+  },
+  {
+    "word": "provincia",
+    "translation": "استان",
+    "example": "La provincia es grande.",
+    "type": "noun"
+  },
+  {
+    "word": "mezclar",
+    "translation": "مخلوط کردن",
+    "example": "Mezclo los ingredientes.",
+    "type": "verb"
+  },
+  {
+    "word": "tibio",
+    "translation": "ولرم",
+    "example": "El baño está tibio.",
+    "type": "adjective"
+  },
+  {
+    "word": "país",
+    "translation": "کشور",
+    "example": "Vivo en un país hermoso.",
+    "type": "noun"
+  },
+  {
+    "word": "batir",
+    "translation": "زدن",
+    "example": "Bato los huevos.",
+    "type": "verb"
+  },
+  {
+    "word": "helado",
+    "translation": "یخ‌زده",
+    "example": "El lago está helado.",
+    "type": "adjective"
+  },
+  {
+    "word": "continente",
+    "translation": "قاره",
+    "example": "Europa es un continente.",
+    "type": "noun"
+  },
+  {
+    "word": "doblar",
+    "translation": "تا کردن",
+    "example": "Doblo la ropa.",
+    "type": "verb"
+  },
+  {
+    "word": "congelado",
+    "translation": "یخ‌زده",
+    "example": "El helado está congelado.",
+    "type": "adjective"
+  },
+  {
+    "word": "capital",
+    "translation": "پایتخت",
+    "example": "Madrid es la capital.",
+    "type": "noun"
+  },
+  {
+    "word": "desdoblar",
+    "translation": "باز کردن",
+    "example": "Desdoblo la toalla.",
+    "type": "verb"
+  },
+  {
+    "word": "ardiente",
+    "translation": "سوزان",
+    "example": "El fuego es ardiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "frontera",
+    "translation": "مرز",
+    "example": "Cruzamos la frontera.",
+    "type": "noun"
+  },
+  {
+    "word": "estirar",
+    "translation": "کشیدن",
+    "example": "Estiro la pierna.",
+    "type": "verb"
+  },
+  {
+    "word": "templado",
+    "translation": "معتدل",
+    "example": "El clima es templado.",
+    "type": "adjective"
+  },
+  {
+    "word": "región",
+    "translation": "منطقه",
+    "example": "Esta región es muy bonita.",
+    "type": "noun"
+  },
+  {
+    "word": "presionar",
+    "translation": "فشار دادن",
+    "example": "Presiono el botón.",
+    "type": "verb"
+  },
+  {
+    "word": "tórrido",
+    "translation": "بسیار داغ",
+    "example": "El desierto es tórrido.",
+    "type": "adjective"
+  },
+  {
+    "word": "territorio",
+    "translation": "قلمرو",
+    "example": "El territorio es extenso.",
+    "type": "noun"
+  },
+  {
+    "word": "empujar",
+    "translation": "هل دادن",
+    "example": "Empujo la puerta.",
+    "type": "verb"
+  },
+  {
+    "word": "glacial",
+    "translation": "یخبندان",
+    "example": "La montaña es glacial.",
+    "type": "adjective"
+  },
+  {
+    "word": "zona",
+    "translation": "منطقه",
+    "example": "Esta zona es peligrosa.",
+    "type": "noun"
+  },
+  {
+    "word": "tirar",
+    "translation": "پرتاب کردن",
+    "example": "Tiro la pelota.",
+    "type": "verb"
+  },
+  {
+    "word": "polar",
+    "translation": "قطبی",
+    "example": "El oso es polar.",
+    "type": "adjective"
+  },
+  {
+    "word": "equipo",
+    "translation": "تیم/تجهیزات",
+    "example": "Mi equipo gana el partido.",
+    "type": "noun"
+  },
+  {
+    "word": "sostener",
+    "translation": "نگه داشتن",
+    "example": "Sostengo el vaso.",
+    "type": "verb"
+  },
+  {
+    "word": "ecuatorial",
+    "translation": "استوایی",
+    "example": "La selva es ecuatorial.",
+    "type": "adjective"
+  },
+  {
+    "word": "grupo",
+    "translation": "گروه",
+    "example": "El grupo trabaja juntos.",
+    "type": "noun"
+  },
+  {
+    "word": "colgar",
+    "translation": "آویختن",
+    "example": "Cuelgo el cuadro en la pared.",
+    "type": "verb"
+  },
+  {
+    "word": "tropical",
+    "translation": "گرمسیری",
+    "example": "La playa es tropical.",
+    "type": "adjective"
+  },
+  {
+    "word": "clase",
+    "translation": "کلاس/طبقه",
+    "example": "Tengo clase a las nueve.",
+    "type": "noun"
+  },
+  {
+    "word": "lanzar",
+    "translation": "پرتاب کردن",
+    "example": "Lanzo el dardo.",
+    "type": "verb"
+  },
+  {
+    "word": "desértico",
+    "translation": "بیابانی",
+    "example": "El terreno es desértico.",
+    "type": "adjective"
+  },
+  {
+    "word": "curso",
+    "translation": "دوره",
+    "example": "Hago un curso de español.",
+    "type": "noun"
+  },
+  {
+    "word": "atrapar",
+    "translation": "گرفتن",
+    "example": "Atrapo la pelota.",
+    "type": "verb"
+  },
+  {
+    "word": "marítimo",
+    "translation": "دریایی",
+    "example": "El clima es marítimo.",
+    "type": "adjective"
+  },
+  {
+    "word": "profesor",
+    "translation": "استاد",
+    "example": "El profesor explica bien.",
+    "type": "noun"
+  },
+  {
+    "word": "cazar",
+    "translation": "شکار کردن",
+    "example": "Cazan en el bosque.",
+    "type": "verb"
+  },
+  {
+    "word": "montañoso",
+    "translation": "کوهستانی",
+    "example": "La región es montañosa.",
+    "type": "adjective"
+  },
+  {
+    "word": "estudiante",
+    "translation": "دانشجو",
+    "example": "El estudiante estudia mucho.",
+    "type": "noun"
+  },
+  {
+    "word": "pescar",
+    "translation": "ماهیگیری کردن",
+    "example": "Pescan en el río.",
+    "type": "verb"
+  },
+  {
+    "word": "costero",
+    "translation": "ساحلی",
+    "example": "El pueblo es costero.",
+    "type": "adjective"
+  },
+  {
+    "word": "médico",
+    "translation": "پزشک",
+    "example": "El médico me receta medicinas.",
+    "type": "noun"
+  },
+  {
+    "word": "plantar",
+    "translation": "کاشتن",
+    "example": "Planto flores en el jardín.",
+    "type": "verb"
+  },
+  {
+    "word": "rural",
+    "translation": "روستایی",
+    "example": "La vida es rural.",
+    "type": "adjective"
+  },
+  {
+    "word": "enfermera",
+    "translation": "پرستار",
+    "example": "La enfermera me atiende.",
+    "type": "noun"
+  },
+  {
+    "word": "cosechar",
+    "translation": "درو کردن",
+    "example": "Cosechamos el trigo.",
+    "type": "verb"
+  },
+  {
+    "word": "urbano",
+    "translation": "شهری",
+    "example": "El tráfico es urbano.",
+    "type": "adjective"
+  },
+  {
+    "word": "policía",
+    "translation": "پلیس",
+    "example": "El policía me ayuda.",
+    "type": "noun"
+  },
+  {
+    "word": "construir",
+    "translation": "ساختن",
+    "example": "Construimos una casa.",
+    "type": "verb"
+  },
+  {
+    "word": "industrial",
+    "translation": "صنعتی",
+    "example": "La zona es industrial.",
+    "type": "adjective"
+  },
+  {
+    "word": "bombero",
+    "translation": "آتش‌نشانی",
+    "example": "El bombero apaga el fuego.",
+    "type": "noun"
+  },
+  {
+    "word": "destruir",
+    "translation": "نابود کردن",
+    "example": "Destruyen el edificio viejo.",
+    "type": "verb"
+  },
+  {
+    "word": "comercial",
+    "translation": "تجاری",
+    "example": "El centro es comercial.",
+    "type": "adjective"
+  },
+  {
+    "word": "soldado",
+    "translation": "سرباز",
+    "example": "El soldado defiende el país.",
+    "type": "noun"
+  },
+  {
+    "word": "reparar",
+    "translation": "تعمیر کردن",
+    "example": "Reparamos el coche.",
+    "type": "verb"
+  },
+  {
+    "word": "residencial",
+    "translation": "مسکونی",
+    "example": "La zona es residencial.",
+    "type": "adjective"
+  },
+  {
+    "word": "artista",
+    "translation": "هنرمند",
+    "example": "El artista pinta cuadros.",
+    "type": "noun"
+  },
+  {
+    "word": "limpiar",
+    "translation": "تمیز کردن",
+    "example": "Limpio mi habitación.",
+    "type": "verb"
+  },
+  {
+    "word": "educativo",
+    "translation": "آموزشی",
+    "example": "El programa es educativo.",
+    "type": "adjective"
+  },
+  {
+    "word": "escritor",
+    "translation": "نویسنده",
+    "example": "El escritor publica libros.",
+    "type": "noun"
+  },
+  {
+    "word": "fregar",
+    "translation": "سابیدن",
+    "example": "Frego los platos.",
+    "type": "verb"
+  },
+  {
+    "word": "cultural",
+    "translation": "فرهنگی",
+    "example": "El museo es cultural.",
+    "type": "adjective"
+  },
+  {
+    "word": "músico",
+    "translation": "موسیقی‌دان",
+    "example": "El músico toca la guitarra.",
+    "type": "noun"
+  },
+  {
+    "word": "pulir",
+    "translation": "صیقل دادن",
+    "example": "Pulo los muebles.",
+    "type": "verb"
+  },
+  {
+    "word": "social",
+    "translation": "اجتماعی",
+    "example": "Los problemas son sociales.",
+    "type": "adjective"
+  },
+  {
+    "word": "actor",
+    "translation": "بازیگر",
+    "example": "El actor actúa en el teatro.",
+    "type": "noun"
+  },
+  {
+    "word": "barrer",
+    "translation": "جارو کردن",
+    "example": "Barro el suelo.",
+    "type": "verb"
+  },
+  {
+    "word": "económico",
+    "translation": "اقتصادی",
+    "example": "La crisis es económica.",
+    "type": "adjective"
+  },
+  {
+    "word": "director",
+    "translation": "مدیر",
+    "example": "El director dirige la empresa.",
+    "type": "noun"
+  },
+  {
+    "word": "sacudir",
+    "translation": "تکان دادن",
+    "example": "Sacudo la alfombra.",
+    "type": "verb"
+  },
+  {
+    "word": "político",
+    "translation": "سیاسی",
+    "example": "El debate es político.",
+    "type": "adjective"
+  },
+  {
+    "word": "cocinero",
+    "translation": "آشپز",
+    "example": "El cocinero prepara la comida.",
+    "type": "noun"
+  },
+  {
+    "word": "lustrar",
+    "translation": "براق کردن",
+    "example": "Lustro los zapatos.",
+    "type": "verb"
+  },
+  {
+    "word": "histórico",
+    "translation": "تاریخی",
+    "example": "El edificio es histórico.",
+    "type": "adjective"
+  },
+  {
+    "word": "camarero",
+    "translation": "گارسون",
+    "example": "El camarero sirve la mesa.",
+    "type": "noun"
+  },
+  {
+    "word": "ordenar",
+    "translation": "مرتب کردن",
+    "example": "Ordeno mi habitación.",
+    "type": "verb"
+  },
+  {
+    "word": "geográfico",
+    "translation": "جغرافیایی",
+    "example": "El mapa es geográfico.",
+    "type": "adjective"
+  },
+  {
+    "word": "taxista",
+    "translation": "تاکسی‌ران",
+    "example": "El taxista conduce rápido.",
+    "type": "noun"
+  },
+  {
+    "word": "organizar",
+    "translation": "سازماندهی کردن",
+    "example": "Organizo los documentos.",
+    "type": "verb"
+  },
+  {
+    "word": "científico",
+    "translation": "علمی",
+    "example": "El descubrimiento es científico.",
+    "type": "adjective"
+  },
+  {
+    "word": "mecánico",
+    "translation": "مکانیک",
+    "example": "El mecánico repara el coche.",
+    "type": "noun"
+  },
+  {
+    "word": "planificar",
+    "translation": "برنامه‌ریزی کردن",
+    "example": "Planifico mis vacaciones.",
+    "type": "verb"
+  },
+  {
+    "word": "matemático",
+    "translation": "ریاضی",
+    "example": "El problema es matemático.",
+    "type": "adjective"
+  },
+  {
+    "word": "electricista",
+    "translation": "برقکار",
+    "example": "El electricista arregla la luz.",
+    "type": "noun"
+  },
+  {
+    "word": "preparar",
+    "translation": "آماده کردن",
+    "example": "Preparo la cena.",
+    "type": "verb"
+  },
+  {
+    "word": "filosófico",
+    "translation": "فلسفی",
+    "example": "El texto es filosófico.",
+    "type": "adjective"
+  },
+  {
+    "word": "plumbero",
+    "translation": "لوله‌کش",
+    "example": "El plumbero repara el grifo.",
+    "type": "noun"
+  },
+  {
+    "word": "celebrar",
+    "translation": "جشن گرفتن",
+    "example": "Celebramos mi cumpleaños.",
+    "type": "verb"
+  },
+  {
+    "word": "artístico",
+    "translation": "هنری",
+    "example": "El cuadro es artístico.",
+    "type": "adjective"
+  },
+  {
+    "word": "carpintero",
+    "translation": "نجار",
+    "example": "El carpintero hace muebles.",
+    "type": "noun"
+  },
+  {
+    "word": "invitar",
+    "translation": "دعوت کردن",
+    "example": "Invito a mis amigos.",
+    "type": "verb"
+  },
+  {
+    "word": "literario",
+    "translation": "ادبی",
+    "example": "El estilo es literario.",
+    "type": "adjective"
+  },
+  {
+    "word": "jardinero",
+    "translation": "باغبان",
+    "example": "El jardinero cuida las plantas.",
+    "type": "noun"
+  },
+  {
+    "word": "aceptar",
+    "translation": "پذیرفتن",
+    "example": "Acepto la invitación.",
+    "type": "verb"
+  },
+  {
+    "word": "deportivo",
+    "translation": "ورزشی",
+    "example": "El centro es deportivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "agricultor",
+    "translation": "کشاورز",
+    "example": "El agricultor cultiva la tierra.",
+    "type": "noun"
+  },
+  {
+    "word": "rechazar",
+    "translation": "رد کردن",
+    "example": "Rechazo la oferta.",
+    "type": "verb"
+  },
+  {
+    "word": "médico",
+    "translation": "پزشکی",
+    "example": "El tratamiento es médico.",
+    "type": "adjective"
+  },
+  {
+    "word": "pescador",
+    "translation": "ماهیگیر",
+    "example": "El pescador pesca en el mar.",
+    "type": "noun"
+  },
+  {
+    "word": "negar",
+    "translation": "انکار کردن",
+    "example": "Niego la acusación.",
+    "type": "verb"
+  },
+  {
+    "word": "legal",
+    "translation": "قانونی",
+    "example": "El contrato es legal.",
+    "type": "adjective"
+  },
+  {
+    "word": "pastor",
+    "translation": "چوپان",
+    "example": "El pastor guía las ovejas.",
+    "type": "noun"
+  },
+  {
+    "word": "confirmar",
+    "translation": "تأیید کردن",
+    "example": "Confirmo la reunión.",
+    "type": "verb"
+  },
+  {
+    "word": "ilegal",
+    "translation": "غیرقانونی",
+    "example": "El acto es ilegal.",
+    "type": "adjective"
+  },
+  {
+    "word": "sacerdote",
+    "translation": "کشیش",
+    "example": "El sacerdote celebra la misa.",
+    "type": "noun"
+  },
+  {
+    "word": "dudar",
+    "translation": "شک کردن",
+    "example": "Dudo de sus palabras.",
+    "type": "verb"
+  },
+  {
+    "word": "religioso",
+    "translation": "مذهبی",
+    "example": "La ceremonia es religiosa.",
+    "type": "adjective"
+  },
+  {
+    "word": "abogado",
+    "translation": "وکیل",
+    "example": "El abogado defiende al cliente.",
+    "type": "noun"
+  },
+  {
+    "word": "prometer",
+    "translation": "قول دادن",
+    "example": "Prometo ayudarte.",
+    "type": "verb"
+  },
+  {
+    "word": "mágico",
+    "translation": "جادویی",
+    "example": "El momento es mágico.",
+    "type": "adjective"
+  },
+  {
+    "word": "juez",
+    "translation": "قاضی",
+    "example": "El juez dicta la sentencia.",
+    "type": "noun"
+  },
+  {
+    "word": "mentir",
+    "translation": "دروغ گفتن",
+    "example": "No me gusta mentir.",
+    "type": "verb"
+  },
+  {
+    "word": "realista",
+    "translation": "واقع‌گرایانه",
+    "example": "El plan es realista.",
+    "type": "adjective"
+  },
+  {
+    "word": "alcalde",
+    "translation": "شهردار",
+    "example": "El alcalde gobierna la ciudad.",
+    "type": "noun"
+  },
+  {
+    "word": "admitir",
+    "translation": "به رسمیت شناختن",
+    "example": "Admito mi error.",
+    "type": "verb"
+  },
+  {
+    "word": "irreal",
+    "translation": "غیرواقعی",
+    "example": "El sueño es irreal.",
+    "type": "adjective"
+  },
+  {
+    "word": "rey",
+    "translation": "پادشاه",
+    "example": "El rey vive en el palacio.",
+    "type": "noun"
+  },
+  {
+    "word": "negociar",
+    "translation": "مذاکره کردن",
+    "example": "Negociamos el precio.",
+    "type": "verb"
+  },
+  {
+    "word": "imaginario",
+    "translation": "تخیلی",
+    "example": "El amigo es imaginario.",
+    "type": "adjective"
+  },
+  {
+    "word": "reina",
+    "translation": "ملکه",
+    "example": "La reina es elegante.",
+    "type": "noun"
+  },
+  {
+    "word": "discutir",
+    "translation": "بحث کردن",
+    "example": "Discutimos el problema.",
+    "type": "verb"
+  },
+  {
+    "word": "lógico",
+    "translation": "منطقی",
+    "example": "El argumento es lógico.",
+    "type": "adjective"
+  },
+  {
+    "word": "príncipe",
+    "translation": "شاهزاده",
+    "example": "El príncipe es valiente.",
+    "type": "noun"
+  },
+  {
+    "word": "argumentar",
+    "translation": "استدلال کردن",
+    "example": "Argumento mi posición.",
+    "type": "verb"
+  },
+  {
+    "word": "ilógico",
+    "translation": "غیرمنطقی",
+    "example": "La decisión es ilógica.",
+    "type": "adjective"
+  },
+  {
+    "word": "princesa",
+    "translation": "شاهدخت",
+    "example": "La princesa baila en el baile.",
+    "type": "noun"
+  },
+  {
+    "word": "conversar",
+    "translation": "گفتگو کردن",
+    "example": "Conversamos durante horas.",
+    "type": "verb"
+  },
+  {
+    "word": "natural",
+    "translation": "طبیعی",
+    "example": "El producto es natural.",
+    "type": "adjective"
+  },
+  {
+    "word": "presidente",
+    "translation": "رئیس جمهور",
+    "example": "El presidente da un discurso.",
+    "type": "noun"
+  },
+  {
+    "word": "charlar",
+    "translation": "گپ زدن",
+    "example": "Charlamos con los vecinos.",
+    "type": "verb"
+  },
+  {
+    "word": "artificial",
+    "translation": "مصنوعی",
+    "example": "La flor es artificial.",
+    "type": "adjective"
+  },
+  {
+    "word": "ministro",
+    "translation": "وزیر",
+    "example": "El ministro presenta la ley.",
+    "type": "noun"
+  },
+  {
+    "word": "declarar",
+    "translation": "اعلام کردن",
+    "example": "Declaro mis ingresos.",
+    "type": "verb"
+  },
+  {
+    "word": "auténtico",
+    "translation": "اصیل",
+    "example": "El documento es auténtico.",
+    "type": "adjective"
+  },
+  {
+    "word": "gobernador",
+    "translation": "فرماندار",
+    "example": "El gobernador visita la provincia.",
+    "type": "noun"
+  },
+  {
+    "word": "anunciar",
+    "translation": "اعلام کردن",
+    "example": "Anuncio las noticias.",
+    "type": "verb"
+  },
+  {
+    "word": "falso",
+    "translation": "جعلی",
+    "example": "El billete es falso.",
+    "type": "adjective"
+  },
+  {
+    "word": "embajador",
+    "translation": "سفیر",
+    "example": "El embajador representa al país.",
+    "type": "noun"
+  },
+  {
+    "word": "informar",
+    "translation": "اطلاع دادن",
+    "example": "Informo sobre la situación.",
+    "type": "verb"
+  },
+  {
+    "word": "verdadero",
+    "translation": "واقعی",
+    "example": "El amor es verdadero.",
+    "type": "adjective"
+  },
+  {
+    "word": "senador",
+    "translation": "سناتور",
+    "example": "El senador vota la ley.",
+    "type": "noun"
+  },
+  {
+    "word": "preguntar",
+    "translation": "پرسیدن",
+    "example": "Pregunto por la dirección.",
+    "type": "verb"
+  },
+  {
+    "word": "genuino",
+    "translation": "اصیل",
+    "example": "La sonrisa es genuina.",
+    "type": "adjective"
+  },
+  {
+    "word": "diputado",
+    "translation": "نماینده",
+    "example": "El diputado representa al pueblo.",
+    "type": "noun"
+  },
+  {
+    "word": "responder",
+    "translation": "پاسخ دادن",
+    "example": "Respondo el teléfono.",
+    "type": "verb"
+  },
+  {
+    "word": "único",
+    "translation": "منحصر به فرد",
+    "example": "Eres mi único amigo.",
+    "type": "adjective"
+  },
+  {
+    "word": "emperador",
+    "translation": "امپراتور",
+    "example": "El emperador governa el imperio.",
+    "type": "noun"
+  },
+  {
+    "word": "llamar",
+    "translation": "صدا زدن",
+    "example": "Llamo a mi madre.",
+    "type": "verb"
+  },
+  {
+    "word": "múltiple",
+    "translation": "چندگانه",
+    "example": "Hay múltiples opciones.",
+    "type": "adjective"
+  },
+  {
+    "word": "emperatriz",
+    "translation": "امپراتریس",
+    "example": "La emperatriz es poderosa.",
+    "type": "noun"
+  },
+  {
+    "word": "gritar",
+    "translation": "فریاد زدن",
+    "example": "Grito cuando estoy feliz.",
+    "type": "verb"
+  },
+  {
+    "word": "simple",
+    "translation": "ساده",
+    "example": "La solución es simple.",
+    "type": "adjective"
+  },
+  {
+    "word": "papa",
+    "translation": "پاپ",
+    "example": "El papa da la bendición.",
+    "type": "noun"
+  },
+  {
+    "word": "susurrar",
+    "translation": "زمزمه کردن",
+    "example": "Susurro secretos.",
+    "type": "verb"
+  },
+  {
+    "word": "complejo",
+    "translation": "پیچیده",
+    "example": "El problema es complejo.",
+    "type": "adjective"
+  },
+  {
+    "word": "general",
+    "translation": "ژنرال",
+    "example": "El general comanda el ejército.",
+    "type": "noun"
+  },
+  {
+    "word": "cantar",
+    "translation": "خواندن",
+    "example": "Canto en la ducha.",
+    "type": "verb"
+  },
+  {
+    "word": "complicado",
+    "translation": "پیچیده",
+    "example": "La situación es complicada.",
+    "type": "adjective"
+  },
+  {
+    "word": "capitán",
+    "translation": "کاپیتان",
+    "example": "El capitán dirige el barco.",
+    "type": "noun"
+  },
+  {
+    "word": "bailar",
+    "translation": "رقصیدن",
+    "example": "Bailamos en la fiesta.",
+    "type": "verb"
+  },
+  {
+    "word": "obvio",
+    "translation": "واضح",
+    "example": "La respuesta es obvia.",
+    "type": "adjective"
+  },
+  {
+    "word": "teniente",
+    "translation": "ستوان",
+    "example": "El teniente sigue las órdenes.",
+    "type": "noun"
+  },
+  {
+    "word": "actuar",
+    "translation": "بازی کردن",
+    "example": "Actúo en la obra de teatro.",
+    "type": "verb"
+  },
+  {
+    "word": "oculto",
+    "translation": "پنهان",
+    "example": "El tesoro está oculto.",
+    "type": "adjective"
+  },
+  {
+    "word": "soldado",
+    "translation": "سرباز",
+    "example": "El soldado marcha.",
+    "type": "noun"
+  },
+  {
+    "word": "dibujar",
+    "translation": "طراحی کردن",
+    "example": "Dibujo un paisaje.",
+    "type": "verb"
+  },
+  {
+    "word": "secreto",
+    "translation": "مخفی",
+    "example": "El secreto es valioso.",
+    "type": "adjective"
+  },
+  {
+    "word": "sargento",
+    "translation": "سگانت",
+    "example": "El sargento entrena a los soldados.",
+    "type": "noun"
+  },
+  {
+    "word": "pintar",
+    "translation": "نقاشی کردن",
+    "example": "Pinto un cuadro.",
+    "type": "verb"
+  },
+  {
+    "word": "público",
+    "translation": "عمومی",
+    "example": "El parque es público.",
+    "type": "adjective"
+  },
+  {
+    "word": "marinero",
+    "translation": "ملوان",
+    "example": "El marinero navega el mar.",
+    "type": "noun"
+  },
+  {
+    "word": "fotografiar",
+    "translation": "عکاسی کردن",
+    "example": "Fotografío el paisaje.",
+    "type": "verb"
+  },
+  {
+    "word": "privado",
+    "translation": "خصوصی",
+    "example": "La conversación es privada.",
+    "type": "adjective"
+  },
+  {
+    "word": "piloto",
+    "translation": "خلبان",
+    "example": "El piloto vuela el avión.",
+    "type": "noun"
+  },
+  {
+    "word": "escribir",
+    "translation": "نوشتن",
+    "example": "Escribo una carta.",
+    "type": "verb"
+  },
+  {
+    "word": "personal",
+    "translation": "شخصی",
+    "example": "Esto es personal.",
+    "type": "adjective"
+  },
+  {
+    "word": "espía",
+    "translation": "جاسوس",
+    "example": "El espía recopila información.",
+    "type": "noun"
+  },
+  {
+    "word": "leer",
+    "translation": "خواندن",
+    "example": "Leo un libro.",
+    "type": "verb"
+  },
+  {
+    "word": "individual",
+    "translation": "فردی",
+    "example": "Tengo una habitación individual.",
+    "type": "adjective"
+  },
+  {
+    "word": "héroe",
+    "translation": "قهرمان",
+    "example": "El héroe salva al pueblo.",
+    "type": "noun"
+  },
+  {
+    "word": "aprender",
+    "translation": "یاد گرفتن",
+    "example": "Aprendo español.",
+    "type": "verb"
+  },
+  {
+    "word": "colectivo",
+    "translation": "جمعی",
+    "example": "El trabajo es colectivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "heroína",
+    "translation": "قهرمان",
+    "example": "La heroína es valiente.",
+    "type": "noun"
+  },
+  {
+    "word": "enseñar",
+    "translation": "آموزش دادن",
+    "example": "Enseño matemáticas.",
+    "type": "verb"
+  },
+  {
+    "word": "universal",
+    "translation": "جهانی",
+    "example": "El amor es universal.",
+    "type": "adjective"
+  },
+  {
+    "word": "villano",
+    "translation": "بدجنس",
+    "example": "El villano pierde al final.",
+    "type": "noun"
+  },
+  {
+    "word": "estudiar",
+    "translation": "مطالعه کردن",
+    "example": "Estudio para el examen.",
+    "type": "verb"
+  },
+  {
+    "word": "local",
+    "translation": "محلی",
+    "example": "El mercado es local.",
+    "type": "adjective"
+  },
+  {
+    "word": "villana",
+    "translation": "بدجنس",
+    "example": "La villana es malvada.",
+    "type": "noun"
+  },
+  {
+    "word": "investigar",
+    "translation": "تحقیق کردن",
+    "example": "Investigo el caso.",
+    "type": "verb"
+  },
+  {
+    "word": "global",
+    "translation": "جهانی",
+    "example": "El problema es global.",
+    "type": "adjective"
+  },
+  {
+    "word": "santo",
+    "translation": "قدیس",
+    "example": "El santo ayuda a la gente.",
+    "type": "noun"
+  },
+  {
+    "word": "descubrir",
+    "translation": "کشف کردن",
+    "example": "Descubro un tesoro.",
+    "type": "verb"
+  },
+  {
+    "word": "nacional",
+    "translation": "ملی",
+    "example": "La bandera es nacional.",
+    "type": "adjective"
+  },
+  {
+    "word": "santa",
+    "translation": "قدیسه",
+    "example": "La santa es muy bondadosa.",
+    "type": "noun"
+  },
+  {
+    "word": "experimentar",
+    "translation": "آزمایش کردن",
+    "example": "Experimento con química.",
+    "type": "verb"
+  },
+  {
+    "word": "internacional",
+    "translation": "بین‌المللی",
+    "example": "El acuerdo es internacional.",
+    "type": "adjective"
+  },
+  {
+    "word": "ángel",
+    "translation": "فرشته",
+    "example": "El ángel protege al niño.",
+    "type": "noun"
+  },
+  {
+    "word": "observar",
+    "translation": "مشاهده کردن",
+    "example": "Observo las estrellas.",
+    "type": "verb"
+  },
+  {
+    "word": "continental",
+    "translation": "قاره‌ای",
+    "example": "El clima es continental.",
+    "type": "adjective"
+  },
+  {
+    "word": "demonio",
+    "translation": "شیطان",
+    "example": "El demonio es malvado.",
+    "type": "noun"
+  },
+  {
+    "word": "analizar",
+    "translation": "تحلیل کردن",
+    "example": "Analizo los datos.",
+    "type": "verb"
+  },
+  {
+    "word": "regional",
+    "translation": "منطقه‌ای",
+    "example": "La comida es regional.",
+    "type": "adjective"
+  },
+  {
+    "word": "dios",
+    "translation": "خدا",
+    "example": "El dios es poderoso.",
+    "type": "noun"
+  },
+  {
+    "word": "comparar",
+    "translation": "مقایسه کردن",
+    "example": "Comparo los precios.",
+    "type": "verb"
+  },
+  {
+    "word": "provincial",
+    "translation": "استانی",
+    "example": "La capital es provincial.",
+    "type": "adjective"
+  },
+  {
+    "word": "diosa",
+    "translation": "الهه",
+    "example": "La diosa es hermosa.",
+    "type": "noun"
+  },
+  {
+    "word": "medir",
+    "translation": "اندازه گرفتن",
+    "example": "Mido la habitación.",
+    "type": "verb"
+  },
+  {
+    "word": "municipal",
+    "translation": "شهرداری",
+    "example": "El parque es municipal.",
+    "type": "adjective"
+  },
+  {
+    "word": "fantasma",
+    "translation": "روح",
+    "example": "El fantasma asusta la gente.",
+    "type": "noun"
+  },
+  {
+    "word": "pesar",
+    "translation": "وزن کردن/ناراحت بودن",
+    "example": "Peso la fruta.",
+    "type": "verb"
+  },
+  {
+    "word": "estatal",
+    "translation": "دولتی",
+    "example": "El hospital es estatal.",
+    "type": "adjective"
+  },
+  {
+    "word": "bruja",
+    "translation": "جادوگر",
+    "example": "La bruja hace magia.",
+    "type": "noun"
+  },
+  {
+    "word": "contar",
+    "translation": "شماریدن",
+    "example": "Cuento hasta cien.",
+    "type": "verb"
+  },
+  {
+    "word": "federal",
+    "translation": "فدرال",
+    "example": "El gobierno es federal.",
+    "type": "adjective"
+  },
+  {
+    "word": "brujo",
+    "translation": "جادوگر",
+    "example": "El brujo lanza hechizos.",
+    "type": "noun"
+  },
+  {
+    "word": "calcular",
+    "translation": "محاسبه کردن",
+    "example": "Calculo el total.",
+    "type": "verb"
+  },
+  {
+    "word": "autónomo",
+    "translation": "مستقل",
+    "example": "La región es autónoma.",
+    "type": "adjective"
+  },
+  {
+    "word": "mago",
+    "translation": "جادوگر",
+    "example": "El mago hace trucos.",
+    "type": "noun"
+  },
+  {
+    "word": "sumar",
+    "translation": "جمع کردن",
+    "example": "Sumo los números.",
+    "type": "verb"
+  },
+  {
+    "word": "independiente",
+    "translation": "مستقل",
+    "example": "Soy independiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "maga",
+    "translation": "جادوگر",
+    "example": "La maga lanza hechizos.",
+    "type": "noun"
+  },
+  {
+    "word": "restar",
+    "translation": "تفریق کردن",
+    "example": "Resto las cantidades.",
+    "type": "verb"
+  },
+  {
+    "word": "dependiente",
+    "translation": "وابسته",
+    "example": "Soy dependiente de ti.",
+    "type": "adjective"
+  },
+  {
+    "word": "gigante",
+    "translation": "غول",
+    "example": "El gigante es muy alto.",
+    "type": "noun"
+  },
+  {
+    "word": "multiplicar",
+    "translation": "ضرب کردن",
+    "example": "Multiplico las cifras.",
+    "type": "verb"
+  },
+  {
+    "word": "interdependiente",
+    "translation": "وابسته متقابل",
+    "example": "Somos interdependientes.",
+    "type": "adjective"
+  },
+  {
+    "word": "giganta",
+    "translation": "غول‌زن",
+    "example": "La giganta es fuerte.",
+    "type": "noun"
+  },
+  {
+    "word": "dividir",
+    "translation": "تقسیم کردن",
+    "example": "Divido el pastel.",
+    "type": "verb"
+  },
+  {
+    "word": "soberano",
+    "translation": "حاکم",
+    "example": "El país es soberano.",
+    "type": "adjective"
+  },
+  {
+    "word": "enano",
+    "translation": "کوتوله",
+    "example": "El enano vive en el bosque.",
+    "type": "noun"
+  },
+  {
+    "word": "clasificar",
+    "translation": "طبقه‌بندی کردن",
+    "example": "Clasifico los documentos.",
+    "type": "verb"
+  },
+  {
+    "word": "colonial",
+    "translation": "استعماری",
+    "example": "La arquitectura es colonial.",
+    "type": "adjective"
+  },
+  {
+    "word": "enana",
+    "translation": "کوتوله",
+    "example": "La enana es muy pequeña.",
+    "type": "noun"
+  },
+  {
+    "word": "ordenar",
+    "translation": "مرتب کردن",
+    "example": "Ordeno los libros.",
+    "type": "verb"
+  },
+  {
+    "word": "moderno",
+    "translation": "مدرن",
+    "example": "El edificio es moderno.",
+    "type": "adjective"
+  },
+  {
+    "word": "dragón",
+    "translation": "اژدها",
+    "example": "El dragón vuela en el cielo.",
+    "type": "noun"
+  },
+  {
+    "word": "revisar",
+    "translation": "بازبینی کردن",
+    "example": "Reviso mi trabajo.",
+    "type": "verb"
+  },
+  {
+    "word": "antiguo",
+    "translation": "قدیمی",
+    "example": "El castillo es antiguo.",
+    "type": "adjective"
+  },
+  {
+    "word": "fénix",
+    "translation": "ققنوس",
+    "example": "El fénix renace de sus cenizas.",
+    "type": "noun"
+  },
+  {
+    "word": "corregir",
+    "translation": "اصلاح کردن",
+    "example": "Corrijo los errores.",
+    "type": "verb"
+  },
+  {
+    "word": "clásico",
+    "translation": "کلاسیک",
+    "example": "La música es clásica.",
+    "type": "adjective"
+  },
+  {
+    "word": "unicornio",
+    "translation": "تک‌شاخ",
+    "example": "El unicornio es mágico.",
+    "type": "noun"
+  },
+  {
+    "word": "evaluar",
+    "translation": "ارزیابی کردن",
+    "example": "Evalúo el rendimiento.",
+    "type": "verb"
+  },
+  {
+    "word": "contemporáneo",
+    "translation": "معاصر",
+    "example": "El arte es contemporáneo.",
+    "type": "adjective"
+  },
+  {
+    "word": "dragón",
+    "translation": "اژدها",
+    "example": "El dragón escupe fuego.",
+    "type": "noun"
+  },
+  {
+    "word": "examinar",
+    "translation": "بررسی کردن",
+    "example": "Examinó al paciente.",
+    "type": "verb"
+  },
+  {
+    "word": "tradicional",
+    "translation": "سنتی",
+    "example": "La fiesta es tradicional.",
+    "type": "adjective"
+  },
+  {
+    "word": "serpiente",
+    "translation": "مار",
+    "example": "La serpiente se arrastra.",
+    "type": "noun"
+  },
+  {
+    "word": "aprobar",
+    "translation": "تأیید کردن",
+    "example": "Apruebo el examen.",
+    "type": "verb"
+  },
+  {
+    "word": "innovador",
+    "translation": "نوآورانه",
+    "example": "El método es innovador.",
+    "type": "adjective"
+  },
+  {
+    "word": "lobo",
+    "translation": "گرگ",
+    "example": "El lobo aulla en la noche.",
+    "type": "noun"
+  },
+  {
+    "word": "reprobar",
+    "translation": "رد کردن",
+    "example": "Repruebo la materia.",
+    "type": "verb"
+  },
+  {
+    "word": "conservador",
+    "translation": "محافظه‌کار",
+    "example": "El estilo es conservador.",
+    "type": "adjective"
+  },
+  {
+    "word": "león",
+    "translation": "شیر",
+    "example": "El león es el rey de la selva.",
+    "type": "noun"
+  },
+  {
+    "word": "graduarse",
+    "translation": "فارغ‌التحصیل شدن",
+    "example": "Me gradúo el próximo año.",
+    "type": "verb"
+  },
+  {
+    "word": "liberal",
+    "translation": "لیبرال",
+    "example": "La política es liberal.",
+    "type": "adjective"
+  },
+  {
+    "word": "leona",
+    "translation": "شیرماده",
+    "example": "La leona caza para sus cachorros.",
+    "type": "noun"
+  },
+  {
+    "word": "abandonar",
+    "translation": "رها کردن",
+    "example": "Abandono el proyecto.",
+    "type": "verb"
+  },
+  {
+    "word": "progresista",
+    "translation": "ترقی‌خواه",
+    "example": "El gobierno es progresista.",
+    "type": "adjective"
+  },
+  {
+    "word": "tigre",
+    "translation": "ببر",
+    "example": "El tigre tiene rayas.",
+    "type": "noun"
+  },
+  {
+    "word": "continuar",
+    "translation": "ادامه دادن",
+    "example": "Continúo trabajando.",
+    "type": "verb"
+  },
+  {
+    "word": "radical",
+    "translation": "رادیکال",
+    "example": "El cambio es radical.",
+    "type": "adjective"
+  },
+  {
+    "word": "tigresa",
+    "translation": "ببرماده",
+    "example": "La tigresa protege a sus crías.",
+    "type": "noun"
+  },
+  {
+    "word": "pausar",
+    "translation": "متوقف کردن",
+    "example": "Pauso la película.",
+    "type": "verb"
+  },
+  {
+    "word": "moderado",
+    "translation": "معتدل",
+    "example": "El clima es moderado.",
+    "type": "adjective"
+  },
+  {
+    "word": "oso",
+    "translation": "خرس",
+    "example": "El oso hiberna en invierno.",
+    "type": "noun"
+  },
+  {
+    "word": "terminar",
+    "translation": "تمام کردن",
+    "example": "Termino el trabajo.",
+    "type": "verb"
+  },
+  {
+    "word": "extremo",
+    "translation": "م极端",
+    "example": "El calor es extremo.",
+    "type": "adjective"
+  },
+  {
+    "word": "osa",
+    "translation": "خرس ماده",
+    "example": "La osa cuida a sus oseznos.",
+    "type": "noun"
+  },
+  {
+    "word": "reanudar",
+    "translation": "از سر گرفتن",
+    "example": "Reanudo las clases.",
+    "type": "verb"
+  },
+  {
+    "word": "neutro",
+    "translation": "بی‌طرف",
+    "example": "Mi opinión es neutra.",
+    "type": "adjective"
+  },
+  {
+    "word": "elefante",
+    "translation": "فیل",
+    "example": "El elefante tiene una trompa larga.",
+    "type": "noun"
+  },
+  {
+    "word": "suspender",
+    "translation": "تعلیق کردن",
+    "example": "Suspenden la reunión.",
+    "type": "verb"
+  },
+  {
+    "word": "parcial",
+    "translation": "جزئی",
+    "example": "La solución es parcial.",
+    "type": "adjective"
+  },
+  {
+    "word": "elefanta",
+    "translation": "فیل ماده",
+    "example": "La elefanta guía a la manada.",
+    "type": "noun"
+  },
+  {
+    "word": "posponer",
+    "translation": "به تعویق انداختن",
+    "example": "Pospongo el viaje.",
+    "type": "verb"
+  },
+  {
+    "word": "total",
+    "translation": "کامل",
+    "example": "La destrucción es total.",
+    "type": "adjective"
+  },
+  {
+    "word": "jirafa",
+    "translation": "زرافه",
+    "example": "La jirafa tiene el cuello largo.",
+    "type": "noun"
+  },
+  {
+    "word": "cancelar",
+    "translation": "لغو کردن",
+    "example": "Cancelo la cita.",
+    "type": "verb"
+  },
+  {
+    "word": "absoluto",
+    "translation": "مطلق",
+    "example": "El poder es absoluto.",
+    "type": "adjective"
+  },
+  {
+    "word": "cebra",
+    "translation": "گورخر",
+    "example": "La cebra tiene rayas blancas y negras.",
+    "type": "noun"
+  },
+  {
+    "word": "confirmar",
+    "translation": "تأیید کردن",
+    "example": "Confirmo la asistencia.",
+    "type": "verb"
+  },
+  {
+    "word": "relativo",
+    "translation": "نسبی",
+    "example": "El éxito es relativo.",
+    "type": "adjective"
+  },
+  {
+    "word": "mono",
+    "translation": "میمون",
+    "example": "El mono come plátanos.",
+    "type": "noun"
+  },
+  {
+    "word": "reservar",
+    "translation": "رزرو کردن",
+    "example": "Reservo la mesa.",
+    "type": "verb"
+  },
+  {
+    "word": "comparativo",
+    "translation": "تطبیقی",
+    "example": "El estudio es comparativo.",
+    "type": "adjective"
+  },
+  {
+    "word": "mona",
+    "translation": "میمون ماده",
+    "example": "La mona cuida a sus crías.",
+    "type": "noun"
+  },
+  {
+    "word": "agendar",
+    "translation": "زمان‌بندی کردن",
+    "example": "Agendo la reunión.",
+    "type": "verb"
+  },
+  {
+    "word": "superlativo",
+    "translation": "عالی",
+    "example": "El adjetivo es superlativo.",
+    "type": "adjective"
+  },
+  {
+    "word": "caballo",
+    "translation": "اسب",
+    "example": "El caballo corre rápido.",
+    "type": "noun"
+  },
+  {
+    "word": "programar",
+    "translation": "برنامه‌ریزی کردن",
+    "example": "Programo mi día.",
+    "type": "verb"
+  },
+  {
+    "word": "positivo",
+    "translation": "مثبت",
+    "example": "El resultado es positivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "yegua",
+    "translation": "اسب ماده",
+    "example": "La yegua es rápida.",
+    "type": "noun"
+  },
+  {
+    "word": "coordinar",
+    "translation": "هماهنگ کردن",
+    "example": "Coordino el equipo.",
+    "type": "verb"
+  },
+  {
+    "word": "negativo",
+    "translation": "منفی",
+    "example": "La actitud es negativa.",
+    "type": "adjective"
+  },
+  {
+    "word": "perro",
+    "translation": "سگ",
+    "example": "El perro ladra mucho.",
+    "type": "noun"
+  },
+  {
+    "word": "sincronizar",
+    "translation": "همگام‌سازی کردن",
+    "example": "Sincronizo los archivos.",
+    "type": "verb"
+  },
+  {
+    "word": "activo",
+    "translation": "فعال",
+    "example": "Soy muy activo.",
+    "type": "adjective"
+  },
+  {
+    "word": "perra",
+    "translation": "سگ ماده",
+    "example": "La perra es muy leal.",
+    "type": "noun"
+  },
+  {
+    "word": "actualizar",
+    "translation": "به‌روز کردن",
+    "example": "Actualizo el software.",
+    "type": "verb"
+  },
+  {
+    "word": "pasivo",
+    "translation": "منفعل",
+    "example": "Mi rol es pasivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "gato",
+    "translation": "گربه",
+    "example": "El gato duerme mucho.",
+    "type": "noun"
+  },
+  {
+    "word": "instalar",
+    "translation": "نصب کردن",
+    "example": "Instalo el programa.",
+    "type": "verb"
+  },
+  {
+    "word": "reactivo",
+    "translation": "واکنشی",
+    "example": "El químico es reactivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "gata",
+    "translation": "گربه ماده",
+    "example": "La gata es muy elegante.",
+    "type": "noun"
+  },
+  {
+    "word": "configurar",
+    "translation": "پیکربندی کردن",
+    "example": "Configuro el sistema.",
+    "type": "verb"
+  },
+  {
+    "word": "proactivo",
+    "translation": "پیش‌فعال",
+    "example": "Soy muy proactivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "pájaro",
+    "translation": "پرنده",
+    "example": "El pájaro vuela alto.",
+    "type": "noun"
+  },
+  {
+    "word": "reiniciar",
+    "translation": "راه‌اندازی مجدد",
+    "example": "Reinicio el ordenador.",
+    "type": "verb"
+  },
+  {
+    "word": "interactivo",
+    "translation": "تعاملی",
+    "example": "El juego es interactivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "pájara",
+    "translation": "پرنده ماده",
+    "example": "La pájara construye el nido.",
+    "type": "noun"
+  },
+  {
+    "word": "resetear",
+    "translation": "بازنشانی کردن",
+    "example": "Reseteo el dispositivo.",
+    "type": "verb"
+  },
+  {
+    "word": "efectivo",
+    "translation": "مؤثر",
+    "example": "El método es efectivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "pez",
+    "translation": "ماهی",
+    "example": "El pez nada en el agua.",
+    "type": "noun"
+  },
+  {
+    "word": "optimizar",
+    "translation": "بهینه‌سازی کردن",
+    "example": "Optimizo el rendimiento.",
+    "type": "verb"
+  },
+  {
+    "word": "inefectivo",
+    "translation": "نامؤثر",
+    "example": "El tratamiento es inefectivo.",
+    "type": "adjective"
+  },
+  {
+    "word": "insecto",
+    "translation": "حشره",
+    "example": "El insecto vuela hacia la luz.",
+    "type": "noun"
+  },
+  {
+    "word": "maximizar",
+    "translation": "بیشینه کردن",
+    "example": "Maximizo la ventana.",
+    "type": "verb"
+  },
+  {
+    "word": "eficiente",
+    "translation": "کارآمد",
+    "example": "El sistema es eficiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "mariposa",
+    "translation": "پروانه",
+    "example": "La mariposa es colorida.",
+    "type": "noun"
+  },
+  {
+    "word": "minimizar",
+    "translation": "کمینه کردن",
+    "example": "Minimizo la aplicación.",
+    "type": "verb"
+  },
+  {
+    "word": "ineficiente",
+    "translation": "ناکارآمد",
+    "example": "El proceso es ineficiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "abeja",
+    "translation": "زنبور عسل",
+    "example": "La abeja produce miel.",
+    "type": "noun"
+  },
+  {
+    "word": "mejorar",
+    "translation": "بهبود دادن",
+    "example": "Mejoro mi español.",
+    "type": "verb"
+  },
+  {
+    "word": "óptimo",
+    "translation": "بهینه",
+    "example": "El resultado es óptimo.",
+    "type": "adjective"
+  },
+  {
+    "word": "avispa",
+    "translation": "زنبور سرخ",
+    "example": "La avispa pica dolorosamente.",
+    "type": "noun"
+  },
+  {
+    "word": "empeorar",
+    "translation": "بدتر کردن",
+    "example": "No quiero empeorar la situación.",
+    "type": "verb"
+  },
+  {
+    "word": "pésimo",
+    "translation": "بسیار بد",
+    "example": "El servicio es pésimo.",
+    "type": "adjective"
+  },
+  {
+    "word": "mosquito",
+    "translation": "پشه",
+    "example": "El mosquito me pica.",
+    "type": "noun"
+  },
+  {
+    "word": "aumentar",
+    "translation": "افزایش دادن",
+    "example": "Aumento la velocidad.",
+    "type": "verb"
+  },
+  {
+    "word": "excelente",
+    "translation": "عالی",
+    "example": "El trabajo es excelente.",
+    "type": "adjective"
+  },
+  {
+    "word": "hormiga",
+    "translation": "مورچه",
+    "example": "La hormiga trabaja duro.",
+    "type": "noun"
+  },
+  {
+    "word": "disminuir",
+    "translation": "کاهش دادن",
+    "example": "Disminuyo el volumen.",
+    "type": "verb"
+  },
+  {
+    "word": "deficiente",
+    "translation": "نقص",
+    "example": "El producto es deficiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "araña",
+    "translation": "عنکبوت",
+    "example": "La araña teje su telaraña.",
+    "type": "noun"
+  },
+  {
+    "word": "expandir",
+    "translation": "گسترش دادن",
+    "example": "Expando el negocio.",
+    "type": "verb"
+  },
+  {
+    "word": "superior",
+    "translation": "برتر",
+    "example": "La calidad es superior.",
+    "type": "adjective"
+  },
+  {
+    "word": "escorpión",
+    "translation": "عقرب",
+    "example": "El escorpión es venenoso.",
+    "type": "noun"
+  },
+  {
+    "word": "contraer",
+    "translation": "منقبض کردن",
+    "example": "Contraigo el músculo.",
+    "type": "verb"
+  },
+  {
+    "word": "inferior",
+    "translation": "پایین‌تر",
+    "example": "El rendimiento es inferior.",
+    "type": "adjective"
+  },
+  {
+    "word": "cangrejo",
+    "translation": "خرچنگ",
+    "example": "El cangrejo camina de lado.",
+    "type": "noun"
+  },
+  {
+    "word": "producir",
+    "translation": "تولید کردن",
+    "example": "Producisco electricidad.",
+    "type": "verb"
+  },
+  {
+    "word": "mínimo",
+    "translation": "حداقل",
+    "example": "El pago es mínimo.",
+    "type": "adjective"
+  },
+  {
+    "word": "camarón",
+    "translation": "میگو",
+    "example": "El camarón es rosado.",
+    "type": "noun"
+  },
+  {
+    "word": "consumir",
+    "translation": "مصرف کردن",
+    "example": "Consumo poca energía.",
+    "type": "verb"
+  },
+  {
+    "word": "máximo",
+    "translation": "حداکثر",
+    "example": "El esfuerzo es máximo.",
+    "type": "adjective"
+  },
+  {
+    "word": "langosta",
+    "translation": "میگوی دریایی",
+    "example": "La langosta es grande.",
+    "type": "noun"
+  },
+  {
+    "word": "crear",
+    "translation": "ایجاد کردن",
+    "example": "Creo oportunidades.",
+    "type": "verb"
+  },
+  {
+    "word": "perfecto",
+    "translation": "کامل",
+    "example": "El día es perfecto.",
+    "type": "adjective"
+  },
+  {
+    "word": "tiburón",
+    "translation": "کوسه",
+    "example": "El tiburón nada en el océano.",
+    "type": "noun"
+  },
+  {
+    "word": "destruir",
+    "translation": "نابود کردن",
+    "example": "Destruyo las barreras.",
+    "type": "verb"
+  },
+  {
+    "word": "imperfecto",
+    "translation": "ناقص",
+    "example": "El ser humano es imperfecto.",
+    "type": "adjective"
+  },
+  {
+    "word": "ballena",
+    "translation": "نهنگ",
+    "example": "La ballena es el mamífero más grande.",
+    "type": "noun"
+  },
+  {
+    "word": "transformar",
+    "translation": "تبدیل کردن",
+    "example": "Transformo mi vida.",
+    "type": "verb"
+  },
+  {
+    "word": "ideal",
+    "translation": "ایده‌آل",
+    "example": "La situación es ideal.",
+    "type": "adjective"
+  },
+  {
+    "word": "delfín",
+    "translation": "دلفین",
+    "example": "El delfín es muy inteligente.",
+    "type": "noun"
+  },
+  {
+    "word": "modificar",
+    "translation": "تغییر دادن",
+    "example": "Modifico el plan.",
+    "type": "verb"
+  },
+  {
+    "word": "real",
+    "translation": "واقعی",
+    "example": "El amor es real.",
+    "type": "adjective"
+  },
+  {
+    "word": "pulpo",
+    "translation": "هشت‌پا",
+    "example": "El pulpo tiene ocho brazos.",
+    "type": "noun"
+  },
+  {
+    "word": "adaptar",
+    "translation": "منطبق کردن",
+    "example": "Adapto mi horario.",
+    "type": "verb"
+  },
+  {
+    "word": "irreal",
+    "translation": "غیرواقعی",
+    "example": "La situación es irreal.",
+    "type": "adjective"
+  },
+  {
+    "word": "medusa",
+    "translation": "آب‌مرجان",
+    "example": "La medusa flota en el agua.",
+    "type": "noun"
+  },
+  {
+    "word": "adoptar",
+    "translation": "به فرزندی قبول کردن",
+    "example": "Adopto un perro.",
+    "type": "verb"
+  },
+  {
+    "word": "concreto",
+    "translation": "ملموس",
+    "example": "La evidencia es concreta.",
+    "type": "adjective"
+  },
+  {
+    "word": "estrella de mar",
+    "translation": "ستاره دریایی",
+    "example": "La estrella de mar tiene cinco brazos.",
+    "type": "noun"
+  },
+  {
+    "word": "rechazar",
+    "translation": "رد کردن",
+    "example": "Rechazo la propuesta.",
+    "type": "verb"
+  },
+  {
+    "word": "abstracto",
+    "translation": "انتزاعی",
+    "example": "El arte es abstracto.",
+    "type": "adjective"
+  },
+  {
+    "word": "cangrejo",
+    "translation": "خرچنگ",
+    "example": "El cangrejo vive en la playa.",
+    "type": "noun"
+  },
+  {
+    "word": "aceptar",
+    "translation": "پذیرفتن",
+    "example": "Acepto el desafío.",
+    "type": "verb"
+  },
+  {
+    "word": "teórico",
+    "translation": "نظری",
+    "example": "El conocimiento es teórico.",
+    "type": "adjective"
+  },
+  {
+    "word": "mejillón",
+    "translation": "صدف",
+    "example": "El mejillón se adhiere a las rocas.",
+    "type": "noun"
+  },
+  {
+    "word": "proponer",
+    "translation": "پیشنهاد دادن",
+    "example": "Propongo una solución.",
+    "type": "verb"
+  },
+  {
+    "word": "práctico",
+    "translation": "عملی",
+    "example": "El método es práctico.",
+    "type": "adjective"
+  },
+  {
+    "word": "almeja",
+    "translation": "صدف کوچک",
+    "example": "La almeja vive en la arena.",
+    "type": "noun"
+  },
+  {
+    "word": "oponer",
+    "translation": "مخالفت کردن",
+    "example": "Opongo la resistencia.",
+    "type": "verb"
+  },
+  {
+    "word": "impráctico",
+    "translation": "غیرعملی",
+    "example": "El plan es impráctico.",
+    "type": "adjective"
+  },
+  {
+    "word": "ostra",
+    "translation": "صدف خوراکی",
+    "example": "La ostra produce perlas.",
+    "type": "noun"
+  },
+  {
+    "word": "apoyar",
+    "translation": "حمایت کردن",
+    "example": "Apoyo a mis amigos.",
+    "type": "verb"
+  },
+  {
+    "word": "posible",
+    "translation": "ممکن",
+    "example": "Todo es posible.",
+    "type": "adjective"
+  },
+  {
+    "word": "erizo de mar",
+    "translation": "خارپشت دریایی",
+    "example": "El erizo de mar tiene púas.",
+    "type": "noun"
+  },
+  {
+    "word": "oponerse",
+    "translation": "مخالفت کردن",
+    "example": "Me opongo a la decisión.",
+    "type": "verb"
+  },
+  {
+    "word": "imposible",
+    "translation": "غیرممکن",
+    "example": "Nada es imposible.",
+    "type": "adjective"
+  },
+  {
+    "word": "anémona",
+    "translation": "ققنوس دریایی",
+    "example": "La anémona es colorida.",
+    "type": "noun"
+  },
+  {
+    "word": "desafiar",
+    "translation": "به چالش کشیدن",
+    "example": "Desafío mis límites.",
+    "type": "verb"
+  },
+  {
+    "word": "necesario",
+    "translation": "لازم",
+    "example": "El esfuerzo es necesario.",
+    "type": "adjective"
+  },
+  {
+    "word": "coral",
+    "translation": "مرجان",
+    "example": "El coral es colorido.",
+    "type": "noun"
+  },
+  {
+    "word": "obedecer",
+    "translation": "اطاعت کردن",
+    "example": "Obedezco las reglas.",
+    "type": "verb"
+  },
+  {
+    "word": "innecesario",
+    "translation": "غیرضروری",
+    "example": "El gasto es innecesario.",
+    "type": "adjective"
+  },
+  {
+    "word": "esponja",
+    "translation": "اسفنج",
+    "example": "La esponja absorbe agua.",
+    "type": "noun"
+  },
+  {
+    "word": "desobedecer",
+    "translation": "نافرمانی کردن",
+    "example": "No desobedezco las normas.",
+    "type": "verb"
+  },
+  {
+    "word": "suficiente",
+    "translation": "کافی",
+    "example": "El dinero es suficiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "alga",
+    "translation": "جلبک",
+    "example": "El alga crece en el agua.",
+    "type": "noun"
+  },
+  {
+    "word": "resistir",
+    "translation": "مقاومت کردن",
+    "example": "Resisto la tentación.",
+    "type": "verb"
+  },
+  {
+    "word": "insuficiente",
+    "translation": "ناکافی",
+    "example": "El tiempo es insuficiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "placton",
+    "translation": "پلانکتون",
+    "example": "El placton es alimento para peces.",
+    "type": "noun"
+  },
+  {
+    "word": "cooperar",
+    "translation": "همکاری کردن",
+    "example": "Cooperamos en equipo.",
+    "type": "verb"
+  },
+  {
+    "word": "abundante",
+    "translation": "فراوان",
+    "example": "La comida es abundante.",
+    "type": "adjective"
+  },
+  {
+    "word": "tortuga",
+    "translation": "لاک‌پشت",
+    "example": "La tortuga es lenta.",
+    "type": "noun"
+  },
+  {
+    "word": "competir",
+    "translation": "رقابت کردن",
+    "example": "Competimos en el torneo.",
+    "type": "verb"
+  },
+  {
+    "word": "escaso",
+    "translation": "نادر",
+    "example": "El recurso es escaso.",
+    "type": "adjective"
+  },
+  {
+    "word": "cocodrilo",
+    "translation": "تمساح",
+    "example": "El cocodrilo vive en los ríos.",
+    "type": "noun"
+  },
+  {
+    "word": "colaborar",
+    "translation": "همکاری کردن",
+    "example": "Colaboramos en el proyecto.",
+    "type": "verb"
+  },
+  {
+    "word": "numeroso",
+    "translation": "متعدد",
+    "example": "El grupo es numeroso.",
+    "type": "adjective"
+  },
+  {
+    "word": "lagarto",
+    "translation": "مارمولک",
+    "example": "El lagarto toma el sol.",
+    "type": "noun"
+  },
+  {
+    "word": "confiar",
+    "translation": "اعتماد کردن",
+    "example": "Confío en mis amigos.",
+    "type": "verb"
+  },
+  {
+    "word": "reducido",
+    "translation": "کاهش یافته",
+    "example": "El precio es reducido.",
+    "type": "adjective"
+  },
+  {
+    "word": "serpiente",
+    "translation": "مار",
+    "example": "La serpiente se desliza.",
+    "type": "noun"
+  },
+  {
+    "word": "sospechar",
+    "translation": "مظنون بودن",
+    "example": "Sospecho que algo está mal.",
+    "type": "verb"
+  },
+  {
+    "word": "limitado",
+    "translation": "محدود",
+    "example": "El espacio es limitado.",
+    "type": "adjective"
+  },
+  {
+    "word": "camaleón",
+    "translation": "آفتاب‌پرست",
+    "example": "El camaleón cambia de color.",
+    "type": "noun"
+  },
+  {
+    "word": "demostrar",
+    "translation": "اثبات کردن",
+    "example": "Demuestro mi habilidad.",
+    "type": "verb"
+  },
+  {
+    "word": "ilimitado",
+    "translation": "نامحدود",
+    "example": "El potencial es ilimitado.",
+    "type": "adjective"
+  },
+  {
+    "word": "iguana",
+    "translation": "ایگوآنا",
+    "example": "La iguana es verde.",
+    "type": "noun"
+  },
+  {
+    "word": "alegar",
+    "translation": "ادعا کردن",
+    "example": "Alego mis derechos.",
+    "type": "verb"
+  },
+  {
+    "word": "restringido",
+    "translation": "محدود شده",
+    "example": "El acceso es restringido.",
+    "type": "adjective"
+  },
+  {
+    "word": "rana",
+    "translation": "قورباغه",
+    "example": "La rana salta y croa.",
+    "type": "noun"
+  },
+  {
+    "word": "afirmar",
+    "translation": "تأیید کردن",
+    "example": "Afirmo mi posición.",
+    "type": "verb"
+  },
+  {
+    "word": "libre",
+    "translation": "آزاد",
+    "example": "Soy una persona libre.",
+    "type": "adjective"
+  },
+  {
+    "word": "sapo",
+    "translation": "غوک",
+    "example": "El sapo tiene la piel verrugosa.",
+    "type": "noun"
+  },
+  {
+    "word": "negar",
+    "translation": "انکار کردن",
+    "example": "Niego las acusaciones.",
+    "type": "verb"
+  },
+  {
+    "word": "esclavo",
+    "translation": "برده",
+    "example": "El esclavo busca libertad.",
+    "type": "adjective"
+  },
+  {
+    "word": "salamandra",
+    "translation": "سمندر",
+    "example": "La salamandra es anfibia.",
+    "type": "noun"
+  },
+  {
+    "word": "argumentar",
+    "translation": "استدلال کردن",
+    "example": "Argumento con hechos.",
+    "type": "verb"
+  },
+  {
+    "word": "independiente",
+    "translation": "مستقل",
+    "example": "Soy independiente.",
+    "type": "adjective"
+  },
+  {
+    "word": "tritón",
+    "translation": "سمندر آبی",
+    "example": "El tritón vive en el agua.",
+    "type": "noun"
+  },
+  {
+    "word": "refutar",
+    "translation": "رد کردن",
+    "example": "Refuto el argumento.",
+    "type": "verb"
+  },
+  {
+    "word": "dependiente",
+    "translation": "وابسته",
+    "example": "Soy dependiente de ti.",
+    "type": "adjective"
   }
 ]
